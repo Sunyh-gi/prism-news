@@ -33,8 +33,8 @@ date,value,yoy,partial
 | 大宗商品 | `gold` COMEX黄金（GC00Y.CMX）、`silver` COMEX白银（SI00Y.CMX）、`oil` WTI原油期货（CL00Y.NYM） | 美元/盎司、美元/桶 |
 | 宏观 | `fai` 全国固定资产投资（不含农户），2016— | 亿元（前端按 `divisor` 换算成万亿元） |
 
-已下线：`hk` 恒生指数、`cny` 人民币中间价（2026-11-26 移出页面，CSV 已删除，
-线上路径用 194B 占位压住，见 `tools/build_site.py` 的 `RETIRED`）。
+已下线：`hk` 恒生指数、`cny` 人民币中间价（2026-11-26 移出页面，CSV 已删除；
+2026-12-08 迁 GitHub Pages 后不再需要占位，旧路径随 git 真删除而 404）。
 
 ## 怎么更新
 

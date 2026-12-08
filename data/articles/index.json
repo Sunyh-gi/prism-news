@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-08T23:01:01+08:00",
+  "generatedAt": "2026-12-09T00:39:36+08:00",
   "articles": [
+    {
+      "id": "zaobao-10123381",
+      "date": "2026-12-08",
+      "ts": "2026-12-08 20:54:04",
+      "source": "联合早报",
+      "title": "中国首11个月贸易顺差创历史新高 分析师：明年出口增速或将显著下行",
+      "author": "",
+      "url": "https://www.zaobao.com.sg/news/china/story20261208-10123381",
+      "cover": "assets/img/articles/zaobao-10123381/01.jpg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "excerpt": "11月中国进口同比增长41.8%，出口增速回落至30.2%。首11个月贸易顺差扩大至1.16万亿美元创历史新高。原油补库与晶片涨价推高进口，欧盟汽车配额与AI投资放缓或使明年出口增速明显下行。",
+      "entities": [
+        "海关总署",
+        "贸易顺差",
+        "出口",
+        "进口",
+        "原油",
+        "晶片",
+        "欧盟汽车配额",
+        "中美贸易休战",
+        "费城半导体指数",
+        "徐天辰",
+        "王青"
+      ],
+      "related": [
+        "zaobao-10122912",
+        "weixin-U7HDREb7AJaI",
+        "zaobao-10103290",
+        "zaobao-9832072"
+      ]
+    },
     {
       "id": "zaobao-10122912",
       "date": "2026-12-08",
@@ -28,7 +61,8 @@
         "weixin-U7HDREb7AJaI",
         "caixin-weekly-202641-leap",
         "zaobao-9936837",
-        "caixin-weekly-202640-lithium"
+        "caixin-weekly-202640-lithium",
+        "zaobao-10123381"
       ]
     },
     {
@@ -1507,7 +1541,8 @@
         "caixin-weekly-202641-leap",
         "hibor-20261127-dalio",
         "weixin-PSBknthO80Nt",
-        "weixin-U7HDREb7AJaI"
+        "weixin-U7HDREb7AJaI",
+        "zaobao-10122912"
       ]
     },
     {
