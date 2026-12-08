@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-07T17:04:42+08:00",
+  "generatedAt": "2026-12-08T23:01:01+08:00",
   "articles": [
+    {
+      "id": "zaobao-10122912",
+      "date": "2026-12-08",
+      "ts": "2026-12-08 19:22:34",
+      "source": "联合早报",
+      "title": "中国国内车市或录得12年来最差表现",
+      "author": "",
+      "url": "https://www.zaobao.com.sg/news/china/story20261208-10122912",
+      "cover": "assets/img/articles/zaobao-10122912/01.jpg",
+      "section": "industry",
+      "sectionName": "行业",
+      "sub": "汽车",
+      "excerpt": "11月中国汽车销量同比下降10.7%，国内广义乘用车零售下降23.1%，出口增长46.7%未能抵消内需下滑。以旧换新补贴调整与零公里二手车监管收紧，令全年国内车市或创2014年以来最大跌幅。",
+      "entities": [
+        "乘联会",
+        "中国汽车流通协会",
+        "以旧换新",
+        "零公里二手车",
+        "比亚迪",
+        "瑞银",
+        "崔东树",
+        "汽车出口"
+      ],
+      "related": [
+        "weixin-U7HDREb7AJaI",
+        "caixin-weekly-202641-leap",
+        "zaobao-9936837",
+        "caixin-weekly-202640-lithium"
+      ]
+    },
     {
       "id": "zaochenbao-0586743",
       "date": "2026-12-05",
