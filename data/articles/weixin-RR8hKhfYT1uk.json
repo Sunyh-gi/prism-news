@@ -1,0 +1,856 @@
+{
+  "id": "weixin-RR8hKhfYT1uk",
+  "source": "三折人生",
+  "title": "黄金咋急着回家？这些国家图的啥？",
+  "author": "",
+  "publishedAt": "2026-09-07 08:00:00",
+  "url": "https://mp.weixin.qq.com/s/RR8hKhfYT1ukUzgPwPN_hg",
+  "section": "macro",
+  "sectionName": "宏观",
+  "excerpt": "欧洲、中东与东南亚多国持续将黄金运回本国存放，减少对海外托管体系的依赖。",
+  "entities": [
+    "黄金储备",
+    "美元",
+    "去美元化",
+    "美联储",
+    "纽约联储",
+    "外汇储备",
+    "宏观经济"
+  ],
+  "blocks": [
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/01.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/02.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "时间拨回到第二次世界大战打完后，"
+    },
+    {
+      "type": "p",
+      "text": "当时美国一跃成为世界霸主。",
+      "runs": [
+        {
+          "t": "当时美国一跃成为",
+          "b": false
+        },
+        {
+          "t": "世界霸主",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/03.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "美国为了巩固经济霸权，以更低成本获得海外资源，在1944年主导建立了布雷顿森林体系。",
+      "runs": [
+        {
+          "t": "美国为了巩固",
+          "b": false
+        },
+        {
+          "t": "经济霸权",
+          "b": true
+        },
+        {
+          "t": "，以更低成本获得海外资源，在1944年主导建立了",
+          "b": false
+        },
+        {
+          "t": "布雷顿森林体系",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/04.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "该体系最主要的内容就是将美元与黄金挂钩，以35美元每盎司的固定汇率兑换黄金。",
+      "runs": [
+        {
+          "t": "该体系最主要的内容就是将美元与黄金",
+          "b": false
+        },
+        {
+          "t": "挂钩",
+          "b": true
+        },
+        {
+          "t": "，以35美元每盎司的固定汇率兑换黄金。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/05.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "在该体系下，美元成了黄金的等价物，使其在国际货币体系中处于中心地位，成为“国际储备货币”。",
+      "runs": [
+        {
+          "t": "在该体系下，美元成了黄金的",
+          "b": false
+        },
+        {
+          "t": "等价物",
+          "b": true
+        },
+        {
+          "t": "，使其在国际货币体系中处于中心地位，成为“",
+          "b": false
+        },
+        {
+          "t": "国际储备货币",
+          "b": true
+        },
+        {
+          "t": "”。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "‍‍"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/06.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/07.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "有黄金做背书的美元，在当时全世界的经济流通中发挥了巨大作用。",
+      "runs": [
+        {
+          "t": "有黄金做",
+          "b": false
+        },
+        {
+          "t": "背书",
+          "b": true
+        },
+        {
+          "t": "的美元，在当时全世界的",
+          "b": false
+        },
+        {
+          "t": "经济流通",
+          "b": true
+        },
+        {
+          "t": "中发挥了巨大作用。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "因此，美元也被称为美金，",
+      "runs": [
+        {
+          "t": "因此，美元也被称为",
+          "b": false
+        },
+        {
+          "t": "美金",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "黄金也自然地用美元定价。",
+      "runs": [
+        {
+          "t": "黄金也自然地用",
+          "b": false
+        },
+        {
+          "t": "美元定价",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "但随着美元无限制印发，美元会变为数字游戏。",
+      "runs": [
+        {
+          "t": "但随着美元",
+          "b": false
+        },
+        {
+          "t": "无限制",
+          "b": true
+        },
+        {
+          "t": "印发，美元会变为数字游戏。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/08.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "世界上其他国家渐渐发现了这个问题。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/09.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "在20世纪60年代，法国率先把手中的美元外汇，从美国那里持续兑换成黄金。",
+      "runs": [
+        {
+          "t": "在20世纪60年代，",
+          "b": false
+        },
+        {
+          "t": "法国",
+          "b": true
+        },
+        {
+          "t": "率先把手中的美元外汇，从美国那里持续",
+          "b": false
+        },
+        {
+          "t": "兑换",
+          "b": true
+        },
+        {
+          "t": "成黄金。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/10.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这立刻形成示范效应，西德、意大利、荷兰等国家纷纷效仿，造成美国的黄金储备大规模流失。",
+      "runs": [
+        {
+          "t": "这立刻形成",
+          "b": false
+        },
+        {
+          "t": "示范效应",
+          "b": true
+        },
+        {
+          "t": "，西德、意大利、荷兰等国家",
+          "b": false
+        },
+        {
+          "t": "纷纷效仿",
+          "b": true
+        },
+        {
+          "t": "，造成美国的黄金储备大规模流失。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/11.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "美国再土豪，也架不住这么多黄金的兑换。",
+      "runs": [
+        {
+          "t": "美国再土豪，也架不住这么多",
+          "b": false
+        },
+        {
+          "t": "黄金",
+          "b": true
+        },
+        {
+          "t": "的兑换。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "于是到了1971年，"
+    },
+    {
+      "type": "p",
+      "text": "美国不得不停止用美元兑换黄金，",
+      "runs": [
+        {
+          "t": "美国不得不停止用美元兑换",
+          "b": false
+        },
+        {
+          "t": "黄金",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "布雷顿森林体系随之瓦解。",
+      "runs": [
+        {
+          "t": "布雷顿森林体系",
+          "b": true
+        },
+        {
+          "t": "随之瓦解。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/12.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "虽然体系瓦解了，但美元作为国际贸易中结算货币的地位已经形成，黄金延续用美元来计价。",
+      "runs": [
+        {
+          "t": "虽然体系瓦解了，但美元作为国际贸易中",
+          "b": false
+        },
+        {
+          "t": "结算货币",
+          "b": true
+        },
+        {
+          "t": "的地位已经形成，黄金延续用",
+          "b": false
+        },
+        {
+          "t": "美元",
+          "b": true
+        },
+        {
+          "t": "来",
+          "b": false
+        },
+        {
+          "t": "计价",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "因此，在此后很长一段时间，美元依旧垄断着全球贸易的结算。",
+      "runs": [
+        {
+          "t": "因此，在此后很长一段时间，美元依旧",
+          "b": false
+        },
+        {
+          "t": "垄断",
+          "b": true
+        },
+        {
+          "t": "着全球贸易的",
+          "b": false
+        },
+        {
+          "t": "结算",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/13.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "各国为了贸易便利、降低交易成本，同时出于对美国的信任，还是选择把自家黄金托管在美国。",
+      "runs": [
+        {
+          "t": "各国为了",
+          "b": false
+        },
+        {
+          "t": "贸易便利",
+          "b": true
+        },
+        {
+          "t": "、降低",
+          "b": false
+        },
+        {
+          "t": "交易成",
+          "b": true
+        },
+        {
+          "t": "本，同时出于对美国的",
+          "b": false
+        },
+        {
+          "t": "信任",
+          "b": true
+        },
+        {
+          "t": "，还是选择把自家黄金",
+          "b": false
+        },
+        {
+          "t": "托管",
+          "b": true
+        },
+        {
+          "t": "在美国。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "美国纽约联储的金库就是全球资产的“超级保险柜”，据说有122间库房，存放着世界上最多的黄金。",
+      "runs": [
+        {
+          "t": "美国",
+          "b": false
+        },
+        {
+          "t": "纽约联储",
+          "b": true
+        },
+        {
+          "t": "的金库就是全球资产的“超级保险柜”，据说有122间",
+          "b": false
+        },
+        {
+          "t": "库房",
+          "b": true
+        },
+        {
+          "t": "，存放着世界上最多的黄金。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/14.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "对这些国家来说，这波操作属实省心又安全，存取方便，流动性强，但也提高了对美元单一体系的依赖，相当于把身家性命交给别人保管。",
+      "runs": [
+        {
+          "t": "对这些国家来说，这波操作属实省心又安全，存取方便，流动性强，但也提高了对美元单一体系的",
+          "b": false
+        },
+        {
+          "t": "依赖",
+          "b": true
+        },
+        {
+          "t": "，相当于把",
+          "b": false
+        },
+        {
+          "t": "身家性命",
+          "b": true
+        },
+        {
+          "t": "交给别人保管。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "这不，就在近几年，美国彻底打破了行业潜规则，把金融霸权当成制裁工具。",
+      "runs": [
+        {
+          "t": "这不，就在近几年，美国彻底打破了行业潜规则，把",
+          "b": false
+        },
+        {
+          "t": "金融霸权",
+          "b": true
+        },
+        {
+          "t": "当成",
+          "b": false
+        },
+        {
+          "t": "制裁工具",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/15.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "一旦产生地缘分歧，美国动用其所谓的“长臂制裁”等手段，阻断他国跨境支付交易，甚至可随意冻结他国海外资产。",
+      "runs": [
+        {
+          "t": "一旦产生",
+          "b": false
+        },
+        {
+          "t": "地缘分歧",
+          "b": true
+        },
+        {
+          "t": "，美国动用其所谓的“长臂制裁”等手段，阻断他国跨境支付交易，甚至可随意",
+          "b": false
+        },
+        {
+          "t": "冻结",
+          "b": true
+        },
+        {
+          "t": "他国海外资产。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/16.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "美国把金融武器化，",
+      "runs": [
+        {
+          "t": "美国把",
+          "b": false
+        },
+        {
+          "t": "金融武器化",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "让不少国家醒悟：存在别人家里的财富，再安全都是虚的，主动权根本不在自己手里。",
+      "runs": [
+        {
+          "t": "让不少国家醒悟：存在别人家里的财富，再安全都是虚的，",
+          "b": false
+        },
+        {
+          "t": "主动权",
+          "b": true
+        },
+        {
+          "t": "根本不在自己手里。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "与此同时，美国债务规模膨胀，雪球越滚越大，美元汇率波动加剧，动摇了全球市场对美元的长期信心。",
+      "runs": [
+        {
+          "t": "与此同时，美国",
+          "b": false
+        },
+        {
+          "t": "债务规模",
+          "b": true
+        },
+        {
+          "t": "膨胀，雪球越滚越大，美元汇率波动加剧，动摇了全球市场对美元的",
+          "b": false
+        },
+        {
+          "t": "长期信心",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/17.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "曾经稳如泰山的美元，不再是保值避风港。",
+      "runs": [
+        {
+          "t": "曾经稳如泰山的美元，不再是",
+          "b": false
+        },
+        {
+          "t": "保值",
+          "b": true
+        },
+        {
+          "t": "避风港。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "反观黄金，作为唯一的无主权硬通货，不依赖任何国家信用，抗通胀、抗风险，则是金融界公认的“压舱石”。",
+      "runs": [
+        {
+          "t": "反观黄金，作为唯一的",
+          "b": false
+        },
+        {
+          "t": "无主权硬通货",
+          "b": true
+        },
+        {
+          "t": "，不依赖任何国家信用，抗通胀、抗风险，则是金融界公认的“压舱石”。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "清醒之后，各国开启“自救模式”。",
+      "runs": [
+        {
+          "t": "清醒之后，各国开启“",
+          "b": false
+        },
+        {
+          "t": "自救模式",
+          "b": true
+        },
+        {
+          "t": "”。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/18.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "欧洲、中东、东南亚多国持续运回黄金，不再把核心资产押注在美国体系里，选择把财富牢牢攥在自己手中。",
+      "runs": [
+        {
+          "t": "欧洲、中东、东南亚多国持续",
+          "b": false
+        },
+        {
+          "t": "运回黄金",
+          "b": true
+        },
+        {
+          "t": "，不再把核心资产押注在美国体系里，选择把财富牢牢攥在自己手中。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/19.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这场轰轰烈烈的黄金归国潮，"
+    },
+    {
+      "type": "p",
+      "text": "其实是各国在分散风险，做好危机应对准备。",
+      "runs": [
+        {
+          "t": "其实是各国在",
+          "b": false
+        },
+        {
+          "t": "分散风险",
+          "b": true
+        },
+        {
+          "t": "，做好",
+          "b": false
+        },
+        {
+          "t": "危机",
+          "b": true
+        },
+        {
+          "t": "应对准备。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "看似简单的黄金搬家，实则是全球“去美元化”的真实缩影，加速全球储备多元化，预示着旧金融秩序可能正在悄悄改变，全新的全球货币格局，似乎慢慢到来。",
+      "runs": [
+        {
+          "t": "看似简单的黄金搬家，实则是全球“",
+          "b": false
+        },
+        {
+          "t": "去美元化",
+          "b": true
+        },
+        {
+          "t": "”的真实缩影，加速全球储备",
+          "b": false
+        },
+        {
+          "t": "多元化",
+          "b": true
+        },
+        {
+          "t": "，预示着旧金融秩序可能正在悄悄改变，全新的",
+          "b": false
+        },
+        {
+          "t": "全球货币格局",
+          "b": true
+        },
+        {
+          "t": "，似乎慢慢到来。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/20.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "好了，今天就说到这儿吧。"
+    },
+    {
+      "type": "ref",
+      "text": "市场有风险，投资需谨慎！"
+    },
+    {
+      "type": "ref",
+      "text": "本文不构成任何投资建议！"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/21.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/22.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/23.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/24.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-RR8hKhfYT1uk/25.jpeg",
+      "width": "70%"
+    }
+  ],
+  "related": [
+    "weixin-PSBknthO80Nt",
+    "caixin-weekly-202641-france",
+    "hibor-20261127-dalio",
+    "caixin-weekly-202641-rmb",
+    "weixin-nUsrgrDKbOR3"
+  ]
+}

@@ -1,0 +1,884 @@
+{
+  "id": "weixin-ya94Jt15vY21",
+  "source": "三折人生",
+  "title": "连做11天？借1天钱的逆回购啥意思？",
+  "author": "",
+  "publishedAt": "2026-09-24 09:03:29",
+  "url": "https://mp.weixin.qq.com/s/ya94Jt15vY21onSWyUqfwA",
+  "section": "macro",
+  "sectionName": "宏观",
+  "excerpt": "央行在 9 月 28 日至 10 月 8 日开展隔夜逆回购操作，每日操作量不超过 10000 亿元。",
+  "entities": [
+    "逆回购",
+    "中国人民银行",
+    "7天逆回购利率",
+    "流动性",
+    "货币政策"
+  ],
+  "blocks": [
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/01.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/02.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "今天我们说一说金融领域的“隔夜”。",
+      "runs": [
+        {
+          "t": "今天我们说一说金融领域的“",
+          "b": false
+        },
+        {
+          "t": "隔夜",
+          "b": true
+        },
+        {
+          "t": "”。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/03.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "2026年9月23日，央行发布公告称"
+    },
+    {
+      "type": "p",
+      "text": "在9月28日～10月8日开展隔夜逆回购操作，每日操作量不超过10000亿元！",
+      "runs": [
+        {
+          "t": "在9月28日～10月8日开展",
+          "b": false
+        },
+        {
+          "t": "隔夜逆回购操作",
+          "b": true
+        },
+        {
+          "t": "，每日操作量不超过10000亿元！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/04.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "隔夜逆回购操作是啥意思呢？",
+      "runs": [
+        {
+          "t": "隔夜逆回购操作",
+          "b": true
+        },
+        {
+          "t": "是啥意思呢？",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "我们首先要知道什么是央行逆回购。",
+      "runs": [
+        {
+          "t": "我们首先要知道什么是",
+          "b": false
+        },
+        {
+          "t": "央行逆回购",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "你可以简单理解为央行把钱“借”给银行。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/05.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/06.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "但借钱总需要谨慎点，"
+    },
+    {
+      "type": "p",
+      "text": "万一对方不还钱咋整？"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/07.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "央行想到一个办法，"
+    },
+    {
+      "type": "p",
+      "text": "可以消除这个顾虑。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/08.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "此时，央行先“购买”银行手里的债券，钱就顺利到了银行手里，"
+    },
+    {
+      "type": "p",
+      "text": "而央行手里多了债券。"
+    },
+    {
+      "type": "p",
+      "text": "这种行为就相当于央行向市场投放资金，银行手里的钱变多了。",
+      "runs": [
+        {
+          "t": "这种行为就相当于央行向市场",
+          "b": false
+        },
+        {
+          "t": "投放资金",
+          "b": true
+        },
+        {
+          "t": "，银行手里的钱变多了。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/09.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "但交易并没有就此结束，"
+    },
+    {
+      "type": "p",
+      "text": "央行和银行还会约定一个期限，等到了约定时间，银行再“购回”放在央行的债券，从而把钱还给央行，拿回自己的债券。",
+      "runs": [
+        {
+          "t": "央行和银行还会约定一个",
+          "b": false
+        },
+        {
+          "t": "期限",
+          "b": true
+        },
+        {
+          "t": "，等到了约定时间，银行再“购回”放在央行的债券，从而把钱还给央行，拿回自己的债券。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/10.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这一放一收，"
+    },
+    {
+      "type": "p",
+      "text": "就构成了央行逆回购的主要流程。",
+      "runs": [
+        {
+          "t": "就构成了",
+          "b": false
+        },
+        {
+          "t": "央行逆回购",
+          "b": true
+        },
+        {
+          "t": "的主要流程。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/11.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "期限就有长有短了，"
+    },
+    {
+      "type": "p",
+      "text": "可以是1天、7天、14天、3个月、6个月等。"
+    },
+    {
+      "type": "p",
+      "text": "比如7天逆回购，",
+      "runs": [
+        {
+          "t": "比如",
+          "b": false
+        },
+        {
+          "t": "7天逆回购",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "就是说这个“借钱”期限为7天，到期了银行把债券买回来，把钱还给央行。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/12.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而本次央行使用的是隔夜逆回购，",
+      "runs": [
+        {
+          "t": "而本次央行使用的是",
+          "b": false
+        },
+        {
+          "t": "隔夜逆回购",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "就相当于“借钱”期限是1天。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/13.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "有时候银行只是临时性缺钱，",
+      "runs": [
+        {
+          "t": "有时候银行只是",
+          "b": false
+        },
+        {
+          "t": "临时性",
+          "b": true
+        },
+        {
+          "t": "缺钱，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "一天也能难倒英雄汉。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/14.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "比如，在月末、季末等时点，突然遇到储户取现、缴税等状况集中出现，"
+    },
+    {
+      "type": "p",
+      "text": "而金融机构又有月末流动性考核的压力，此时银行的单日资金需求就会大幅增加。",
+      "runs": [
+        {
+          "t": "而金融机构又有",
+          "b": false
+        },
+        {
+          "t": "月末流动性考核",
+          "b": true
+        },
+        {
+          "t": "的压力，此时银行的",
+          "b": false
+        },
+        {
+          "t": "单日资金需求",
+          "b": true
+        },
+        {
+          "t": "就会大幅增加。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/15.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "央行推出隔夜逆回购，"
+    },
+    {
+      "type": "p",
+      "text": "其实是为了更好地实现流动性“削峰填谷”的目的。",
+      "runs": [
+        {
+          "t": "其实是为了更好地实现流动性“",
+          "b": false
+        },
+        {
+          "t": "削峰填谷",
+          "b": true
+        },
+        {
+          "t": "”的目的。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/16.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "一般来说，当遇到月末、季末银行集体缺钱的时候，物以稀为贵，市场上借钱成本就会暴涨，推动利率上升！",
+      "runs": [
+        {
+          "t": "一般来说，当遇到月末、季末银行集体缺钱的时候，",
+          "b": false
+        },
+        {
+          "t": "物以稀为贵",
+          "b": true
+        },
+        {
+          "t": "，市场上借钱成本就会暴涨，推动",
+          "b": false
+        },
+        {
+          "t": "利率上升",
+          "b": true
+        },
+        {
+          "t": "！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/17.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而央行通过隔夜逆回购，投放流动性，给市场注入资金，从而不让利率疯狂冲高，压低利率，",
+      "runs": [
+        {
+          "t": "而央行通过隔夜逆回购，",
+          "b": false
+        },
+        {
+          "t": "投放流动性",
+          "b": true
+        },
+        {
+          "t": "，给市场注入资金，从而不让利率疯狂冲高，压低利率，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/18.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这操作就把利率陡峭向上的“峰值”削平，"
+    },
+    {
+      "type": "p",
+      "text": "因此被称为“削峰”。",
+      "runs": [
+        {
+          "t": "因此被称为“",
+          "b": false
+        },
+        {
+          "t": "削峰",
+          "b": true
+        },
+        {
+          "t": "”。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/19.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "反之，当市场上钱太多了，"
+    },
+    {
+      "type": "p",
+      "text": "借钱需要支付的成本自然下降，资金利率会不断下跌。",
+      "runs": [
+        {
+          "t": "借钱需要支付的成本自然下降，资金利率会不断",
+          "b": false
+        },
+        {
+          "t": "下跌",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/20.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这时候央行减少或暂停隔夜逆回购，",
+      "runs": [
+        {
+          "t": "这时候央行减少或暂停",
+          "b": false
+        },
+        {
+          "t": "隔夜逆回购",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "降低流动性供给，抽走市场上多余的钱，"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/21.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这操作就把过低的利率往上拉，填平利率位于低位的“谷底”，"
+    },
+    {
+      "type": "p",
+      "text": "因此被称为“填谷”。",
+      "runs": [
+        {
+          "t": "因此被称为“",
+          "b": false
+        },
+        {
+          "t": "填谷",
+          "b": true
+        },
+        {
+          "t": "”。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/22.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "可见，"
+    },
+    {
+      "type": "p",
+      "text": "当资金紧张，利率暴涨，央行可通过隔夜逆回购往外撒钱，压低利率；",
+      "runs": [
+        {
+          "t": "当",
+          "b": false
+        },
+        {
+          "t": "资金紧张",
+          "b": true
+        },
+        {
+          "t": "，利率暴涨，央行可通过隔夜逆回购往外撒钱，压低利率；",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "而资金泛滥，利率暴跌，央行又会减少隔夜逆回购，从而回笼资金，收紧流动性。",
+      "runs": [
+        {
+          "t": "而",
+          "b": false
+        },
+        {
+          "t": "资金泛滥",
+          "b": true
+        },
+        {
+          "t": "，利率暴跌，央行又会减少隔夜逆回购，从而回笼资金，收紧流动性。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/23.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这样，央行就把短端利率控制在相对平稳区间内，避免大起大落，有利于增强短端利率调控的精准性和有效性。",
+      "runs": [
+        {
+          "t": "这样，央行就把短端利率控制在相对",
+          "b": false
+        },
+        {
+          "t": "平稳区间",
+          "b": true
+        },
+        {
+          "t": "内，避免大起大落，有利于增强短端利率调控的",
+          "b": false
+        },
+        {
+          "t": "精准性",
+          "b": true
+        },
+        {
+          "t": "和",
+          "b": false
+        },
+        {
+          "t": "有效性",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/24.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "隔夜逆回购采用的是固定利率、数量招标模式。",
+      "runs": [
+        {
+          "t": "隔夜逆回购采用的是",
+          "b": false
+        },
+        {
+          "t": "固定利率",
+          "b": true
+        },
+        {
+          "t": "、",
+          "b": false
+        },
+        {
+          "t": "数量招标",
+          "b": true
+        },
+        {
+          "t": "模式。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "利率价格是央行给定的，明示了操作利率，稳定市场预期。",
+      "runs": [
+        {
+          "t": "利率价格是央行给定的，",
+          "b": false
+        },
+        {
+          "t": "明示",
+          "b": true
+        },
+        {
+          "t": "了操作利率，稳定市场预期。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/25.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而各银行只需要申报打算向央行借多少钱，这就是数量招标。",
+      "runs": [
+        {
+          "t": "而各银行只需要申报打算向央行借多少钱，这就是",
+          "b": false
+        },
+        {
+          "t": "数量招标",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "而具体金额数量的多少，通常取决于月末金融机构实质性的流动性需求。",
+      "runs": [
+        {
+          "t": "而具体金额数量的多少，通常取决于月末金融机构实质性的",
+          "b": false
+        },
+        {
+          "t": "流动性需求",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/26.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "总之，在月末等时点，遇到金融机构临时性资金需求增加的时候，隔夜逆回购操作灵活性更强，",
+      "runs": [
+        {
+          "t": "总之，在月末等时点，遇到金融机构临时性资金需求增加的时候，隔夜逆回购操作",
+          "b": false
+        },
+        {
+          "t": "灵活性更强",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "当日放出、次日收回，做到精准单日调节。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/27.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "隔夜逆回购不会一次性投放长期资金"
+    },
+    {
+      "type": "p",
+      "text": "造成后续资金泛滥，"
+    },
+    {
+      "type": "p",
+      "text": "能更好实现流动性削峰填谷的目的。",
+      "runs": [
+        {
+          "t": "能更好实现流动性",
+          "b": false
+        },
+        {
+          "t": "削峰填谷",
+          "b": true
+        },
+        {
+          "t": "的目的。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/28.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "好了，"
+    },
+    {
+      "type": "p",
+      "text": "今天就说到这儿吧。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/40.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/36.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "不仅是隔夜逆回购，7天逆回购也是采用固定利率、数量招标的方式。",
+      "runs": [
+        {
+          "t": "不仅是隔夜逆回购，7天逆回购也是采用",
+          "b": false
+        },
+        {
+          "t": "固定利率",
+          "b": true
+        },
+        {
+          "t": "、",
+          "b": false
+        },
+        {
+          "t": "数量招标",
+          "b": true
+        },
+        {
+          "t": "的方式。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "而且7天逆回购利率是主要的政策利率。",
+      "runs": [
+        {
+          "t": "而且7天逆回购利率是",
+          "b": false
+        },
+        {
+          "t": "主要的政策利率",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/37.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "我们的房贷利率都和7天逆回购利率挂钩呢！",
+      "runs": [
+        {
+          "t": "我们的",
+          "b": false
+        },
+        {
+          "t": "房贷利率",
+          "b": true
+        },
+        {
+          "t": "都和7天逆回购利率挂钩呢！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/38.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ya94Jt15vY21/39.jpeg",
+      "width": "70%"
+    }
+  ],
+  "related": [
+    "weixin-sERs2o5JFWbe",
+    "weixin-7mFNFIQOuqJp",
+    "weixin-Ko0dcNRT5iNC",
+    "weixin-DECz0TiEQ78w",
+    "weixin-lTghbmcMaRMS"
+  ]
+}

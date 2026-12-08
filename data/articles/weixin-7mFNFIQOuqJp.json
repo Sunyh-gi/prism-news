@@ -1,0 +1,1019 @@
+{
+  "id": "weixin-7mFNFIQOuqJp",
+  "source": "三折人生",
+  "title": "搬弄沙发？3分钟搞懂央行新工具BNSF！",
+  "author": "",
+  "publishedAt": "2026-10-28 08:00:00",
+  "url": "https://mp.weixin.qq.com/s/7mFNFIQOuqJpigsrg68Fqg",
+  "section": "macro",
+  "sectionName": "宏观",
+  "excerpt": "BNSF 指债市非银大额赎回互换便利，英文全称为 Bond Market NBFI Swap Facility，是央行新设的政策工具。",
+  "entities": [
+    "BNSF",
+    "中国人民银行",
+    "债券市场",
+    "非银金融机构"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "2026年10月26日，"
+    },
+    {
+      "type": "p",
+      "text": "央行正式官宣设立BNSF！",
+      "runs": [
+        {
+          "t": "央行正式官宣设立",
+          "b": false
+        },
+        {
+          "t": "BNSF",
+          "b": true
+        },
+        {
+          "t": "！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/01.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "BNSF可不是搬弄是非的意思！",
+      "runs": [
+        {
+          "t": "BNSF可不是",
+          "b": false
+        },
+        {
+          "t": "搬弄是非",
+          "b": true
+        },
+        {
+          "t": "的意思！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/02.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "也不是搬弄沙发！",
+      "runs": [
+        {
+          "t": "也不是",
+          "b": false
+        },
+        {
+          "t": "搬弄沙发",
+          "b": true
+        },
+        {
+          "t": "！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "BNSF表示债市非银大额赎回互换便利（Bond Market NBFI Swap Facility），这是央行全新的政策工具。",
+      "runs": [
+        {
+          "t": "BNSF表示",
+          "b": false
+        },
+        {
+          "t": "债市非银大额赎回互换便利",
+          "b": true
+        },
+        {
+          "t": "（Bond Market NBFI Swap Facility），这是央行全新的",
+          "b": false
+        },
+        {
+          "t": "政策工具",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/03.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "大家知道，金融机构可不仅只有银行，",
+      "runs": [
+        {
+          "t": "大家知道，",
+          "b": false
+        },
+        {
+          "t": "金融机构",
+          "b": true
+        },
+        {
+          "t": "可不仅只有",
+          "b": false
+        },
+        {
+          "t": "银行",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "还有理财子公司、基金公司、保险公司等这些非银金融机构。",
+      "runs": [
+        {
+          "t": "还有理财子公司、基金公司、保险公司等这些",
+          "b": false
+        },
+        {
+          "t": "非银金融机构",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/04.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "如果银行缺钱了，"
+    },
+    {
+      "type": "p",
+      "text": "是可以向央行申请贷款的。",
+      "runs": [
+        {
+          "t": "是可以向",
+          "b": false
+        },
+        {
+          "t": "央行",
+          "b": true
+        },
+        {
+          "t": "申请贷款的。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/05.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而根据《人民银行法》，",
+      "runs": [
+        {
+          "t": "而根据《",
+          "b": false
+        },
+        {
+          "t": "人民银行法",
+          "b": true
+        },
+        {
+          "t": "》，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "如果非银金融机构缺钱了，",
+      "runs": [
+        {
+          "t": "如果",
+          "b": false
+        },
+        {
+          "t": "非银金融机构",
+          "b": true
+        },
+        {
+          "t": "缺钱了，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "央行是不能直接向其提供贷款，"
+    },
+    {
+      "type": "p",
+      "text": "防止市场上资金泛滥。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/06.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "那这和BNSF又有什么关系呢？"
+    },
+    {
+      "type": "p",
+      "text": "这就要说到债券市场的“死亡螺旋”！",
+      "runs": [
+        {
+          "t": "这就要说到",
+          "b": false
+        },
+        {
+          "t": "债券市场",
+          "b": true
+        },
+        {
+          "t": "的“",
+          "b": false
+        },
+        {
+          "t": "死亡螺旋",
+          "b": true
+        },
+        {
+          "t": "”！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/07.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "资本市场起起伏伏，"
+    },
+    {
+      "type": "p",
+      "text": "当债券市场小幅下跌，与债券相关的理财、债券基金会出现相应的浮亏，这原本是一种正常现象。",
+      "runs": [
+        {
+          "t": "当债券市场小幅下跌，与债券相关的理财、债券基金会出现相应的浮亏，这原本是一种",
+          "b": false
+        },
+        {
+          "t": "正常现象",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/08.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "不过有的投资者一见亏损立马慌了神，",
+      "runs": [
+        {
+          "t": "不过有的投资者一见",
+          "b": false
+        },
+        {
+          "t": "亏损",
+          "b": true
+        },
+        {
+          "t": "立马慌了神，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "想要落袋为安。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/09.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "面对投资者的赎回要求，理财子公司、基金等资管公司被迫低价甩卖债券等资产来筹钱，以此满足兑付需求。",
+      "runs": [
+        {
+          "t": "面对投资者的赎回要求，理财子公司、基金等资管公司",
+          "b": false
+        },
+        {
+          "t": "被迫",
+          "b": true
+        },
+        {
+          "t": "低价",
+          "b": false
+        },
+        {
+          "t": "甩卖",
+          "b": true
+        },
+        {
+          "t": "债券等资产来筹钱，以此满足兑付需求。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/10.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "可是集中出售就导致债券跌得更惨，",
+      "runs": [
+        {
+          "t": "可是",
+          "b": false
+        },
+        {
+          "t": "集中出售",
+          "b": true
+        },
+        {
+          "t": "就导致债券跌得更惨，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "进一步拉低市场价格！",
+      "runs": [
+        {
+          "t": "进一步",
+          "b": false
+        },
+        {
+          "t": "拉低",
+          "b": true
+        },
+        {
+          "t": "市场价格！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/11.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "眼瞅着债券大跌，"
+    },
+    {
+      "type": "p",
+      "text": "又使更多的投资者争先恐后赎回产品。",
+      "runs": [
+        {
+          "t": "又使更多的投资者争先恐后",
+          "b": false
+        },
+        {
+          "t": "赎回",
+          "b": true
+        },
+        {
+          "t": "产品。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/12.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这就像多米诺骨牌，一旦开了个头，就很难停下来，最终导致债券市场彻底崩了。"
+    },
+    {
+      "type": "p",
+      "text": "这就是风险的传染性！",
+      "runs": [
+        {
+          "t": "这就是风险的",
+          "b": false
+        },
+        {
+          "t": "传染性",
+          "b": true
+        },
+        {
+          "t": "！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/13.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "其实在正常情况下，资管机构可以通过现金储备、资产到期的回款以及市场交易来应对日常赎回。",
+      "runs": [
+        {
+          "t": "其实在正常情况下，资管机构可以通过",
+          "b": false
+        },
+        {
+          "t": "现金储备",
+          "b": true
+        },
+        {
+          "t": "、资产到期的",
+          "b": false
+        },
+        {
+          "t": "回款",
+          "b": true
+        },
+        {
+          "t": "以及",
+          "b": false
+        },
+        {
+          "t": "市场交易",
+          "b": true
+        },
+        {
+          "t": "来应对日常赎回。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "但在这个“死亡螺旋”中，"
+    },
+    {
+      "type": "p",
+      "text": "资管机构没法应对大额赎回压力，就只能含泪割肉砸盘。",
+      "runs": [
+        {
+          "t": "资管机构没法应对大额赎回压力，就只能含泪",
+          "b": false
+        },
+        {
+          "t": "割肉砸盘",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/14.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "于是，BNSF登场啦！",
+      "runs": [
+        {
+          "t": "于是，",
+          "b": false
+        },
+        {
+          "t": "BNSF",
+          "b": true
+        },
+        {
+          "t": "登场啦！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "此时，当资管机构面临群体性流动性风险、债券市场遭遇集体赎回、出现系统性压力的特定情景下，",
+      "runs": [
+        {
+          "t": "此时，当资管机构面临",
+          "b": false
+        },
+        {
+          "t": "群体性流动性风险",
+          "b": true
+        },
+        {
+          "t": "、债券市场遭遇集体赎回、出现",
+          "b": false
+        },
+        {
+          "t": "系统性压力",
+          "b": true
+        },
+        {
+          "t": "的特定情景下，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "一些资管机构可以直接从央行借入央票。",
+      "runs": [
+        {
+          "t": "一些资管机构可以直接从央行",
+          "b": false
+        },
+        {
+          "t": "借入央票",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/15.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "所谓央票（Central Bank Bill），就是央行发行的短期债券。",
+      "runs": [
+        {
+          "t": "所谓",
+          "b": false
+        },
+        {
+          "t": "央票",
+          "b": true
+        },
+        {
+          "t": "（Central Bank Bill），就是央行发行的",
+          "b": false
+        },
+        {
+          "t": "短期债券",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "由于背靠国家信用，所以央票的流动性非常强，资管机构可以立马拿着央票去市场上融资换钱。",
+      "runs": [
+        {
+          "t": "由于背靠国家信用，所以央票的",
+          "b": false
+        },
+        {
+          "t": "流动性",
+          "b": true
+        },
+        {
+          "t": "非常强，资管机构可以立马拿着央票去市场上",
+          "b": false
+        },
+        {
+          "t": "融资",
+          "b": true
+        },
+        {
+          "t": "换钱。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/16.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "就这样，资管机构借到了钱，"
+    },
+    {
+      "type": "p",
+      "text": "但这些钱不能乱用，只能定向购买自己正遭大量赎回的债券基金或者对应的债券，以此遏制赎回、被动抛售的负面循环，稳定债券市场。",
+      "runs": [
+        {
+          "t": "但这些钱不能乱用，只能",
+          "b": false
+        },
+        {
+          "t": "定向",
+          "b": true
+        },
+        {
+          "t": "购买自己正遭大量赎回的债券基金或者对应的债券，以此",
+          "b": false
+        },
+        {
+          "t": "遏制",
+          "b": true
+        },
+        {
+          "t": "赎回、被动抛售的",
+          "b": false
+        },
+        {
+          "t": "负面循环",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        },
+        {
+          "t": "稳定",
+          "b": true
+        },
+        {
+          "t": "债券市场。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/17.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而买回来的这些债券、基金份额，"
+    },
+    {
+      "type": "p",
+      "text": "也不能自己留着，"
+    },
+    {
+      "type": "p",
+      "text": "需要抵押给央行，实现风控闭环。",
+      "runs": [
+        {
+          "t": "需要",
+          "b": false
+        },
+        {
+          "t": "抵押",
+          "b": true
+        },
+        {
+          "t": "给央行，实现",
+          "b": false
+        },
+        {
+          "t": "风控",
+          "b": true
+        },
+        {
+          "t": "闭环。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/18.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "等到债市企稳，"
+    },
+    {
+      "type": "p",
+      "text": "资管机构再按时归还央票，解除抵押。"
+    },
+    {
+      "type": "p",
+      "text": "可见，债市出现大幅波动时，BNSF能阻断债券市场“赎回、抛售”的死亡螺旋，守住不发生系统性风险的底线！",
+      "runs": [
+        {
+          "t": "可见，债市出现大幅波动时，BNSF能阻断债券市场“赎回、抛售”的死亡螺旋，守住不发生",
+          "b": false
+        },
+        {
+          "t": "系统性风险",
+          "b": true
+        },
+        {
+          "t": "的底线！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/19.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "然而，BNSF也只有在上述特定情景下使用，并不是日常“放水”工具。",
+      "runs": [
+        {
+          "t": "然而，BNSF也只有在上述",
+          "b": false
+        },
+        {
+          "t": "特定情景",
+          "b": true
+        },
+        {
+          "t": "下使用，并不是日常",
+          "b": false
+        },
+        {
+          "t": "“",
+          "b": true
+        },
+        {
+          "t": "放水”工具",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "而且也不是啥非银金融机构都可以参与BNSF。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/20.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "BNSF在及时缓解大额赎回产生冲击的同时，强调维护市场纪律。",
+      "runs": [
+        {
+          "t": "BNSF在及时缓解大额赎回产生冲击的同时，强调",
+          "b": false
+        },
+        {
+          "t": "维护",
+          "b": true
+        },
+        {
+          "t": "市场纪律。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "只有那些自身审慎经营、具备系统性影响的公募基金、理财子公司或者对应的证券母公司、母行才有资格参与这项工具。",
+      "runs": [
+        {
+          "t": "只有那些",
+          "b": false
+        },
+        {
+          "t": "自身审慎经营",
+          "b": true
+        },
+        {
+          "t": "、具备",
+          "b": false
+        },
+        {
+          "t": "系统性影响",
+          "b": true
+        },
+        {
+          "t": "的公募基金、理财子公司或者对应的证券母公司、母行才有资格参与这项工具。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/21.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "总之，BNSF设计的机制是救市场而非救机构，",
+      "runs": [
+        {
+          "t": "总之，BNSF设计的机制是",
+          "b": false
+        },
+        {
+          "t": "救市场",
+          "b": true
+        },
+        {
+          "t": "而非救机构，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "给机构提供的也是央票，而非直接投放基础货币，央行并没有扩表。",
+      "runs": [
+        {
+          "t": "给机构提供的也是央票，而非直接投放",
+          "b": false
+        },
+        {
+          "t": "基础货币",
+          "b": true
+        },
+        {
+          "t": "，央行并没有",
+          "b": false
+        },
+        {
+          "t": "扩表",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "最后，我们总结下BNSF大致流程。",
+      "runs": [
+        {
+          "t": "最后，我们总结下BNSF",
+          "b": false
+        },
+        {
+          "t": "大致流程",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/22.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "对于我们普通投资者来说，BNSF相当于给理财市场增加了安全阀，以后看到债券波动，先别急着无脑恐慌性赎回。",
+      "runs": [
+        {
+          "t": "对于我们普通投资者来说，BNSF相当于给理财市场增加了",
+          "b": false
+        },
+        {
+          "t": "安全阀",
+          "b": true
+        },
+        {
+          "t": "，以后看到债券波动，先别急着无脑恐慌性赎回。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "ref",
+      "text": "好了，市场有风险，投资需谨慎。"
+    },
+    {
+      "type": "ref",
+      "text": "本文不构成任何投资建议。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/27.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "BNSF中文全称是债市非银大额赎回互换便利。",
+      "runs": [
+        {
+          "t": "BNSF中文全称是",
+          "b": false
+        },
+        {
+          "t": "债市非银大额赎回互换便利",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/23.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "既然是互换，说明BNSF的本质还是“以券换券”。",
+      "runs": [
+        {
+          "t": "既然是",
+          "b": false
+        },
+        {
+          "t": "互换",
+          "b": true
+        },
+        {
+          "t": "，说明BNSF的本质还是“",
+          "b": false
+        },
+        {
+          "t": "以券换券",
+          "b": true
+        },
+        {
+          "t": "”。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/24.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/25.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-7mFNFIQOuqJp/26.jpeg",
+      "width": "70%"
+    }
+  ],
+  "related": [
+    "zaobao-9935462",
+    "weixin-DECz0TiEQ78w",
+    "weixin-ya94Jt15vY21"
+  ]
+}

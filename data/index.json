@@ -1,0 +1,1110 @@
+{
+  "generatedAt": "2026-12-06T02:25:29+08:00",
+  "overviewSections": [
+    "headline",
+    "macro",
+    "stock",
+    "data"
+  ],
+  "sources": [
+    {
+      "name": "全部来源",
+      "all": true
+    },
+    {
+      "name": "慧博投研资讯"
+    }
+  ],
+  "boards": [
+    {
+      "key": "macro",
+      "name": "宏观",
+      "kind": "list"
+    },
+    {
+      "key": "stock",
+      "name": "股市",
+      "kind": "list"
+    },
+    {
+      "key": "data",
+      "name": "金融",
+      "kind": "quotes"
+    },
+    {
+      "key": "invest",
+      "name": "投资",
+      "kind": "list"
+    },
+    {
+      "key": "charts",
+      "name": "数据",
+      "kind": "chart"
+    },
+    {
+      "key": "industry",
+      "name": "行业",
+      "kind": "list"
+    },
+    {
+      "key": "politics",
+      "name": "政治",
+      "kind": "list"
+    },
+    {
+      "key": "global",
+      "name": "环球",
+      "kind": "list"
+    },
+    {
+      "key": "environment",
+      "name": "环境",
+      "kind": "list"
+    },
+    {
+      "key": "society",
+      "name": "社会",
+      "kind": "list"
+    },
+    {
+      "key": "theory",
+      "name": "理论",
+      "kind": "list"
+    },
+    {
+      "key": "headline",
+      "name": "头条",
+      "kind": "lead"
+    }
+  ],
+  "industrySubs": [
+    "电子",
+    "汽车",
+    "石化",
+    "电力",
+    "算力",
+    "材料",
+    "消费",
+    "医药",
+    "传媒",
+    "制造",
+    "物流",
+    "农业",
+    "地产",
+    "综合"
+  ],
+  "reports": [
+    {
+      "id": "hibor-2026-11-27",
+      "date": "2026-11-27",
+      "weekday": "星期五",
+      "title": "【慧博投资晨报】2026.11.27 星期五",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=sOnQrNnMvM",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "汽车",
+        "电力",
+        "算力",
+        "消费",
+        "医药",
+        "制造",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-26",
+      "date": "2026-11-26",
+      "weekday": "星期四",
+      "title": "【慧博投资晨报】2026.11.26 星期四",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=nRnQrNqQsM",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "society",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "消费",
+        "传媒",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-25",
+      "date": "2026-11-25",
+      "weekday": "星期三",
+      "title": "【慧博投资晨报】2026.11.25 星期三",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=sOmRmPxOmN",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "society",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "算力",
+        "消费",
+        "医药",
+        "传媒",
+        "制造",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-24",
+      "date": "2026-11-24",
+      "weekday": "星期二",
+      "title": "【慧博投资晨报】2026.11.24 星期二",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=tPnQsRtMwP",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "society",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "石化",
+        "电力",
+        "算力",
+        "消费",
+        "医药",
+        "传媒",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-23",
+      "date": "2026-11-23",
+      "weekday": "星期一",
+      "title": "【慧博投资晨报】2026.11.23 星期一",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=rNnQmPsMrO",
+      "boardKeys": [
+        "headline",
+        "stock",
+        "industry",
+        "global",
+        "environment",
+        "society",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "石化",
+        "算力",
+        "消费",
+        "医药",
+        "制造",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-22",
+      "date": "2026-11-22",
+      "weekday": "星期日",
+      "title": "【慧博投资晨报】2026.11.22 星期日",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=sOnQtQsMoO",
+      "boardKeys": [
+        "data",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "society"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "石化",
+        "电力",
+        "算力",
+        "材料",
+        "消费",
+        "医药",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-21",
+      "date": "2026-11-21",
+      "weekday": "星期六",
+      "title": "【慧博投资晨报】2026.11.21 星期六",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=nRmRoNqNoP",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "environment",
+        "society",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "电力",
+        "算力",
+        "消费",
+        "医药",
+        "制造",
+        "农业",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-20",
+      "date": "2026-11-20",
+      "weekday": "星期五",
+      "title": "【慧博投资晨报】2026.11.20 星期五",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=qMtOnOnOzQ",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "environment",
+        "society",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "算力",
+        "消费",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-19",
+      "date": "2026-11-19",
+      "weekday": "星期四",
+      "title": "【慧博投资晨报】2026.11.19 星期四",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=rNrMtQmOoQ",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "society",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "算力",
+        "物流",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-18",
+      "date": "2026-11-18",
+      "weekday": "星期三",
+      "title": "【慧博投资晨报】2026.11.18 星期三",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=mQmRtQrQrN",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "environment",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "算力",
+        "消费",
+        "制造",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-17",
+      "date": "2026-11-17",
+      "weekday": "星期二",
+      "title": "【慧博投资晨报】2026.11.17 星期二",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=tPqNsRmMtR",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "算力",
+        "消费",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-16",
+      "date": "2026-11-16",
+      "weekday": "星期一",
+      "title": "【慧博投资晨报】2026.11.16 星期一",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=tPqNpNxOsQ",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "environment",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "电力",
+        "算力",
+        "医药",
+        "传媒",
+        "制造",
+        "农业",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-15",
+      "date": "2026-11-15",
+      "weekday": "星期日",
+      "title": "【慧博投资晨报】2026.11.15 星期日",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=qMtOoMyQnM",
+      "boardKeys": [
+        "data",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global"
+      ],
+      "industrySubs": [
+        "汽车",
+        "电力",
+        "算力",
+        "消费",
+        "医药",
+        "传媒",
+        "制造",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-14",
+      "date": "2026-11-14",
+      "weekday": "星期六",
+      "title": "【慧博投资晨报】2026.11.14 星期六",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=mQqNoMoRpP",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "society",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "电力",
+        "算力",
+        "消费",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-13",
+      "date": "2026-11-13",
+      "weekday": "星期五",
+      "title": "【慧博投资晨报】2026.11.13 星期五",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=tPtOtRqNpQ",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "environment",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "算力",
+        "材料",
+        "消费",
+        "传媒",
+        "制造",
+        "物流",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-12",
+      "date": "2026-11-12",
+      "weekday": "星期四",
+      "title": "【慧博投资晨报】2026.11.12 星期四",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=mQqNsQrNqM",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "算力",
+        "消费",
+        "制造",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-11",
+      "date": "2026-11-11",
+      "weekday": "星期三",
+      "title": "【慧博投资晨报】2026.11.11 星期三",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=mQsPoMmOyR",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "算力",
+        "材料",
+        "医药",
+        "传媒",
+        "农业",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-10",
+      "date": "2026-11-10",
+      "weekday": "星期二",
+      "title": "【慧博投资晨报】2026.11.10 星期二",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=qMtOpNrQqO",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "算力",
+        "消费",
+        "医药",
+        "制造",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-09",
+      "date": "2026-11-09",
+      "weekday": "星期一",
+      "title": "【慧博投资晨报】2026.11.09 星期一",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=tPqNmOpPtP",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "算力",
+        "消费",
+        "制造",
+        "物流",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-08",
+      "date": "2026-11-08",
+      "weekday": "星期日",
+      "title": "【慧博投资晨报】2026.11.08 星期日",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=mQtOmNuNnQ",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global"
+      ],
+      "industrySubs": [
+        "电力",
+        "算力",
+        "消费",
+        "医药",
+        "传媒",
+        "制造",
+        "农业",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-07",
+      "date": "2026-11-07",
+      "weekday": "星期六",
+      "title": "【慧博投资晨报】2026.11.07 星期六",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=tPnQoPzQnN",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "environment",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "算力",
+        "消费",
+        "医药",
+        "传媒",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-06",
+      "date": "2026-11-06",
+      "weekday": "星期五",
+      "title": "【慧博投资晨报】2026.11.06 星期五",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=qMsPoPsNuN",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "society",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "电力",
+        "算力",
+        "制造",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-05",
+      "date": "2026-11-05",
+      "weekday": "星期四",
+      "title": "【慧博投资晨报】2026.11.05 星期四",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=sOsPqRoQtM",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "environment",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "算力",
+        "制造",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-04",
+      "date": "2026-11-04",
+      "weekday": "星期三",
+      "title": "【慧博投资晨报】2026.11.04 星期三",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=rNmRnMsPqM",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "environment",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "石化",
+        "算力",
+        "消费",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-03",
+      "date": "2026-11-03",
+      "weekday": "星期二",
+      "title": "【慧博投资晨报】2026.11.03 星期二",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=sOtOmNrNpP",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "算力",
+        "消费",
+        "传媒",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-02",
+      "date": "2026-11-02",
+      "weekday": "星期一",
+      "title": "【慧博投资晨报】2026.11.02 星期一",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=rNrMnMtRtM",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "environment",
+        "society",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "算力",
+        "医药",
+        "物流",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-11-01",
+      "date": "2026-11-01",
+      "weekday": "星期日",
+      "title": "【慧博投资晨报】2026.11.01 星期日",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=nRrMpOpNqQ",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "石化",
+        "电力",
+        "算力",
+        "材料",
+        "物流",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-10-31",
+      "date": "2026-10-31",
+      "weekday": "星期六",
+      "title": "【慧博投资晨报】2026.10.31 星期六",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=nRsPnMpOnO",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "电力",
+        "算力",
+        "材料",
+        "消费",
+        "医药",
+        "传媒",
+        "物流",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-10-30",
+      "date": "2026-10-30",
+      "weekday": "星期五",
+      "title": "【慧博投资晨报】2026.10.30 星期五",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=mQnQqRoOmO",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "电力",
+        "算力",
+        "材料",
+        "传媒",
+        "制造",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-10-29",
+      "date": "2026-10-29",
+      "weekday": "星期四",
+      "title": "【慧博投资晨报】2026.10.29 星期四",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=nRsPnNwOyQ",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "算力",
+        "材料",
+        "消费",
+        "制造",
+        "物流",
+        "农业",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-10-28",
+      "date": "2026-10-28",
+      "weekday": "星期三",
+      "title": "【慧博投资晨报】2026.10.28 星期三",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=nRmRqQqPtM",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "environment",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "石化",
+        "材料",
+        "传媒",
+        "制造",
+        "农业",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-10-27",
+      "date": "2026-10-27",
+      "weekday": "星期二",
+      "title": "【慧博投资晨报】2026.10.27 星期二",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=sOqNnNpRsP",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "society",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "算力",
+        "医药",
+        "传媒",
+        "物流",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-10-26",
+      "date": "2026-10-26",
+      "weekday": "星期一",
+      "title": "【慧博投资晨报】2026.10.26 星期一",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=nRtOqQtOoN",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "society",
+        "data"
+      ],
+      "industrySubs": [
+        "汽车",
+        "电力",
+        "算力",
+        "传媒",
+        "制造",
+        "物流",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-10-25",
+      "date": "2026-10-25",
+      "weekday": "星期日",
+      "title": "【慧博投资晨报】2026.10.25 星期日",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=mQmRoOnRpQ",
+      "boardKeys": [
+        "data",
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "environment"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "算力",
+        "消费",
+        "传媒",
+        "制造",
+        "物流",
+        "农业",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-10-24",
+      "date": "2026-10-24",
+      "weekday": "星期六",
+      "title": "【慧博投资晨报】2026.10.24 星期六",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=sOrMoOsOpO",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "算力",
+        "消费",
+        "制造",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-10-23",
+      "date": "2026-10-23",
+      "weekday": "星期五",
+      "title": "【慧博投资晨报】2026.10.23 星期五",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=nRrMmMoNnN",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "算力",
+        "消费",
+        "制造",
+        "地产",
+        "综合"
+      ]
+    },
+    {
+      "id": "hibor-2026-10-22",
+      "date": "2026-10-22",
+      "weekday": "星期四",
+      "title": "【慧博投资晨报】2026.10.22 星期四",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=qMtOrRnPpO",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "environment",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "算力",
+        "消费",
+        "制造",
+        "地产"
+      ]
+    },
+    {
+      "id": "hibor-2026-10-21",
+      "date": "2026-10-21",
+      "weekday": "星期三",
+      "title": "【慧博投资晨报】2026.10.21 星期三",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=rNmRmMmMuN",
+      "boardKeys": [
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "算力",
+        "材料",
+        "消费",
+        "医药",
+        "传媒",
+        "制造",
+        "地产",
+        "综合"
+      ]
+    }
+  ]
+}

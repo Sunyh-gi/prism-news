@@ -1,0 +1,1764 @@
+/* ==========================================================================
+   Prism News · 机构资讯跟踪平台
+   样式严格对齐 Ardot 设计稿（fileId 741198460561273，屏1 晨报总览 / 屏3 晨报详情）
+   --------------------------------------------------------------------------
+   设计 token（全部取自设计稿节点属性，勿凭手感改动）
+     画布 #FFFFFF        次要底 #F5F5F7     分隔线 #E0E0E0
+     主文字 #1D1D1F      次要文字 #7A7A7A   导航未选中 #59595E
+     强调 #0066CC        强调底 #E8F1FB
+     A股口径：跌绿 #1D9A4E   涨红 #D0342C
+     版心 1000（容器 max-width 1320 含 160 左右 padding；clientWidth 1425 时内容宽 985）
+     右栏 / 目录列 240，正文列 644（1000 − 240 − 116），两页 gap 均为 116
+     （2026-11-21 二次微调：完全去掉列间空白后 60px 太挤，用户要求稍留呼吸感）
+   ========================================================================== */
+
+/* ---------- 字体：Chomsky（报头）/ Inter（数字）自托管，中文走 Noto Serif SC ----------
+   Inter 只保留 600：全站仅 .item__num 的序号用到 Inter，
+   400/500/700 三个权重从未命中，已连同 6 个 woff2 一起删掉。 */
+/* 报头字标：Chomsky（纽约时报报头的开源复刻，SIL OFL 1.1，授权见 fonts/Chomsky-OFL.txt） */
+@font-face {
+  font-family: 'Chomsky';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/chomsky-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../fonts/inter-latin-ext-600-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../fonts/inter-latin-600-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* 中文正文/标题走系统已装的 Noto Serif SC（NotoSerifSC-VF.ttf，可变字重 400-900），
+   无需联网下载；未装该字体的机器依次退到思源宋体 / 宋体族。 */
+
+/* ---------- 设计变量 ---------- */
+:root {
+  --c-canvas: #ffffff;
+  --c-subtle: #f5f5f7;
+  --c-line: #e0e0e0;
+  --c-ink: #1d1d1f;
+  --c-ink-2: #6e6e6e;   /* 原 #7a7a7a 在白底 4.29、在 #f5f5f7 3.94，均低于 AA 4.5 */
+  --c-nav: #59595e;
+  --c-accent: #0066cc;
+  --c-accent-bg: #e8f1fb;
+  --c-down: #178045;   /* A股跌绿；原 #1d9a4e 在 #f5f5f7 仅 3.33，压深到 4.58 */
+  --c-up: #d0342c;
+
+  --sans: 'Inter', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'SimSun', serif;
+
+  /* 中文字距：衬线字默认字距为 0，15px/24px 密排时字与字贴得太近，
+     长段落读起来发闷（2026-11-05 用户反馈）。0.04em 实测在 15px 下是 0.6px，
+     段落换行数不变但明显透气；调到 0.06em 会开始发散。字号更大的标题、
+     更小的注明文字共用同一比例，保持整页字距感一致。 */
+  --ls-body: 0.04em;
+  /* 标题字距收得更紧：大字本身字面宽，再用 0.04em 会显得松散。
+     0.02em 在 28px 下是 0.56px、19px 下 0.38px、15px 下 0.3px、13px 下 0.26px。 */
+  --ls-heading: 0.02em;
+
+  --page: 1440px;
+  /* 两侧留白：报头、板块导航、分割线、主体全部吃同一个 --gutter，
+     所以首字、正文左边缘、分割线左端点共用一条竖线。
+     滚动条槽位由 html{scrollbar-gutter:stable} 预留，两页宽度恒等，切路由不跳位。 */
+  --gutter: 160px;
+}
+
+/* ---------- 基础 ---------- */
+* { box-sizing: border-box; }
+
+/* 按钮/输入框不继承 font 与 letter-spacing（UA 默认），单独补上字距，
+   否则筛选 chip、「加载更多」这些中文按钮会明显比周围文字紧。 */
+button, input, select, textarea { letter-spacing: var(--ls-body); }
+
+html { -webkit-text-size-adjust: 100%; }
+
+/* 两页滚动条宽度不同会按比例压缩 944 版心（首页内容长、详情页内容短），
+   预留滚动条槽位后两页内容区宽度恒为 1440，版心（max-width 1264 容器）稳定居中 */
+html { scrollbar-gutter: stable; }
+
+body {
+  margin: 0;
+  background: var(--c-canvas);
+  color: var(--c-ink);
+  font: 400 13px/1.6 var(--serif);
+  letter-spacing: var(--ls-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a { color: inherit; text-decoration: none; }
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+ul { margin: 0; padding: 0; list-style: none; }
+
+p { margin: 0; }
+
+/* 标题默认外边距归零（否则卡片头/详情头被撑高 ~40px） */
+h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
+
+:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 2px; }
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- 报头 TopBar ---------- */
+.topbar {
+  /* 报头品牌字居中，落在整页中线上 */
+  display: flex;
+  justify-content: center;
+  padding: 34px 0 26px;
+  background: var(--c-canvas);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+}
+
+/* Chomsky 68px：大写高度 43.5px、字标宽 293、行盒仍 80（2026-10-29 用户要求「再小一号」，74 → 68）。
+   字号若再调，按「字宽 ≈ 4.31 × 字号」估：62px→267、68px→293、74px→319、88px→379。 */
+.brand__mark {
+  font-family: 'Chomsky', var(--serif);
+  font-size: 68px;
+  line-height: 80px;
+  font-weight: 400;
+  color: #000;
+  letter-spacing: 0;
+}
+
+/* ---------- 子导航 Sub Nav ---------- */
+.subnav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  /* 左右留白与主体同一变量：板块首字与正文左边缘严格同一条竖线；
+     容器 1320 = 内容 1000 + 两侧 padding 160，整条子导航随版心居中（2026-11-21 收窄） */
+  max-width: 1320px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 18px var(--gutter);
+  background: var(--c-canvas);
+}
+
+.subnav__right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 0 0 auto;
+}
+
+.subnav__chips {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.chip {
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--c-nav);
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.chip:hover { color: var(--c-ink); }
+
+.chip[aria-pressed='true'] {
+  font-weight: 600;
+  color: #000;
+}
+
+/* ---------- 「行业」二级菜单 ----------
+   chip-wrap 只负责包住 chip + 箭头，本身不定位：菜单是 fixed（见 app.js
+   positionSubmenu 的说明 —— 窄屏 .subnav__chips 是 overflow-x:auto 的滚动容器，
+   absolute 会被裁掉）。这里只保证 wrap 不撑高导航行。 */
+.chip-wrap {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+}
+
+.chip--sub {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* 小箭头：展开时翻转，作为「这里能点开」的唯一视觉线索 */
+.chip__caret {
+  width: 8px;
+  height: 5px;
+  flex: 0 0 8px;
+  color: var(--c-nav);
+  transition: transform 0.16s ease, color 0.15s ease;
+}
+
+.chip--sub:hover .chip__caret { color: var(--c-ink); }
+
+.chip--sub[aria-pressed='true'] .chip__caret,
+.chip-wrap.is-open .chip__caret { color: #000; }
+
+.chip-wrap.is-open .chip__caret { transform: rotate(180deg); }
+
+/* 面板：白底 + 细边 + 极轻投影，和卡片的层次一致，不用重阴影 */
+.submenu {
+  position: fixed;
+  z-index: 40;
+  display: none;
+  padding: 8px;
+  /* 14 个两字类按 7 列排，正好 7+7 两行，不留半行空位。
+     每格 min 40（两字 28 + 左右各 6），七列 + 六段 4px 间距 + 左右 8 内边距
+     约 320px（实测 321），菜单落在 chip 下方不压住右侧搜索框。
+     间距偏紧是有意的：14 个两字标签若用 8px 内边距 + 6px 间隙，
+     相邻文字之间会到 22px，整块读起来散。 */
+  background: var(--c-canvas);
+  border: 1px solid var(--c-line);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.chip-wrap.is-open .submenu { display: block; }
+
+.submenu__grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(40px, 1fr));
+  gap: 4px;
+  /* 「全部行业」与 14 个类之间留一道呼吸，让「全部」读起来是开关而不是同类里的一个 */
+  padding-top: 6px;
+  border-top: 1px solid var(--c-line);
+  margin-top: 6px;
+}
+
+/* 「全部行业」：独占一行、靠左，语气上是「回到不筛」
+   14 个类正好 7×2，混进网格会排成 7+7+1，「综合」单独挂末行很难看 */
+.submenu__all {
+  display: block;
+  width: 100%;
+  padding: 4px 6px;
+  border-radius: 6px;
+  font: 400 14px/20px var(--serif);
+  color: var(--c-ink);
+  text-align: left;
+  transition: background 0.13s ease, color 0.13s ease;
+}
+
+.submenu__all:hover { background: var(--c-subtle); }
+
+.submenu__all.is-active {
+  background: var(--c-accent-bg);
+  color: var(--c-accent);
+  font-weight: 700;
+}
+
+.submenu__item {
+  padding: 4px 6px;
+  border-radius: 6px;
+  font: 400 14px/20px var(--serif);
+  color: var(--c-ink);
+  text-align: center;
+  white-space: nowrap;
+  transition: background 0.13s ease, color 0.13s ease;
+}
+
+.submenu__item:hover { background: var(--c-subtle); }
+
+/* 选中态用强调色文字 + 浅底，不用实心块：14 个格子全实心会盖住 chip 自身的高亮 */
+.submenu__item.is-active {
+  background: var(--c-accent-bg);
+  color: var(--c-accent);
+  font-weight: 700;
+}
+
+/* 检索：收起态只有一个 40px 放大镜按钮，点开展成 240px 输入框 */
+.search {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  flex: 0 0 auto;
+  overflow: hidden;
+}
+
+.search:hover { background: var(--c-subtle); }
+
+.search__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-ink-2);
+  cursor: pointer;
+}
+
+.search__btn:hover { color: var(--c-ink); }
+
+.search__icon {
+  width: 16px; height: 16px;
+  flex: 0 0 16px;
+}
+
+.search__input {
+  width: 0;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  opacity: 0;
+  pointer-events: none;
+  font: 400 14px/17px var(--serif);
+  color: var(--c-ink);
+}
+
+.search.is-open {
+  justify-content: flex-start;
+  gap: 8px;
+  width: 240px;
+  padding: 0 14px 0 4px;
+  border-color: var(--c-line);
+  background: var(--c-canvas);
+}
+
+.search.is-open:hover { background: var(--c-canvas); }
+
+.search.is-open .search__btn { width: 32px; }
+
+.search.is-open .search__input {
+  width: 100%;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.search__input::placeholder { color: var(--c-ink-2); }
+
+/* 子导航下方独立分隔线：左右端点与板块首字、侧栏外边缘同一条竖线。
+   缩进不再吃 --gutter 的 margin，而是整条线按内容宽（1320 - 2*gutter = 1000）居中，
+   与 .subnav/.main/.article 的居中容器逐像素对齐（2026-11-21 收窄版式）。
+   calc 里只有 px 和 var，没有百分比，不会触发 IACVT。 */
+.rule {
+  height: 1px;
+  margin: 8px auto 0;
+  max-width: calc(1320px - 2 * var(--gutter));
+  background: var(--c-line);
+}
+
+/* ---------- 主区 ---------- */
+.main {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  /* 116px：正文列 644 + 116 + aside(240) = 内容区 1000。
+     首轮收窄完全去掉列间空白（60px），用户反馈太挤，稍留呼吸感（2026-11-21）。
+     容器 1320 含两侧 padding 160，随版心居中。 */
+  max-width: 1320px;
+  margin-left: auto;
+  margin-right: auto;
+  gap: 116px;
+  padding: 28px var(--gutter) 120px;
+}
+
+.feed {
+  display: flex;
+  flex-direction: column;
+  /* 卡间距 10（含 1px 分隔线 = 21px 空白）：原来 25 太散，一度收到 13 又偏挤，取中间 */
+  gap: 10px;
+  /* 2026-11-21 用户要求缩窄五分之一后，又要求去除列间大片空白：改为整体版心收窄
+     （内容区 1000 = 644 正文列 + 116 gap + 240 右栏），feed 恢复满宽铺满内容区。 */
+  flex: 0 0 calc(100% - 240px - 116px);
+  width: calc(100% - 240px - 116px);
+  /* 与 .article__col 同一封顶：内容区 1000 时正好满宽 644，断点间不反跳 */
+  max-width: 644px;
+  min-width: 0;
+}
+
+.aside {
+  flex: 0 0 240px;
+  width: 240px;
+  /* 正文列缩窄后 flex 不再填满，钉回版心右缘（2026-11-21） */
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  /* 必须与首页 .card__head 的 padding-top 同值：侧栏卡顶边 = 首卡标题顶边。
+     2026-11-14 收版式，两者一起 24 → 16。 */
+  padding-top: 16px;
+}
+
+/* ---------- 报告卡 ---------- */
+.card {
+  background: var(--c-canvas);
+}
+
+.card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  /* 上 16 / 下 10：比原来（24/12）紧一档，但不再像 12/8 那样贴顶 */
+  padding: 16px 0 10px;
+}
+
+.card__head-left {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.card__title {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 27px;
+  /* 设计稿 Card Title h=27 */
+  color: var(--c-ink);
+  letter-spacing: var(--ls-heading);
+}
+
+.card__meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font: 400 12px/17px var(--serif);
+  color: var(--c-ink-2);
+}
+
+/* 元信息分隔点 */
+.card__meta .dot {
+  width: 2px; height: 2px;
+  border-radius: 50%;
+  background: var(--c-ink-2);
+  opacity: 0.6;
+  flex: 0 0 2px;
+}
+
+.card__meta > span { white-space: nowrap; }
+
+.card__url {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 14px;
+  border: 1px solid var(--c-line);
+  border-radius: 999px;
+  background: var(--c-canvas);
+  font: 400 12px/17px var(--serif);
+  color: var(--c-ink);
+  white-space: nowrap;
+  flex: 0 0 auto;
+  transition: border-color 0.15s ease;
+}
+
+.card__url:hover { border-color: var(--c-ink-2); }
+
+.card__head-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0 20px;
+}
+
+/* 紧凑卡底部只剩「查看全部」，靠右收尾 */
+.card__foot--end {
+  justify-content: flex-end;
+  /* 下留白 20 → 14：这段 + 分隔线两侧 10 + 卡头 16，就是两卡之间的空白 */
+  padding: 2px 0 14px;
+}
+
+.card__more {
+  font: 400 12px/17px var(--serif);
+  color: var(--c-accent);
+  white-space: nowrap;
+}
+
+.card__more:hover { text-decoration: underline; }
+
+/* 报纸式纯排版：卡片之间一条细分隔线 */
+.card-divider {
+  height: 1px;
+  background: var(--c-line);
+}
+
+/* ---------- 板块分组 ---------- */
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.group__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.group__title {
+  font: 700 14px/20px var(--serif);
+  color: var(--c-ink);
+  letter-spacing: var(--ls-heading);
+}
+
+.group__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.item {
+  display: flex;
+  gap: 12px;
+}
+
+/* 所有板块统一：灰色序号块（原圆角方块，仅保留数字） */
+.item__num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  min-width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: var(--c-subtle);
+  font: 600 12px/22px 'Inter', var(--sans);
+  color: var(--c-ink-2);
+  letter-spacing: 0;
+  flex: 0 0 22px;
+  margin-top: 2px;
+}
+
+.item__text {
+  font: 400 15px/24px var(--serif);
+  color: var(--c-ink);
+  letter-spacing: var(--ls-body);
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.group__expand {
+  align-self: flex-start;
+  font: 400 13px/19px var(--serif);
+  /* 设计稿 Macro Expand h=19 */
+  color: var(--c-accent);
+}
+
+.group__expand:hover { text-decoration: underline; }
+
+/* 搜索命中高亮 */
+.item__text mark,
+.row__text mark {
+  background: #fff3c4;
+  color: inherit;
+  padding: 0 1px;
+  border-radius: 2px;
+}
+
+/* 搜索命中提示条 */
+.hitbar {
+  font: 400 13px/20px var(--serif);
+  color: var(--c-ink-2);
+  padding: 0 0 4px;
+}
+
+/* ---------- 金融（行情）网格 ---------- */
+.data-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-content: flex-start;
+}
+
+.quote {
+  width: 214px;
+  height: 76px;
+  padding: 16px 16px 13px;
+  border-radius: 12px;
+  background: var(--c-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.quote__label {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 17px;
+  color: var(--c-ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.quote__row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.quote__value {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 24px;
+  color: var(--c-ink);
+  letter-spacing: 0;
+  font-feature-settings: 'tnum';
+}
+
+.quote__pct {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  font-feature-settings: 'tnum';
+}
+
+.quote__pct.is-up { color: var(--c-up); }
+.quote__pct.is-down { color: var(--c-down); }
+
+/* 灰色胶囊 */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--c-subtle);
+  font: 400 12px/17px var(--serif);
+  color: var(--c-ink-2);
+  white-space: nowrap;
+}
+
+/* 板块标签统一用强调色（与「头条」一致）：浅蓝底 + 蓝字 */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 6px;
+  background: var(--c-accent-bg);
+  font: 700 11px/17px var(--serif);
+  color: var(--c-accent);
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+.row__text {
+  font: 400 15px/24px var(--serif);
+  color: var(--c-ink);
+  letter-spacing: var(--ls-body);
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* 精简版报告卡：标签 + 单条预览 */
+.card__body--compact { gap: 12px; }
+
+.card__body--compact .row { align-items: flex-start; }
+
+/* 预览只显示一行。行高保持 24（压到 22 会让字挤在一起，用户反馈过） */
+.card__body--compact .row__text {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ---------- 加载更多 ---------- */
+/* 底部常驻块：按钮 + 状态提示，居中排列 */
+.load-more-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+/* 紧凑胶囊：只占内容宽，不再铺满整列 */
+.load-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  min-width: 120px;
+  padding: 0 26px;
+  border: 1px solid var(--c-line);
+  border-radius: 999px;
+  background: var(--c-canvas);
+  font: 400 13px/18px var(--serif);
+  color: var(--c-ink);
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.load-more:hover { border-color: var(--c-ink-2); }
+
+/* 已无更早数据：文字转浅、保持白底细框，不做大面积灰块 */
+.load-more[disabled] {
+  color: var(--c-ink-2);
+  border-color: var(--c-line);
+  background: var(--c-canvas);
+  cursor: default;
+}
+
+.load-more__hint {
+  font: 400 12px/17px var(--serif);
+  color: var(--c-ink-2);
+  text-align: center;
+}
+
+/* ---------- 右栏：机构来源 ---------- */
+.source-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;                 /* 与详情页目录卡 .toc__card 一致 */
+  padding: 20px;
+  border: 1px solid var(--c-line);
+  border-radius: 18px;
+  background: var(--c-canvas);
+}
+
+.source-card__title {
+  font: 700 15px/21px var(--serif);
+  color: var(--c-ink);
+  letter-spacing: var(--ls-heading);
+  /* 标题与下方列表拉开距离（行间仍保持 6px） */
+  margin-bottom: 10px;
+}
+
+/* 机构行：尺寸/内边距/字号与详情页目录行 .toc__row 完全一致 */
+.source-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 6px;
+  background: var(--c-canvas);
+  font: 400 13px/19px var(--serif);
+  color: var(--c-ink);
+  text-align: left;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.source-row:hover { background: var(--c-subtle); }
+
+.source-row.is-active {
+  background: var(--c-subtle);
+  font-weight: 700;
+  color: var(--c-accent);
+}
+
+/* 尚无可选内容的机构（其他晨报源）：置灰不可点 */
+.source-row:disabled {
+  cursor: default;
+  color: var(--c-ink-2);
+  opacity: 0.7;
+}
+
+.source-row:disabled:hover { background: var(--c-canvas); }
+
+.source-row__name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---------- 详情页 ---------- */
+.article {
+  display: flex;
+  align-items: flex-start;
+  /* 与 .main 同口径：内容 1000 居中，列间留 116 呼吸空白（2026-11-21 收窄） */
+  max-width: 1320px;
+  margin-left: auto;
+  margin-right: auto;
+  gap: 116px;
+  padding: 28px var(--gutter) 120px;
+}
+
+.article__col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  flex: 0 0 calc(100% - 240px - 60px);
+  /* 封顶 644：1000 内容区里正文列的满宽值（2026-11-21 收窄版心，列间留 116）。
+     不封顶的话，单栏断点（sidebar 收起）会让正文列比双栏时更宽，
+     拖动窗口时会看到「越缩越宽」的反跳（2026-11-17 修）。 */
+  max-width: 644px;
+  min-width: 0;
+}
+
+.article__head {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 20px;
+}
+
+/* 设计稿 S3 Art Head 高 102 = 标题 38 + 间距 12 + meta 32 + 下留白 20 */
+
+.article__title {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 38px;
+  /* 设计稿 S3 Art Title h=38 */
+  color: var(--c-ink);
+  letter-spacing: var(--ls-heading);
+}
+
+.article__meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 32px;
+}
+
+.article__source {
+  font: 400 13px/19px var(--serif);
+  color: var(--c-ink-2);
+}
+
+.article__meta .card__url { margin-left: auto; }
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* 板块标签统一用强调色（与「头条」一致）：浅蓝底 + 蓝字 */
+.section__tag {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  min-width: 80px;
+  justify-content: center;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--c-accent-bg);
+  font: 700 13px/19px var(--serif);
+  color: var(--c-accent);
+  letter-spacing: var(--ls-heading);
+  white-space: nowrap;
+}
+
+/* 本文板块目录 */
+.toc {
+  /* 与首页 .aside 同宽同位置，右边缘落在 1340（版心右界） */
+  flex: 0 0 240px;
+  width: 240px;
+  /* 正文列缩窄后 flex 不再填满，钉回版心右缘（2026-11-21） */
+  margin-left: auto;
+  /* 必须与首页 .aside 的 padding-top 同值，两张卡顶边才对得齐（2026-11-14 一起 24 → 16） */
+  padding-top: 16px;
+}
+
+.toc__card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px;
+  border: 1px solid var(--c-line);
+  border-radius: 18px;
+  background: var(--c-canvas);
+}
+
+.toc__title {
+  font: 700 15px/21px var(--serif);
+  color: var(--c-ink);
+  letter-spacing: var(--ls-heading);
+  /* 与机构来源卡保持同一节奏：标题下方 10px */
+  margin-bottom: 10px;
+}
+
+.toc__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;              /* button 复位：铺满卡片内容宽 */
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 6px;
+  background: none;
+  font: 400 13px/19px var(--serif);
+  color: var(--c-ink);
+  text-align: left;         /* button 复位：文字左对齐 */
+  transition: background 0.15s ease;
+}
+
+.toc__row:hover { background: var(--c-subtle); }
+
+.toc__row.is-active {
+  font-weight: 700;
+  color: var(--c-accent);
+}
+
+/* ---------- 详情页：金融 国内/国外 子分组 ---------- */
+.subgroup {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.subgroup__name {
+  font: 700 13px/20px var(--serif);
+  color: var(--c-ink);
+  letter-spacing: var(--ls-heading);
+}
+
+/* ---------- 空状态 ---------- */
+.empty {
+  padding: 80px 0;
+  text-align: center;
+  color: var(--c-ink-2);
+  font-size: 14px;
+}
+
+.empty__hint {
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1280px) {
+  :root { --gutter: 64px; }
+}
+
+/* chip 一行宽度（2026-11-14 实测 9 个两字板块时需 661px；2026-12-02 起两字板块增至 11 个
+   —— 新增「政治」「理论」，chips 容器可横向滚动 overflow-x:auto，超宽不再挤断行）。
+   搜索框收起后右侧只占 40px，理论上 850 左右才放不下；
+   断点仍留 980，多出来的余量当窄窗缓冲 —— 改名成两字之前这里是 766px 且几乎贴边，
+   安全边际很薄，别为省 100px 去动断点。 */
+@media (max-width: 980px) {
+  .subnav { flex-wrap: wrap; row-gap: 12px; }
+  .subnav__chips { flex: 1 1 100%; overflow-x: auto; padding-bottom: 4px; }
+  .subnav__right { margin-left: auto; }
+}
+
+/* 输入框展开会临时吃掉 200px：1172 以下让 chip 也独占一行，避免压到输入框上。
+   1180 以上一行放得下（chip 661 + 间距 24 + 输入框 240 + 搜索框 40 < 内容宽）。 */
+@media (max-width: 1172px) {
+  .subnav.is-searching { flex-wrap: wrap; row-gap: 12px; }
+  .subnav.is-searching .subnav__chips { flex: 1 1 100%; }
+  .subnav.is-searching .subnav__right { margin-left: auto; }
+}
+
+@media (max-width: 1024px) {
+  .main { flex-direction: column-reverse; gap: 32px; padding: 28px var(--gutter) 96px; }
+  /* 单列后必须复位双栏的全部宽度设定（2026-11-21 移动适配，探针实测）：
+     - feed 的 calc(100% - 240px - 116px) 会算成内容宽的 2/3，必须改回满宽；
+       新加的 max-width:644 封顶也要解除，否则单列下卡片不满宽；
+     - aside 的 margin-left:auto（双栏钉右缘）会把卡片挤到内容区右侧、
+       width:auto 又收缩成 fit-content（143px），两处都要复位成满宽。 */
+  .feed { flex: 1 1 auto; width: 100%; max-width: none; }
+  .aside { flex: 1 1 auto; width: 100%; max-width: none; padding-top: 0; margin-left: 0; }
+  .article { flex-direction: column; gap: 24px; padding: 28px var(--gutter) 96px; }
+  /* 单栏时不再取 805：否则 1024 视口(757→805)会比 1200 视口更宽，仍是一次反跳。
+     封到 757（= 双栏在 1200 处的列宽），让「窗口越窄、正文列越窄」保持单调。 */
+  .article__col { width: 100%; max-width: 757px; margin-left: auto; margin-right: auto; }
+  .toc { width: 100%; flex: 1 1 auto; padding-top: 0; margin-left: 0; }
+  .quote { width: calc(50% - 6px); }
+}
+
+@media (max-width: 720px) {
+  :root { --gutter: 20px; }
+  .topbar { padding: 24px 20px 16px; }
+  .brand__mark { font-size: 44px; }
+  .subnav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding: 14px var(--gutter);
+  }
+  /* 竖排 flex 下 stretch 对这个元素不生效（探针实测 453.8px > 375 视口，横向溢出 99px），
+     显式给 width:100% + min-width:0，让 chip 行自己横向滚动 */
+  .subnav__chips { gap: 20px; overflow-x: auto; padding-bottom: 4px; width: 100%; min-width: 0; }
+  /* 7 列在手机宽度下每格不足 44px，两字会挤，退到 4 列（14 类排成 4+4+4+2） */
+  .submenu__grid { grid-template-columns: repeat(4, minmax(48px, 1fr)); }
+  .search.is-open { width: 100%; }
+  .rule { margin: 8px auto 0; }
+  .main, .article { padding: 20px var(--gutter) 72px; }
+  .card__head, .card__body, .card__foot { padding-left: 0; padding-right: 0; }
+  .quote { width: 100%; }
+  .article__title { font-size: 22px; line-height: 32px; }
+  .article__meta { flex-wrap: wrap; gap: 10px; }
+  .article__meta .card__url { margin-left: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
+/* ---------- 单篇文章（外部链接导入） ---------- */
+.article__body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 文章摘要框（2026-12-05）：来源·日期之下、正文之上；宽度跟随正文列，圆角描边，不填底色 */
+.article__abstract {
+  /* 负 margin 抵消 .article__head 的 padding-bottom(20)，让摘要贴近「来源 · 日期」那一行 */
+  margin-top: -18px;
+  /* Chrome 会把 0.5px 的 border 取整回 1 物理像素，宽度压不下去；
+     改用更浅的描边色（--c-line 是 #e0e0e0）让线条看起来更细。 */
+  border: 1px solid #ececec;
+  border-radius: 12px;
+  padding: 14px 18px;
+  font: 400 13px/21px var(--serif);
+  color: var(--c-ink-2);
+  letter-spacing: var(--ls-body);
+}
+
+.article__body .art-p {
+  font: 400 15px/24px var(--serif);
+  color: var(--c-ink);
+  letter-spacing: var(--ls-body);
+  margin-bottom: 16px;
+}
+
+/* 段内强调：公众号原文的关键词加粗，解析时存进 runs（2026-11-04）。
+   只提字重、不动字号与颜色，避免正文被切得太碎；粗体仍用同一套衬线字族。 */
+.article__body .art-p strong,
+.article__body .art-ref strong {
+  font-family: var(--serif);
+  font-weight: 700;
+  color: var(--c-ink);
+}
+
+.article__body .art-h2 {
+  font: 700 19px/28px var(--serif);
+  color: var(--c-ink);
+  letter-spacing: var(--ls-heading);
+  margin: 20px 0 12px;
+}
+
+/* 二级小标题（2026-12-06 新增）：正文原本只有 h2 一档，CF40 那篇是三档标题
+   （3 个居中大标题 + 9 个小标题），平铺成同一档就看不出层级。
+   这里只给 h3 比 h2 小一档、上间距略收，字重与字族不变。 */
+.article__body .art-h3 {
+  font: 700 17px/26px var(--serif);
+  color: var(--c-ink);
+  letter-spacing: var(--ls-heading);
+  margin: 18px 0 10px;
+}
+
+.article__body .art-quote {
+  font: 400 15px/24px var(--serif);
+  color: var(--c-ink-2);
+  letter-spacing: var(--ls-body);
+  border-left: 3px solid var(--c-accent);
+  padding-left: 14px;
+  margin: 4px 0 16px;
+}
+
+/* 公众号配图按数据层给的 width（80%）收窄，收窄后不再铺满正文列。
+   居中放置，否则右侧会空出一大块、看起来像排版错位（2026-11-04 用户确认居中）。
+   图注跟随图片对齐，避免图片居中而说明文字贴左边。 */
+.article__body .art-figure {
+  margin: 8px 0 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 靠左配图（仅三折人生，2026-11-19 用户定）：数据层 article.imgAlign = 'left' 时
+   app.js 给 figure 加 .art-figure--left —— 左边贴正文列、右侧留白。
+   宽度仍由块上的 max-width（70%）决定，图注本就左对齐，无需另改。 */
+.article__body .art-figure--left {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+.article__body .art-figure img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 图片说明：灰色小字，左对齐、紧贴图片（2026-11-02 用户定：不要居中，字号调大一档）。
+   13px 比正文 15px 小一档但仍清晰可读；颜色 --c-ink-2（#6e6e6e）白底对比度 5.1，满足 WCAG AA。
+   这段是全站唯一的图注样式，所有文章共用，不要在各文章里单独写。 */
+.article__body .art-figure figcaption {
+  font: 400 13px/20px var(--serif);
+  color: var(--c-ink-2);
+  text-align: left;
+  margin-top: 6px;
+}
+
+/* 图注内链（2026-11-13）：部分图注实为「视频注」——DW 原文那里是视频，
+   本站不播视频，改用海报图 + 图注文字做成超链接指向源站视频页。
+   视觉上保持灰色衬线小字，仅加下划线示意可点；hover / 键盘聚焦时变品牌蓝，避免与普通图注混淆。 */
+.article__body .art-cap-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(0, 0, 0, .32);
+  text-underline-offset: 2px;
+  transition: color .15s ease, text-decoration-color .15s ease;
+}
+.article__body .art-cap-link:hover,
+.article__body .art-cap-link:focus-visible {
+  color: var(--c-accent);
+  text-decoration-color: currentColor;
+}
+.article__body .art-cap-link:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 2px;
+}
+
+/* 参考文献里的原载链接（2026-12-05）：与图注链接同一档下划线、不另起色 ——
+   它属于辅助文字，抢眼会破坏正文收尾的轻重。 */
+.article__body .art-ref-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(0, 0, 0, .32);
+  text-underline-offset: 2px;
+  transition: color .15s ease, text-decoration-color .15s ease;
+}
+.article__body .art-ref-link:hover,
+.article__body .art-ref-link:focus-visible {
+  color: var(--c-accent);
+  text-decoration-color: currentColor;
+}
+.article__body .art-ref-link:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 2px;
+}
+
+/* ---------- 图集（2026-11-12 起，对齐 DW 原文的相册形态） ----------
+   结构：舞台(stage) → 轨道(track, 横向排列的 slide) / 左右按钮 / 计数
+   → 图注区（每张一条，只显示当前那张的）。
+   轨道用 overflow:hidden + translateX 位移，所有图一次渲染好，切换不闪白。
+   图片统一由 DW 提供 1199×674 同尺寸，无需做 object-fit 裁切。
+
+   2026-11-13：去掉图集级「标题 / 导语」。DW 原文里这两句（「双十一购物节：中国消费者
+   不再狂欢」+「从光棍节到剁手节…」）是**第一张图自己的**短标题与图注，不是整个相册的
+   抬头；每张图各带三段文字。 */
+.article__body .gallery {
+  margin: 20px 0 24px;
+}
+
+.article__body .gallery__stage {
+  position: relative;
+  overflow: hidden;
+  background: var(--c-subtle);
+  /* 轨道位移时边缘不能漏出后面的图 */
+}
+
+.article__body .gallery__track {
+  display: flex;
+  transition: transform .32s cubic-bezier(.4, 0, .2, 1);
+  will-change: transform;
+}
+
+/* flex:0 0 100% 让每张图独占舞台宽度；轨道宽度因此是 N×100%。 */
+.article__body .gallery__slide {
+  flex: 0 0 100%;
+  min-width: 0;
+}
+
+.article__body .gallery__slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 左右按钮：半透明深底白箭头，压在图片左右边缘垂直居中。
+   用 rgba 而不是纯色，深浅两张图上都能看清；hover 时加深一档。 */
+.article__body .gallery__nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, .45);
+  color: #fff;
+  font: 400 24px/1 var(--sans);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background .16s;
+}
+
+.article__body .gallery__nav:hover:not(:disabled) {
+  background: rgba(0, 0, 0, .68);
+}
+
+/* 到头置灰但保留占位（visibility 不改布局），避免按钮忽隐忽现 */
+.article__body .gallery__nav:disabled {
+  opacity: .28;
+  cursor: default;
+}
+
+.article__body .gallery__nav--prev { left: 10px; }
+.article__body .gallery__nav--next { right: 10px; }
+
+/* 计数器：右下角，压一层深底保证在任何图上都可读 */
+.article__body .gallery__count {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 3px 9px;
+  border-radius: 11px;
+  background: rgba(0, 0, 0, .55);
+  color: #fff;
+  font: 400 12px/16px var(--sans);
+  letter-spacing: .02em;
+}
+
+/* 图注区：所有图注都渲染，只显示当前那条，高度取最高的那条，
+   切换时下面的正文不会跟着上下跳。 */
+.article__body .gallery__caps {
+  position: relative;
+  margin-top: 8px;
+}
+
+.article__body .gallery__cap {
+  display: none;
+  font: 400 13px/20px var(--serif);
+  color: var(--c-ink-2);
+  letter-spacing: var(--ls-body);
+}
+
+.article__body .gallery__cap.is-on {
+  display: block;
+}
+
+/* 每张图的短标题（DW 的 h2.headline，如「“双十一”的由来」）。
+   比图注正文重一档、颜色用主文字色，和下面那行长图注分得开。
+   字体族跟图注/来源统一用衬线（2026-11-13 用户要求图注区全部衬线）。 */
+.article__body .gallery__cap-title {
+  display: block;
+  font: 600 14px/21px var(--serif);
+  color: var(--c-ink);
+  letter-spacing: .01em;
+  margin: 0 0 2px;
+}
+
+.article__body .gallery__cap-text {
+  display: block;
+}
+
+/* 「图像来源: …」单独一行、比图注再淡一档，与 DW 原文的 <small> 排布一致 */
+.article__body .gallery__credit {
+  display: block;
+  margin-top: 4px;
+  font: 400 12px/18px var(--serif);
+  color: var(--c-ink-2);
+}
+
+/* 窄屏：按钮缩小、贴边，计数挪到左上，避免盖住图注 */
+@media (max-width: 700px) {
+  .article__body .gallery__nav {
+    width: 32px;
+    height: 32px;
+    font-size: 19px;
+  }
+  .article__body .gallery__nav--prev { left: 6px; }
+  .article__body .gallery__nav--next { right: 6px; }
+  .article__body .gallery__count {
+    right: auto;
+    left: 8px;
+    bottom: 8px;
+  }
+}
+
+/* 参考文献：与图注同一档灰色小字（2026-11-02 用户要求）。
+   字号/颜色刻意跟 figcaption 保持一致，改一处另一处要同步；
+   行距略松、段间距压到 2px，多条文献读起来是「一列」而不是「一堆段落」。 */
+.article__body .art-ref {
+  font: 400 13px/20px var(--serif);
+  color: var(--c-ink-2);
+  letter-spacing: var(--ls-body);
+  text-align: left;
+  margin: 0 0 2px;
+}
+
+/* 署名行「文｜某某」：原文就是灰色小字（15px 灰），站内归到辅助文字这一档
+   （与图注/参考文献同族 13px 灰，2026-12-03 用户指出此前被当正文黑体渲染）。
+   下留 18px 正常段距 —— 它夹在导语与正文之间，不能沿用 ref 的 2px 紧凑行距。 */
+.article__body .art-byline {
+  font: 400 13px/20px var(--serif);
+  color: var(--c-ink-2);
+  letter-spacing: var(--ls-body);
+  margin: 0 0 18px;
+}
+
+/* 免责声明降级成 ref（13px 灰）后，若后面还跟着正文（原文在「市场有风险，
+   投资需谨慎！」之后又补了一段），两者会只隔 22px 粘在一起 —— 灰小字像是
+   下一段的注释。这里给后一段补足到正常段距，让免责声明成为清晰的结束线。 */
+.article__body .art-ref + .art-p {
+  margin-top: 20px;
+}
+
+/* 文章页「延伸阅读」：标题两行截断，整行可点 */
+a.toc__row {
+  text-decoration: none;
+}
+
+.toc__row--news {
+  height: auto;
+  min-height: 28px;
+  padding: 6px 10px;
+  align-items: flex-start;
+}
+
+.toc__row--news span {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 19px;
+}
+
+/* 延伸阅读的序号（2026-11-07 用户要求「标题前面加上序号」）。
+   序号是 .toc__row--news 里的第一个 span，会被上面那条 `span` 规则命中 ——
+   那条给标题做 2 行截断（display:-webkit-box），套在序号上会把它撑成块级、
+   丢掉固定宽度。而且 `+ span` 选不到它（它是首个 span），所以对标题改用
+   `span + span`，序号则在这里显式复位。
+   宽度固定 16px：1 位与 2 位数字都占同样位置，标题左边缘逐行对齐。
+   字体/字号与标题完全一致（见块内说明），靠颜色浅一档区分层级。 */
+.toc__row--news > .toc__idx {
+  display: block;
+  flex: 0 0 16px;
+  width: 16px;
+  -webkit-line-clamp: unset;
+  -webkit-box-orient: unset;
+  overflow: visible;
+  color: var(--c-ink-2);
+  text-align: left;
+  /* —— 序号与标题同字号同字体（2026-11-07 用户选定）——
+
+     原先序号是 Inter 12px、标题是衬线 13px。两种字形高度本来就不同
+     （数字 cap 约 8.7px，汉字约 9.4px），所以「顶部齐」和「底部齐」只能二选一，
+     调 transform 只是把误差在上下两端来回搬 —— 用户两次反馈都源于此。
+
+     现在数字直接用标题的字体栈与字号：`font: 400 13px/19px var(--serif)`，
+     字形高度与标题完全一致，顶部与底部同时对齐，不再需要任何位移补偿。
+     字号/字重/字体栈三处都必须与 .toc__row 的 font 保持一致，改标题那一处时同步这里。
+
+     颜色仍用 --c-ink-2（比标题浅一档），靠颜色区分序号与正文，不靠字体差异。 */
+  font: 400 13px/19px var(--serif);
+}
+
+/* 标题这一侧收窄到 `span + span`，避免上面的通用规则继续命中序号 */
+.toc__row--news span + span {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.toc__row--empty {
+  height: auto;
+  padding: 6px 10px;
+  color: var(--c-ink-2);
+  cursor: default;
+}
+
+.toc__row--empty:hover {
+  background: none;
+}
+
+/* ==========================================================================
+   正文随列宽等比缩放（2026-11-17）
+   --------------------------------------------------------------------------
+   此前正文字号恒为 15px，而正文列宽随视口在 350~881px 间变化，图片又按
+   列宽百分比铺满，于是「图跟着缩、字不动」，同一篇文章在不同窗口宽度下
+   图文比例不一致。改为以正文容器宽度为基准（container query + cqi）：
+     805px 列 × 1.8634cqi = 15px  ← 设计稿值，在 1440 视口精确复原
+   上下加 clamp 兜底，窄屏不至于缩到看不清、宽屏不至于胀大。
+   ========================================================================== */
+.article__body {
+  container-type: inline-size;
+}
+
+.article__body .art-p,
+.article__body .art-quote {
+  font-size: clamp(13px, 1.8634cqi, 17px);
+  line-height: 1.6;
+}
+
+.article__body .art-h2 {
+  font-size: clamp(16px, 2.3602cqi, 21px);
+  line-height: 1.474;
+}
+
+.article__body .art-ref,
+.article__body .art-byline,
+.article__body .art-figure figcaption,
+.article__body .gallery__cap,
+.article__body .gallery__credit {
+  font-size: clamp(11px, 1.615cqi, 14px);
+  line-height: 1.54;
+}
+
+.article__body .gallery__cap-title {
+  font-size: clamp(12px, 1.7391cqi, 15px);
+  line-height: 1.5;
+}
+
+/* 晨报正文与文章正文用同一套缩放（2026-11-17 用户要求「全部用同一套」）
+   --------------------------------------------------------------------------
+   晨报条目是 .item__text（序号列 22px + 间距），文章是 .art-p。
+   两条线都锚在「805px 列 = 15px」：1.8634cqi x 805 = 15.00px。
+   容器取 .article__col（晨报详情没有 .article__body 这一层）；
+   文章页里 .article__body 自己也是容器，就近匹配，互不影响。
+   ========================================================================== */
+.article__col {
+  container-type: inline-size;
+}
+
+.item__text {
+  font-size: clamp(13px, 1.8634cqi, 17px);
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   统一字号基准（2026-11-17，第三次修正）
+   --------------------------------------------------------------------------
+   三处正文此前各用各的：
+     首页预览 .row__text 15px 固定 / 晨报详情 .item__text 15px 固定 /
+     文章详情 .art-p 按容器 cqi 缩放。
+   容器宽各不相同（feed 820 / 详情列 805），只要锚在「各自容器」就永远对不齐。
+   改为锚在**视口**：15px 从 1233px 视口起封顶，往下线性降到 720px 视口的 13px。
+     1233 → 15.00px   1024 → 14.19px   720 → 13.00px
+   三处共用 var(--fs-body)，逐档必然相等。图片仍按列宽铺满，图文比例保持同步。
+   ========================================================================== */
+:root {
+  --fs-body: clamp(13px, calc(10.2px + 0.39vw), 15px);
+}
+
+/* 三处正文的容器统一继承基准字号 */
+.article__col,
+.article__body,
+.card__body {
+  font-size: var(--fs-body);
+}
+
+/* 首页预览条目 + 晨报详情条目：吃父级基准 */
+.row__text,
+.item__text {
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+/* 文章正文：以基准为 1em 派生各级 */
+.article__body .art-p,
+.article__body .art-quote {
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+.article__body .art-h2 {
+  font-size: 1.2667em;   /* 19 / 15 */
+  line-height: 1.474;
+}
+
+.article__body .art-h3 {
+  font-size: 1.1333em;   /* 17 / 15，与 h2 的 19 拉开一档 */
+  line-height: 1.529;
+}
+
+.article__body .art-ref,
+.article__body .art-byline,
+.article__body .art-figure figcaption,
+.article__body .gallery__cap,
+.article__body .gallery__credit {
+  font-size: 0.8667em;   /* 13 / 15 */
+  line-height: 1.54;
+}
+
+.article__body .gallery__cap-title {
+  font-size: 1.0769em;   /* 14 / 13 */
+  line-height: 1.5;
+}
+
+
+/* ---------- 版心收窄（2026-11-21 第二轮）----------
+   首轮「只缩正文列 ×0.8」在正文列与右栏之间留下大片空白；本轮改为整体收窄：
+   .subnav/.main/.article 容器 max-width 1320（内容 1000）居中、.rule 按内容宽居中，
+   全局生效（不再需要 >1441 的媒体查询，原超宽屏块已删除，其 1440/1120 值会盖掉新值）。
+   保留两条铁律：.rule 的缩进靠 margin，改居中必须连窄屏媒体查询里的 margin 一起改；
+   别用「--gutter: calc((100% - Npx)/2)」——自定义属性里的百分比 calc
+   在 padding 上整条失效变 0（IACVT）。
+
+/* ---------------- 数据栏目：折线图（2026-11-22，同日精细化） ----------------
+   一行三幅；文字与数字全部走衬线（图表属阅读性内容，与正文同一套字）。
+   折线 1.5px + 渐变面积；端点圆用 HTML 元素定位 —— SVG 用了
+   preserveAspectRatio="none" 横向拉伸，画在里面的圆会变椭圆。 */
+.main--single { display: block; }
+.main--single .feed { flex: none; width: 100%; max-width: none; }
+
+/* 数据页两节（宏观经济 / 金融数据）之间留一段空行间隔（2026-11-26 用户要求）。
+   必须写成复合选择器：下面 .chart-head 的 margin 简写会把 margin-top 归零。 */
+.chart-head.chart-head--sec { margin-top: 48px; }
+.chart-head { display: flex; align-items: baseline; justify-content: space-between;
+              gap: 16px; margin: 0 0 20px; padding-bottom: 12px;
+              border-bottom: 1px solid var(--c-line); }
+.chart-head__title { margin: 0; font: 600 17px/24px var(--serif);
+                     letter-spacing: var(--ls-heading); color: var(--c-ink); }
+.chart-head__meta { margin: 0; font: 400 12.5px/20px var(--serif); color: var(--c-ink-2);
+                    letter-spacing: var(--ls-body);
+                    font-variant-numeric: lining-nums tabular-nums; }
+
+/* 2026-11-24：宏观区两列（宏观卡占一列，右侧留白，后续宏观指标补位）。
+   2026-11-26 用户定：除宏观经济外一律三列——金融数据四个二级分组，每组正好三张。 */
+.charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 720px)  { .charts { grid-template-columns: 1fr; } }
+
+.charts--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1100px) { .charts--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px)  { .charts--3 { grid-template-columns: 1fr; } }
+
+/* 二级分组标题：股市 · 国内 / 股市 · 亚太 / 股市 · 美国 / 现货与期货 */
+.chart-group__title { margin: 28px 0 12px; font: 600 13.5px/20px var(--serif);
+                      color: var(--c-ink); letter-spacing: var(--ls-heading); }
+.chart-head--sec + .chart-group__title { margin-top: 18px; }
+
+.chart-card { border: 1px solid var(--c-line); border-radius: 8px;
+              padding: 13px 14px 10px; background: var(--c-canvas); }
+/* 卡头右栏「年初至今」块与宏观卡的同比块同规格：灰标签 + 彩值，与主数值底边对齐 */
+.chart-card__head { display: flex; align-items: flex-end;
+                    justify-content: space-between; gap: 8px; }
+.chart-card__head > div:first-child { min-width: 0; }
+.chart-card__label { font: 400 12.5px/19px var(--serif); color: var(--c-ink-2);
+                     letter-spacing: var(--ls-body);
+                     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+                     max-width: 100%; }
+/* 三列小卡整体比宏观卡小一档：这组的标签 10px / 数值 12.5px（宏观是 11.5 / 15），
+   主数值本身也是 19px（宏观 22px），比例才对得上。 */
+.chart-card__stat { text-align: right; white-space: nowrap;
+                    font: 400 10px/15px var(--serif); color: var(--c-ink-2);
+                    letter-spacing: 0.01em;
+                    font-variant-numeric: lining-nums tabular-nums; }
+.chart-card__stat b { display: block; font: 400 12.5px/19px var(--serif); }
+.chart-card__stat b.is-up { color: var(--c-up); }
+.chart-card__stat b.is-down { color: var(--c-down); }
+.chart-card__stat b.is-flat { color: var(--c-ink-2); }
+.chart-card__value { margin: 4px 0 2px; font: 400 19px/26px var(--serif);
+                     color: var(--c-ink); letter-spacing: 0.01em;
+                     font-variant-numeric: lining-nums tabular-nums; }
+
+/* 绘图区左侧留 36px 给纵轴刻度；SVG 与端点放在内层 canvas 里，
+   这样端点的百分比定位相对的是「绘图区」，不会被刻度那一栏带偏。 */
+/* 绘图区高度跟着列数走：宏观两列 150px；金融数据三列 112px（宽高比与原设计一致） */
+.chart-card__plot { position: relative; height: 150px; margin: 4px 0 6px; }
+@media (max-width: 1000px) { .chart-card__plot { height: 126px; } }
+@media (max-width: 720px)  { .chart-card__plot { height: 104px; } }
+.charts--3 .chart-card__plot { height: 112px; }
+@media (max-width: 1100px) { .charts--3 .chart-card__plot { height: 126px; } }
+@media (max-width: 720px)  { .charts--3 .chart-card__plot { height: 104px; } }
+.chart-card__canvas { position: absolute; left: 36px; right: 0; top: 0; bottom: 0; }
+.chart-card__plot svg { position: absolute; inset: 0; display: block;
+                        width: 100%; height: 100%; }
+/* 刻度层与画布层：刻度不动，画布可左右拖动 */
+.chart-card__ticks { position: absolute; inset: 0; pointer-events: none; }
+.chart-card__canvas { cursor: grab; touch-action: pan-y; }
+.chart-card__canvas.is-dragging { cursor: grabbing; }
+
+/* 行情卡悬停：竖向参考线 + 吸附点 + 数值提示（2026-12-02 新增，视觉沿用宏观卡，字号小一档） */
+.chart-card__guide { position: absolute; top: 0; bottom: 0; width: 1px; margin-left: -0.5px;
+                     background: var(--c-line); opacity: 0; pointer-events: none; }
+.chart-card__hd { position: absolute; width: 5px; height: 5px; border-radius: 50%;
+                  transform: translate(-50%, -50%); background: var(--c-canvas);
+                  border: 1px solid currentColor; opacity: 0; pointer-events: none; }
+.chart-card__hd.is-up { color: var(--c-up); }
+.chart-card__hd.is-down { color: var(--c-down); }
+.chart-card__hd.is-flat { color: var(--c-ink-2); }
+.chart-card__tip { position: absolute; z-index: 3; opacity: 0; pointer-events: none;
+                   padding: 4px 7px; border: 1px solid var(--c-line);
+                   border-radius: 4px; background: var(--c-canvas);
+                   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+                   font: 400 10.5px/15px var(--serif); color: var(--c-ink);
+                   font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.chart-card__tip b { font-weight: 600; }
+/* 横轴：月份标签（当月第一个交易日）+ 最右端的具体日期 */
+.chart-xlab { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
+.chart-xlab.is-end { transform: translateX(-100%); color: var(--c-ink); }
+
+.chart-xlab.is-start { transform: none; color: var(--c-ink); }
+/* 纵轴刻度：HTML 定位（SVG 横向拉伸会把字压扁） */
+.chart-tick { position: absolute; left: 0; width: 30px;
+              transform: translateY(-50%); text-align: right;
+              font: 400 10.5px/13px var(--serif); color: var(--c-ink-2);
+              letter-spacing: 0.01em;
+              font-variant-numeric: lining-nums tabular-nums;
+              white-space: nowrap; }
+/* 水平网格线：中间刻度极淡，最底一条稍深充当基线 */
+.chart-grid { stroke: var(--c-line); stroke-width: 0.5; opacity: 0.75;
+              vector-effect: non-scaling-stroke; }
+.chart-line { fill: none; stroke-width: 1.5; stroke-linejoin: round;
+              stroke-linecap: round; vector-effect: non-scaling-stroke; }
+/* 底部基线（最低一条刻度线）：比中间网格稍深，交代「有底」 */
+.chart-base { stroke: var(--c-line); stroke-width: 0.5; stroke-opacity: 0.9;
+              vector-effect: non-scaling-stroke; }
+.chart-line.is-up { stroke: var(--c-up); }
+.chart-line.is-down { stroke: var(--c-down); }
+.chart-line.is-flat { stroke: var(--c-ink-2); }
+/* 端点：HTML 元素永远正圆；外圈用画布色描边，压在线之上不糊 */
+.chart-dot { position: absolute; width: 5px; height: 5px; border-radius: 50%;
+             transform: translate(-50%, -50%);
+             box-shadow: 0 0 0 2px var(--c-canvas); }
+.chart-dot.is-up { background: var(--c-up); }
+.chart-dot.is-down { background: var(--c-down); }
+.chart-dot.is-flat { background: var(--c-ink-2); }
+
+.chart-card__axis { margin-left: 36px; height: 16px; position: relative;
+                    font: 400 11px/16px var(--serif); color: var(--c-ink-2);
+                    letter-spacing: var(--ls-body);
+                    font-variant-numeric: lining-nums tabular-nums; }
+.chart-card--empty { display: flex; flex-direction: column; justify-content: center;
+                     min-height: 180px; }
+.chart-card__hint { font: 400 12.5px/20px var(--serif); color: var(--c-ink-2); }
+.chart-empty { padding: 56px 0; text-align: center;
+               font: 400 14px/24px var(--serif); color: var(--c-ink-2); }
+
+/* ---------------- 数据栏目：宏观整幅卡（2026-11-24 新增） ----------------
+   全国固定资产投资 2016—2026，11 个年度点。三列小卡放不下年份轴（见 .chart-card），
+   所以单独占一整幅，排在「行情走势」之前。
+   几何一律按百分比落位：SVG 用 preserveAspectRatio="none" 横向拉伸，画进 SVG 的
+   圆会被压成椭圆，所以端点 / 刻度 / 年份标签全部是 HTML 元素。 */
+/* 宏观卡与行情卡同规格、同处两列网格（2026-11-24 用户定：全部图表两列） */
+.macro-card { border: 1px solid var(--c-line); border-radius: 8px;
+              padding: 13px 14px 10px; background: var(--c-canvas); }
+/* 右栏同比与左栏「36.48 万亿元」的底边对齐（不是与指标名对齐） */
+.macro-card__head { display: flex; align-items: flex-end; justify-content: space-between;
+                    gap: 20px; }
+.macro-card__label { font: 400 13px/20px var(--serif); color: var(--c-ink-2);
+                     letter-spacing: var(--ls-body); }
+.macro-card__value { margin: 3px 0 0; font: 400 22px/30px var(--serif); color: var(--c-ink);
+                     letter-spacing: 0.01em;
+                     font-variant-numeric: lining-nums tabular-nums; }
+.macro-card__value .u { margin-left: 4px; font-size: 13px; color: var(--c-ink-2);
+                        letter-spacing: 0; }
+/* 同比：标签与数值都比行情卡再小一号（2026-11-25 用户定） */
+.macro-card__stat { text-align: right; font: 400 11.5px/18px var(--serif);
+                    color: var(--c-ink-2);
+                    font-variant-numeric: lining-nums tabular-nums; }
+.macro-card__stat b { display: block; font: 400 15px/23px var(--serif); }
+.macro-card__stat b.is-up { color: var(--c-up); }
+.macro-card__stat b.is-down { color: var(--c-down); }
+.macro-card__stat b.is-flat { color: var(--c-ink-2); }
+
+/* 高度与 .chart-card__plot 同步，两列的卡片才齐平 */
+.macro-card__plot { position: relative; height: 150px; margin: 12px 0 0; }
+@media (max-width: 1000px) { .macro-card__plot { height: 126px; } }
+@media (max-width: 720px)  { .macro-card__plot { height: 104px; } }
+/* 纵轴刻度容器撑满整高：刻度 top% 直接按绘图区高度算，不能再内缩，否则整列会偏 */
+.macro-card__y { position: absolute; left: 0; top: 0; bottom: 0; width: 40px; }
+.macro-card__tick { position: absolute; right: 8px; transform: translateY(-50%);
+                    font: 400 10.5px/13px var(--serif); color: var(--c-ink-2);
+                    font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.macro-card__canvas { position: absolute; left: 46px; right: 6px; top: 0; bottom: 0; }
+.macro-card__canvas svg { position: absolute; inset: 0; display: block;
+                          width: 100%; height: 100%; }
+/* 年份轴独立成行（放在绘图区下方）：半幅宽度下若留在绘图区内，最底刻度会和年份挤一行 */
+.macro-card__x { position: relative; height: 16px; margin: 5px 6px 0 46px; }
+.macro-card__xt { position: absolute; top: 0; transform: translateX(-50%);
+                  font: 400 11px/16px var(--serif); color: var(--c-ink-2);
+                  font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+/* 半幅宽度放不下 11 个年份标签：隔年一标，2016 与 2026/10 都在奇数位，自然保留 */
+.macro-card__xt:nth-child(even) { display: none; }
+.macro-card__xt.is-last { color: var(--c-ink); }
+.macro-card__dot { position: absolute; width: 5px; height: 5px; border-radius: 50%;
+                   transform: translate(-50%, -50%); background: var(--c-accent);
+                   box-shadow: 0 0 0 2px var(--c-canvas); }
+/* 年内累计（2026 年 1—10 月）用空心点：与全年实心点区分，避免被读成腰斩 */
+.macro-card__dot--open { width: 9px; height: 9px; background: var(--c-canvas);
+                         box-shadow: none; border: 1.5px solid var(--c-accent); }
+.macro-card__tip { position: absolute; z-index: 3; opacity: 0; pointer-events: none;
+                   transition: opacity 0.1s; padding: 6px 9px; border: 1px solid var(--c-line);
+                   border-radius: 4px; background: var(--c-canvas);
+                   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+                   font: 400 11.5px/17px var(--serif); color: var(--c-ink);
+                   font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.macro-card__tip b { font-weight: 600; }
+.macro-card__tip i { font-style: normal; color: var(--c-ink-2); }
+/* 页脚两栏：左「数据来源」、右「单位」，与图表左右两端对齐 */
+.macro-card__src { display: flex; align-items: baseline; justify-content: space-between;
+                   gap: 12px; margin: 16px 0 0; padding-top: 12px;
+                   border-top: 1px solid var(--c-line);
+                   font: 400 11px/16px var(--serif); color: var(--c-ink-2);
+                   letter-spacing: var(--ls-body); }
+.macro-card__unit { white-space: nowrap; }
+
+@media (max-width: 720px) {
+  .macro-card__value { font-size: 22px; line-height: 30px; }
+}
+
+/* ============================================================
+   三折人生文章正文文字居中（2026-11-23 用户定）。
+   配图本就居中；这里把段落/小标题/免责声明一并居中。
+   按来源加 .article__body--center（app.js renderArticle），只影响该来源。
+   覆盖块放文件末尾，避免被前文同优先级规则盖掉（2026-11-21 教训）。 */
+.article__body--center .art-p,
+.article__body--center .art-h2,
+.article__body--center .art-h3,
+.article__body--center .art-ref,
+.article__body--center .art-quote {
+  text-align: center;
+}

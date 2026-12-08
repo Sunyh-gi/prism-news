@@ -1,0 +1,1182 @@
+{
+  "id": "weixin-lTghbmcMaRMS",
+  "source": "三折人生",
+  "title": "央行为啥踩刹车？外汇存款准备金到底啥意思？",
+  "author": "",
+  "publishedAt": "2026-11-04 08:00:00",
+  "url": "https://mp.weixin.qq.com/s/lTghbmcMaRMShMYCmdVcrQ",
+  "section": "macro",
+  "sectionName": "宏观",
+  "excerpt": "央行宣布自 2026 年 11 月 15 日起将外汇存款准备金率从 4% 上调至 6%。",
+  "entities": [
+    "外汇存款准备金率",
+    "央行",
+    "人民币升值",
+    "结售汇",
+    "外汇贷款"
+  ],
+  "blocks": [
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/01.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "央行发布公告，"
+    },
+    {
+      "type": "p",
+      "text": "为了加强金融机构外汇流动性管理，"
+    },
+    {
+      "type": "p",
+      "text": "2026年11月15日起上调外汇存款准备金率！",
+      "runs": [
+        {
+          "t": "2026年11月15日起上调",
+          "b": false
+        },
+        {
+          "t": "外汇存款准备金率",
+          "b": true
+        },
+        {
+          "t": "！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/02.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "外汇存款准备金率由现行的4%提高到6%。",
+      "runs": [
+        {
+          "t": "外汇存款准备金率",
+          "b": true
+        },
+        {
+          "t": "由现行的4%提高到6%。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "这也是近5年来，央行首次上调！"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/03.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "别急，我们从头说起吧。"
+    },
+    {
+      "type": "p",
+      "text": "在全球化的时代，企业不仅在国内做生意，也和外国人做生意，这就是贸易往来。",
+      "runs": [
+        {
+          "t": "在全球化的时代，企业不仅在国内做生意，也和",
+          "b": false
+        },
+        {
+          "t": "外国人",
+          "b": true
+        },
+        {
+          "t": "做生意，这就是",
+          "b": false
+        },
+        {
+          "t": "贸易往来",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/04.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "企业从国外赚来了外汇，",
+      "runs": [
+        {
+          "t": "企业从国外赚来了",
+          "b": false
+        },
+        {
+          "t": "外汇",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "那这些外汇该怎么用呢？"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/05.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "但在以前啊，外汇可不是你自己想存就能存的，"
+    },
+    {
+      "type": "p",
+      "text": "因为当时实行的是强制结售汇制度，企业和个人必须将多余的外汇卖给指定银行。",
+      "runs": [
+        {
+          "t": "因为当时实行的是",
+          "b": false
+        },
+        {
+          "t": "强制结售汇制度",
+          "b": true
+        },
+        {
+          "t": "，企业和个人必须将多余的外汇",
+          "b": false
+        },
+        {
+          "t": "卖给",
+          "b": true
+        },
+        {
+          "t": "指定银行。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/06.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "然后，指定银行又必须把高于国家外汇管理头寸的外汇在银行间市场卖出。",
+      "runs": [
+        {
+          "t": "然后，指定银行又",
+          "b": false
+        },
+        {
+          "t": "必须",
+          "b": true
+        },
+        {
+          "t": "把高于国家外汇管理头寸的外汇在银行间市场",
+          "b": false
+        },
+        {
+          "t": "卖出",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "而央行正是银行间市场的最大接盘者。",
+      "runs": [
+        {
+          "t": "而",
+          "b": false
+        },
+        {
+          "t": "央行",
+          "b": true
+        },
+        {
+          "t": "正是银行间市场的最大接盘者。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/07.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "不过，在2007年取消了强制结售汇制度，",
+      "runs": [
+        {
+          "t": "不过，在2007年取消了",
+          "b": false
+        },
+        {
+          "t": "强制结售汇制度",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "也就是说，现在企业和个人可以自行选择把外汇结汇换成人民币，也可以选择保留外汇存在银行。",
+      "runs": [
+        {
+          "t": "也就是说，现在企业和个人可以",
+          "b": false
+        },
+        {
+          "t": "自行",
+          "b": true
+        },
+        {
+          "t": "选择把外汇",
+          "b": false
+        },
+        {
+          "t": "结汇",
+          "b": true
+        },
+        {
+          "t": "换成人民币，也可以选择",
+          "b": false
+        },
+        {
+          "t": "保留",
+          "b": true
+        },
+        {
+          "t": "外汇存在银行。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/08.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而对于收到外汇的银行，"
+    },
+    {
+      "type": "p",
+      "text": "在一定要求下，亦可以选择保留这些外汇。",
+      "runs": [
+        {
+          "t": "在一定要求下，亦可以选择",
+          "b": false
+        },
+        {
+          "t": "保留",
+          "b": true
+        },
+        {
+          "t": "这些外汇。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/09.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "银行手里有了外汇，当然不会锁在保险柜里。"
+    },
+    {
+      "type": "p",
+      "text": "银行会把这些外币贷出去，从而赚取利息。",
+      "runs": [
+        {
+          "t": "银行会把这些外币",
+          "b": false
+        },
+        {
+          "t": "贷出去",
+          "b": true
+        },
+        {
+          "t": "，从而赚取利息。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/10.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "银行的这个行为，我们称为外汇贷款，",
+      "runs": [
+        {
+          "t": "银行的这个行为，我们称为",
+          "b": false
+        },
+        {
+          "t": "外汇贷款",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "就是指银行以外币为单位，向企业发放贷款。当然外汇贷款的审核、用途是有特别要求的，我们就不展开说了。",
+      "runs": [
+        {
+          "t": "就是指银行以",
+          "b": false
+        },
+        {
+          "t": "外币",
+          "b": true
+        },
+        {
+          "t": "为单位，向企业发放",
+          "b": false
+        },
+        {
+          "t": "贷款",
+          "b": true
+        },
+        {
+          "t": "。当然外汇贷款的审核、用途是有",
+          "b": false
+        },
+        {
+          "t": "特别要求",
+          "b": true
+        },
+        {
+          "t": "的，我们就不展开说了。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/11.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "为了控制风险，调节货币供应量，央行不会让银行把所有吸收的外汇存款都贷出去。",
+      "runs": [
+        {
+          "t": "为了",
+          "b": false
+        },
+        {
+          "t": "控制风险",
+          "b": true
+        },
+        {
+          "t": "，调节",
+          "b": false
+        },
+        {
+          "t": "货币供应量",
+          "b": true
+        },
+        {
+          "t": "，央行不会让银行把所有吸收的",
+          "b": false
+        },
+        {
+          "t": "外汇存款",
+          "b": true
+        },
+        {
+          "t": "都贷出去。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/12.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "央行规定，银行要把一定比例的外汇存款，交给央行保管。"
+    },
+    {
+      "type": "p",
+      "text": "交存的部分就被称为外汇存款准备金。",
+      "runs": [
+        {
+          "t": "交存的部分就被称为",
+          "b": false
+        },
+        {
+          "t": "外汇存款准备金",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/13.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而银行把外汇存在央行的比率，就被称为外汇存款准备金率。‍‍‍‍‍",
+      "runs": [
+        {
+          "t": "而银行把外汇存在央行的比率，就被称为",
+          "b": false
+        },
+        {
+          "t": "外汇存款准备金率",
+          "b": true
+        },
+        {
+          "t": "。‍‍‍‍‍",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/14.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "央行把这个比率调整为6%，就是说银行收到100元外汇，就要把其中的6元交给央行。‍‍‍‍"
+    },
+    {
+      "type": "p",
+      "text": "和一般的存款准备金不同，银行存放在央行的外汇存款准备金，是没有利息的。",
+      "runs": [
+        {
+          "t": "和一般的",
+          "b": false
+        },
+        {
+          "t": "存款准备金",
+          "b": true
+        },
+        {
+          "t": "不同，银行存放在央行的",
+          "b": false
+        },
+        {
+          "t": "外汇存款准备金",
+          "b": true
+        },
+        {
+          "t": "，是没有",
+          "b": false
+        },
+        {
+          "t": "利息",
+          "b": true
+        },
+        {
+          "t": "的。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/15.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "目前我国外汇存款余额大概1.2万亿美元。",
+      "runs": [
+        {
+          "t": "目前我国",
+          "b": false
+        },
+        {
+          "t": "外汇存款余额",
+          "b": true
+        },
+        {
+          "t": "大概1.2万亿美元。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "本次央行宣布把外汇存款准备金率提高了2%。"
+    },
+    {
+      "type": "p",
+      "text": "这就意味着银行大概要多上交给央行240亿美元。",
+      "runs": [
+        {
+          "t": "这就意味着银行大概要",
+          "b": false
+        },
+        {
+          "t": "多上交",
+          "b": true
+        },
+        {
+          "t": "给央行",
+          "b": false
+        },
+        {
+          "t": "240亿美元",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/16.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "你可能要问，"
+    },
+    {
+      "type": "p",
+      "text": "为啥现在要提高外汇存款准备金率呢？",
+      "runs": [
+        {
+          "t": "为啥现在要",
+          "b": false
+        },
+        {
+          "t": "提高",
+          "b": true
+        },
+        {
+          "t": "外汇存款准备金率呢？",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "这是因为前一段时间以来，"
+    },
+    {
+      "type": "p",
+      "text": "由于国内外诸多因素，人民币有加速升值压力。",
+      "runs": [
+        {
+          "t": "由于国内外诸多因素，人民币有加速",
+          "b": false
+        },
+        {
+          "t": "升值",
+          "b": true
+        },
+        {
+          "t": "压力。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/17.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这时候会出现两种情况："
+    },
+    {
+      "type": "h2",
+      "text": "情况1"
+    },
+    {
+      "type": "p",
+      "text": "一旦大家预测人民币未来会升值，自然愿意持有更多的人民币，市场结汇意愿就会增强，",
+      "runs": [
+        {
+          "t": "一旦大家",
+          "b": false
+        },
+        {
+          "t": "预测",
+          "b": true
+        },
+        {
+          "t": "人民币未来会",
+          "b": false
+        },
+        {
+          "t": "升值",
+          "b": true
+        },
+        {
+          "t": "，自然愿意持有更多的人民币，市场结",
+          "b": false
+        },
+        {
+          "t": "汇意愿",
+          "b": true
+        },
+        {
+          "t": "就会增强，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "大家就会纷纷选择把手头的外汇换成人民币。",
+      "runs": [
+        {
+          "t": "大家就会纷纷选择把手头的外汇",
+          "b": false
+        },
+        {
+          "t": "换成",
+          "b": true
+        },
+        {
+          "t": "人民币。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/18.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "大家都去换人民币，"
+    },
+    {
+      "type": "p",
+      "text": "就会造成人民币进一步升值的压力。",
+      "runs": [
+        {
+          "t": "就会造成人民币",
+          "b": false
+        },
+        {
+          "t": "进一步升值",
+          "b": true
+        },
+        {
+          "t": "的压力。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/19.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而且随着结汇后市场上人民币的流动性不断增大，将对央行控制人民币信贷的货币政策产生消极影响。",
+      "runs": [
+        {
+          "t": "而且随着结汇后市场上人民币的流动性不断增大，将对央行控制人民币信贷的",
+          "b": false
+        },
+        {
+          "t": "货币政策",
+          "b": true
+        },
+        {
+          "t": "产生消极影响。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/20.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "h2",
+      "text": "情况2"
+    },
+    {
+      "type": "p",
+      "text": "在人民币升值预期下，"
+    },
+    {
+      "type": "p",
+      "text": "很多企业还会增加外汇贷款。",
+      "runs": [
+        {
+          "t": "很多企业还会",
+          "b": false
+        },
+        {
+          "t": "增加外汇贷款",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/21.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "我们通过一个简单的场景来解释原因。"
+    },
+    {
+      "type": "p",
+      "text": "现在企业从银行借入100万元外汇，"
+    },
+    {
+      "type": "p",
+      "text": "假设根据当前汇率，100万元外汇相当于700万元人民币。",
+      "runs": [
+        {
+          "t": "假设根据当前",
+          "b": false
+        },
+        {
+          "t": "汇率",
+          "b": true
+        },
+        {
+          "t": "，100万元外汇相当于700万元人民币。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/22.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "等到要还款的时候，假设人民币真的升值了——100万元外汇只相当于600万元人民币，",
+      "runs": [
+        {
+          "t": "等到要还款的时候，假设人民币真的",
+          "b": false
+        },
+        {
+          "t": "升值",
+          "b": true
+        },
+        {
+          "t": "了——100万元外汇只相当于600万元人民币，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "这时候企业归还外汇欠款的借贷成本就降低了。",
+      "runs": [
+        {
+          "t": "这时候企业归还外汇欠款的",
+          "b": false
+        },
+        {
+          "t": "借贷成本",
+          "b": true
+        },
+        {
+          "t": "就降低了。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/23.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "当然，实际操作会比这个复杂。但不管怎么说，在人民币升值的情况下，企业更倾向于采用外汇贷款。",
+      "runs": [
+        {
+          "t": "当然，实际操作会比这个复杂。但不管怎么说，在人民币升值的情况下，企业更",
+          "b": false
+        },
+        {
+          "t": "倾向",
+          "b": true
+        },
+        {
+          "t": "于采用",
+          "b": false
+        },
+        {
+          "t": "外汇贷款",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "随着外汇贷款增加和贷款规模的扩张，就造成了外币供应量增加，结果会导致人民币继续升值。",
+      "runs": [
+        {
+          "t": "随着外汇贷款增加和贷款规模的扩张，就造成了",
+          "b": false
+        },
+        {
+          "t": "外币供应量增加",
+          "b": true
+        },
+        {
+          "t": "，结果会导致人民币继续",
+          "b": false
+        },
+        {
+          "t": "升值",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/24.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "基于这种情况，为了应对人民币升值，"
+    },
+    {
+      "type": "p",
+      "text": "要么增加人民币的供给，要么增加外汇的需求，",
+      "runs": [
+        {
+          "t": "要么",
+          "b": false
+        },
+        {
+          "t": "增加",
+          "b": true
+        },
+        {
+          "t": "人民币的",
+          "b": false
+        },
+        {
+          "t": "供给",
+          "b": true
+        },
+        {
+          "t": "，要么",
+          "b": false
+        },
+        {
+          "t": "增加",
+          "b": true
+        },
+        {
+          "t": "外汇的",
+          "b": false
+        },
+        {
+          "t": "需求",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "这次央行选择——"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/25.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "央行提高了外汇存款准备金率！",
+      "runs": [
+        {
+          "t": "央行提高了",
+          "b": false
+        },
+        {
+          "t": "外汇存款准备金率",
+          "b": true
+        },
+        {
+          "t": "！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "这一举措能达到如下目标：",
+      "runs": [
+        {
+          "t": "这一举措能达到如下",
+          "b": false
+        },
+        {
+          "t": "目标",
+          "b": true
+        },
+        {
+          "t": "：",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "/1/"
+    },
+    {
+      "type": "p",
+      "text": "可以回收银行体系的外汇流动性，锁定银行持有的外汇规模，减少银行向央行结汇需求，缓解人民币升值压力。",
+      "runs": [
+        {
+          "t": "可以",
+          "b": false
+        },
+        {
+          "t": "回收",
+          "b": true
+        },
+        {
+          "t": "银行体系的外汇流动性，",
+          "b": false
+        },
+        {
+          "t": "锁定",
+          "b": true
+        },
+        {
+          "t": "银行持有的外汇规模，减少银行向央行",
+          "b": false
+        },
+        {
+          "t": "结汇需求",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        },
+        {
+          "t": "缓解",
+          "b": true
+        },
+        {
+          "t": "人民币升值压力。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/26.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "h2",
+      "text": "/2/"
+    },
+    {
+      "type": "p",
+      "text": "可以让银行更多地保留一部分外汇资金用于上缴，减少银行发放外汇贷款。",
+      "runs": [
+        {
+          "t": "可以让银行更多地",
+          "b": false
+        },
+        {
+          "t": "保留",
+          "b": true
+        },
+        {
+          "t": "一部分外汇资金用于上缴，减少银行发放",
+          "b": false
+        },
+        {
+          "t": "外汇贷款",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "这样就使企业获得外汇贷款相对减少，对于抑制人民币过度升值能起到一定的作用。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/27.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "总之，通过调整外汇存款准备金率，"
+    },
+    {
+      "type": "p",
+      "text": "能发挥稳定人民币汇率的作用。"
+    },
+    {
+      "type": "p",
+      "text": "最后，"
+    },
+    {
+      "type": "p",
+      "text": "我们总结下主要内容："
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/28.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "好了，"
+    },
+    {
+      "type": "p",
+      "text": "今天就说到这儿吧。"
+    },
+    {
+      "type": "ref",
+      "text": "市场有风险，投资需谨慎！"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/31.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "调整存款准备金率属于相对猛烈的货币政策工具，所以有“巨斧”的称号，",
+      "runs": [
+        {
+          "t": "调整存款准备金率属于相对猛烈的",
+          "b": false
+        },
+        {
+          "t": "货币政策工具",
+          "b": true
+        },
+        {
+          "t": "，所以有“",
+          "b": false
+        },
+        {
+          "t": "巨斧",
+          "b": true
+        },
+        {
+          "t": "”的称号，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "各国央行在使用中都会比较谨慎。"
+    },
+    {
+      "type": "p",
+      "text": "本次调整后，离岸人民币应声下跌200点。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/32.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-lTghbmcMaRMS/33.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "记住，"
+    },
+    {
+      "type": "p",
+      "text": "不要赌人民币汇率单边升值或者贬值，"
+    },
+    {
+      "type": "p",
+      "text": "央行会重点防范汇率短期大幅波动！"
+    }
+  ],
+  "related": [
+    "caixin-weekly-202641-rmb",
+    "weixin-sERs2o5JFWbe",
+    "weixin-ya94Jt15vY21"
+  ]
+}

@@ -1,0 +1,1115 @@
+{
+  "id": "weixin-ZYSlC0oY0ViK",
+  "source": "三折人生",
+  "title": "规则大改？为啥这些基金要降低门槛？",
+  "author": "",
+  "publishedAt": "2026-10-15 11:16:06",
+  "url": "https://mp.weixin.qq.com/s/ZYSlC0oY0ViKsGcwLcxfxA",
+  "section": "data",
+  "sectionName": "金融",
+  "excerpt": "证监会发布《公开募集证券投资基金运作管理办法》征求意见稿，是该办法实施 12 年来的首次全面修订。",
+  "entities": [
+    "公募基金",
+    "证监会",
+    "公开募集证券投资基金运作管理办法",
+    "LPR",
+    "基金经理",
+    "投资者"
+  ],
+  "blocks": [
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/01.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/02.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/03.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "在投资领域，如果我们没考虑好具体投啥，"
+    },
+    {
+      "type": "p",
+      "text": "通常希望有专业人士帮我们选择。",
+      "runs": [
+        {
+          "t": "通常希望有",
+          "b": false
+        },
+        {
+          "t": "专业人士",
+          "b": true
+        },
+        {
+          "t": "帮我们选择。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "买基金，其实正是采用这种方式。",
+      "runs": [
+        {
+          "t": "买基金",
+          "b": true
+        },
+        {
+          "t": "，其实正是采用这种方式。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/04.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "买基金作为一种理财方式，也就是很多人把钱集中交给专业的基金管理人，统一由其凭借专业能力去投资股票、债券等各类资产。",
+      "runs": [
+        {
+          "t": "买基金作为一种",
+          "b": false
+        },
+        {
+          "t": "理财方式",
+          "b": true
+        },
+        {
+          "t": "，也就是很多人把钱集中交给专业的",
+          "b": false
+        },
+        {
+          "t": "基金管理人",
+          "b": true
+        },
+        {
+          "t": "，统一由其凭借专业能力去",
+          "b": false
+        },
+        {
+          "t": "投资",
+          "b": true
+        },
+        {
+          "t": "股票、债券等各类资产。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/05.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而基金产生的收益和风险由所有出资人一起分担。",
+      "runs": [
+        {
+          "t": "而基金产生的",
+          "b": false
+        },
+        {
+          "t": "收益",
+          "b": true
+        },
+        {
+          "t": "和",
+          "b": false
+        },
+        {
+          "t": "风险",
+          "b": true
+        },
+        {
+          "t": "由所有出资人一起分担。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/06.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而最近基金圈出了个大事！"
+    },
+    {
+      "type": "p",
+      "text": "证监会发布《公开募集证券投资基金运作管理办法》的征求意见稿，这是该办法实施12年来迎来的全面大修！",
+      "runs": [
+        {
+          "t": "证监会发布《",
+          "b": false
+        },
+        {
+          "t": "公开募集证券投资基金运作管理办法",
+          "b": true
+        },
+        {
+          "t": "》的征求意见稿，这是该办法实施12年来迎来的全面大修！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/07.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "我们不妨简单说一说。"
+    },
+    {
+      "type": "p",
+      "text": "首先，问大家一个问题，"
+    },
+    {
+      "type": "p",
+      "text": "我们想去投资的话，一般有哪些投资类别？",
+      "runs": [
+        {
+          "t": "我们想去投资的话，一般有哪些",
+          "b": false
+        },
+        {
+          "t": "投资类别",
+          "b": true
+        },
+        {
+          "t": "？",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "主要有以下几种："
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/08.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "其实，基金管理人想要去投资的品种，"
+    },
+    {
+      "type": "p",
+      "text": "也大抵如此。"
+    },
+    {
+      "type": "p",
+      "text": "根据基金投资“品种”的不同，"
+    },
+    {
+      "type": "p",
+      "text": "我们可以把基金进行分类：",
+      "runs": [
+        {
+          "t": "我们可以把",
+          "b": false
+        },
+        {
+          "t": "基金",
+          "b": true
+        },
+        {
+          "t": "进行分类：",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/09.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "对于其中的混合基金，",
+      "runs": [
+        {
+          "t": "对于其中的",
+          "b": false
+        },
+        {
+          "t": "混合基金",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "可以进一步分类："
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/10.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/11.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "除了上面这些基金类别，还有一种被称为不动产投资信托基金，也就是REITs，我们以前详细说过，今天就不展开了。",
+      "runs": [
+        {
+          "t": "除了上面这些基金类别，还有一种被称为",
+          "b": false
+        },
+        {
+          "t": "不动产投资信托基金",
+          "b": true
+        },
+        {
+          "t": "，也就是REITs，我们以前详细说过，今天就不展开了。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "可见，基金的投资品种还是满丰富的。"
+    },
+    {
+      "type": "p",
+      "text": "然而，一个基金想要成立，要达到一定的门槛。",
+      "runs": [
+        {
+          "t": "然而，一个基金想要成立，要达到一定的",
+          "b": false
+        },
+        {
+          "t": "门槛",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/12.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "以往，对于股票基金等大部分基金，"
+    },
+    {
+      "type": "p",
+      "text": "成立的门槛是规模需要达到2亿元、",
+      "runs": [
+        {
+          "t": "成立的门槛是",
+          "b": false
+        },
+        {
+          "t": "规模",
+          "b": true
+        },
+        {
+          "t": "需要达到",
+          "b": false
+        },
+        {
+          "t": "2亿元",
+          "b": true
+        },
+        {
+          "t": "、",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "份额要达到2亿份。",
+      "runs": [
+        {
+          "t": "份额",
+          "b": true
+        },
+        {
+          "t": "要达到2亿份。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/13.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "之所以有门槛限制，主要是为了使基金具有一定的规模效应，收入能覆盖运作成本，规模过小的话抗风险能力也弱，容易触发清盘。",
+      "runs": [
+        {
+          "t": "之所以有门槛限制，主要是为了使基金具有一定的",
+          "b": false
+        },
+        {
+          "t": "规模效应",
+          "b": true
+        },
+        {
+          "t": "，收入能覆盖",
+          "b": false
+        },
+        {
+          "t": "运作成本",
+          "b": true
+        },
+        {
+          "t": "，规模过小的话",
+          "b": false
+        },
+        {
+          "t": "抗风险能力",
+          "b": true
+        },
+        {
+          "t": "也弱，容易触发清盘。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/14.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "但若成立门槛过高，也会造成一些不利影响。"
+    },
+    {
+      "type": "p",
+      "text": "比如，当遇到市场低迷的时候，投资人通常会变得更加谨慎，减少投资。",
+      "runs": [
+        {
+          "t": "比如，当遇到",
+          "b": false
+        },
+        {
+          "t": "市场低迷",
+          "b": true
+        },
+        {
+          "t": "的时候，投资人通常会变得更加谨慎，减少投资。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/15.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这就使一些具有长期投资价值的基金产品，因为短期市场情绪低迷，无法筹集到符合门槛要求的规模而难以成立。",
+      "runs": [
+        {
+          "t": "这就使一些具有",
+          "b": false
+        },
+        {
+          "t": "长期投资价值",
+          "b": true
+        },
+        {
+          "t": "的基金产品，因为短期市场情绪低迷，无法筹集到符合门槛要求的规模而",
+          "b": false
+        },
+        {
+          "t": "难以成立",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/16.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这时候，个别基金管理人会为了达到成立门槛，引入一些短期资金凑规模。",
+      "runs": [
+        {
+          "t": "这时候，个别基金管理人会为了达到成立门槛，引入一些",
+          "b": false
+        },
+        {
+          "t": "短期资金",
+          "b": true
+        },
+        {
+          "t": "凑规模。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "这并不是真实的投资需求，基金成立数天后就可能被赎回，增加了基金的不稳定性，影响投资人收益。",
+      "runs": [
+        {
+          "t": "这并不是真实的投资需求，基金成立数天后就可能被赎回，增加了基金的",
+          "b": false
+        },
+        {
+          "t": "不稳定性",
+          "b": true
+        },
+        {
+          "t": "，影响投资人收益。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/17.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而像股票这类权益投资，想要发现价值往往需要前瞻性，在低位布局更有机会获得更高的回报。",
+      "runs": [
+        {
+          "t": "而像股票这类权益投资，想要",
+          "b": false
+        },
+        {
+          "t": "发现价值",
+          "b": true
+        },
+        {
+          "t": "往往需要",
+          "b": false
+        },
+        {
+          "t": "前瞻性",
+          "b": true
+        },
+        {
+          "t": "，在低位布局更有机会获得更高的回报。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "如果适度降低基金成立门槛，能让那些具备长期投资价值的产品在市场低迷时顺利成立和运作。",
+      "runs": [
+        {
+          "t": "如果适度降低基金",
+          "b": false
+        },
+        {
+          "t": "成立门槛",
+          "b": true
+        },
+        {
+          "t": "，能让那些具备长期投资价值的产品在市场低迷时顺利成立和运作。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/18.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "如何解决这些问题呢？"
+    },
+    {
+      "type": "p",
+      "text": "所以这次新规，"
+    },
+    {
+      "type": "p",
+      "text": "降低了权益类基金成立门槛！",
+      "runs": [
+        {
+          "t": "降低",
+          "b": true
+        },
+        {
+          "t": "了权益类基金成立门槛！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/19.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "根据新规，股票基金、混合基金、基金中基金（FOF）等成立门槛，",
+      "runs": [
+        {
+          "t": "根据新规，",
+          "b": false
+        },
+        {
+          "t": "股票基金",
+          "b": true
+        },
+        {
+          "t": "、",
+          "b": false
+        },
+        {
+          "t": "混合基金",
+          "b": true
+        },
+        {
+          "t": "、",
+          "b": false
+        },
+        {
+          "t": "基金中基金",
+          "b": true
+        },
+        {
+          "t": "（FOF）等成立门槛，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "从原先规模2亿元、份额2亿份，分别降低至5000万元、5000万份。",
+      "runs": [
+        {
+          "t": "从原先规模2亿元、份额2亿份，分别降低至",
+          "b": false
+        },
+        {
+          "t": "5000万元",
+          "b": true
+        },
+        {
+          "t": "、",
+          "b": false
+        },
+        {
+          "t": "5000万份",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/20.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "门槛降低，也能让投资者拿到更多在底部就完成建仓的权益类基金份额，不用等到行情起来后再追高入场。",
+      "runs": [
+        {
+          "t": "门槛降低，也能让投资者拿到更多在底部就完成建仓的权益类基金份额，不用等到行情起来后再",
+          "b": false
+        },
+        {
+          "t": "追高入场",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/21.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而对于债券基金、货币市场基金、同业存单基金这类固定收益类的成立门槛不变，还是维持2亿元、2亿份的要求。",
+      "runs": [
+        {
+          "t": "而对于债券基金、货币市场基金、同业存单基金这类",
+          "b": false
+        },
+        {
+          "t": "固定收益类",
+          "b": true
+        },
+        {
+          "t": "的成立门槛不变，还是",
+          "b": false
+        },
+        {
+          "t": "维持",
+          "b": true
+        },
+        {
+          "t": "2亿元、2亿份的要求。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/22.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "但对于发起式基金并不受这个门槛限制。",
+      "runs": [
+        {
+          "t": "但对于",
+          "b": false
+        },
+        {
+          "t": "发起式基金",
+          "b": true
+        },
+        {
+          "t": "并不受这个门槛限制。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/23.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "所谓发起式基金，是指基金管理人在募集基金时，使用公司股东资金、公司固有资金、公司高级管理人员或者基金经理等人员资金认购基金的金额不少于1000万元，且持有期限不少于3年的基金。",
+      "runs": [
+        {
+          "t": "所谓",
+          "b": false
+        },
+        {
+          "t": "发起式基金",
+          "b": true
+        },
+        {
+          "t": "，是指",
+          "b": false
+        },
+        {
+          "t": "基金管理人",
+          "b": true
+        },
+        {
+          "t": "在募集基金时，使用公司股东资金、公司固有资金、公司高级管理人员或者基金经理等人员资金",
+          "b": false
+        },
+        {
+          "t": "认购",
+          "b": true
+        },
+        {
+          "t": "基金的金额不少于",
+          "b": false
+        },
+        {
+          "t": "1000万元",
+          "b": true
+        },
+        {
+          "t": "，且持有期限不少于",
+          "b": false
+        },
+        {
+          "t": "3年",
+          "b": true
+        },
+        {
+          "t": "的基金。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "简单理解，基金管理人用“自己的钱”参与“自己基金”的投资。",
+      "runs": [
+        {
+          "t": "简单理解，基金管理人用“",
+          "b": false
+        },
+        {
+          "t": "自己的钱",
+          "b": true
+        },
+        {
+          "t": "”参与“自己基金”的投资。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/24.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "虽然没有成立门槛要求，"
+    },
+    {
+      "type": "p",
+      "text": "但以前啊，对于发起式基金成立满3年，若规模还不足2亿元的，就需要强制清盘。",
+      "runs": [
+        {
+          "t": "但以前啊，对于发起式基金成立满3年，若规模还不足",
+          "b": false
+        },
+        {
+          "t": "2亿元",
+          "b": true
+        },
+        {
+          "t": "的，就需要",
+          "b": false
+        },
+        {
+          "t": "强制清盘",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/25.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "新规将这个规定删除了。",
+      "runs": [
+        {
+          "t": "新规将这个规定",
+          "b": false
+        },
+        {
+          "t": "删除",
+          "b": true
+        },
+        {
+          "t": "了。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "也就是说，以后发起式基金的退出门槛与其它普通基金一致，为需要长期培育的发起式基金产品提供了更公平的生存空间。",
+      "runs": [
+        {
+          "t": "也就是说，以后发起式基金的退出门槛与其它普通基金一致，为需要长期培育的发起式基金产品提供了更公平的",
+          "b": false
+        },
+        {
+          "t": "生存空间",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/26.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "不仅如此，新规拓宽了基金投资和创新空间。"
+    },
+    {
+      "type": "p",
+      "text": "比如，我们上面说过的基金中基金（FOF）主要投资其它基金，比重不能低于80%。",
+      "runs": [
+        {
+          "t": "比如，我们上面说过的",
+          "b": false
+        },
+        {
+          "t": "基金中基金",
+          "b": true
+        },
+        {
+          "t": "（FOF）主要投资其它基金，比重不能低于80%。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "但也不是啥其它基金都能投，FOF以前是不能投资“ETF联接基金”的。",
+      "runs": [
+        {
+          "t": "但也不是啥其它基金都能投，FOF以前是不能投资“",
+          "b": false
+        },
+        {
+          "t": "ETF联接基金",
+          "b": true
+        },
+        {
+          "t": "”的。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "（ETF联接基金我们以前说过，不展开了。）"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/27.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而如果一个基金不属于FOF，以前这类基金想要投资其它基金，",
+      "runs": [
+        {
+          "t": "而如果一个基金不属于FOF，以前这类基金想要投资",
+          "b": false
+        },
+        {
+          "t": "其它基金",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "比例上限是10%。",
+      "runs": [
+        {
+          "t": "比例上限是",
+          "b": false
+        },
+        {
+          "t": "10%",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/28.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而新规将该比例提升至30%。",
+      "runs": [
+        {
+          "t": "而新规将该比例提升至",
+          "b": false
+        },
+        {
+          "t": "30%",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/29.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "此外，新规还在防范基金风格漂移、构建“有进有出”行业生态、压实基金管理人责任等方面做出严格要求，力求重塑行业竞争格局。",
+      "runs": [
+        {
+          "t": "此外，新规还在防范基金",
+          "b": false
+        },
+        {
+          "t": "风格漂移",
+          "b": true
+        },
+        {
+          "t": "、构建“",
+          "b": false
+        },
+        {
+          "t": "有进有出",
+          "b": true
+        },
+        {
+          "t": "”行业生态、压实基金管理人",
+          "b": false
+        },
+        {
+          "t": "责任",
+          "b": true
+        },
+        {
+          "t": "等方面做出严格要求，力求重塑行业竞争格局。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/30.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "总之，新规体现了监管对有效创新的支持，有利于丰富产品供给、拓宽投资工具，更好适配不同投资者的风险偏好，满足养老金、保险资金、居民长期理财等多元需求。",
+      "runs": [
+        {
+          "t": "总之，新规体现了监管对",
+          "b": false
+        },
+        {
+          "t": "有效创新",
+          "b": true
+        },
+        {
+          "t": "的支持，有利于",
+          "b": false
+        },
+        {
+          "t": "丰富",
+          "b": true
+        },
+        {
+          "t": "产品供给、",
+          "b": false
+        },
+        {
+          "t": "拓宽",
+          "b": true
+        },
+        {
+          "t": "投资工具，更好",
+          "b": false
+        },
+        {
+          "t": "适配",
+          "b": true
+        },
+        {
+          "t": "不同投资者的风险偏好，",
+          "b": false
+        },
+        {
+          "t": "满足",
+          "b": true
+        },
+        {
+          "t": "养老金、保险资金、居民长期理财等多元需求。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "好了，今天就说到这儿。"
+    },
+    {
+      "type": "ref",
+      "text": "市场有风险，投资需谨慎！"
+    },
+    {
+      "type": "ref",
+      "text": "本文不构成任何投资建议。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/31.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/32.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/33.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-ZYSlC0oY0ViK/34.jpeg",
+      "width": "70%"
+    }
+  ],
+  "related": [
+    "hibor-20261029-fundq3",
+    "caixin-weekly-202640-insurance",
+    "caixin-weekly-202641-ma",
+    "weixin-nUsrgrDKbOR3"
+  ]
+}

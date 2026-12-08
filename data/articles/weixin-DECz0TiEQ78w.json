@@ -1,0 +1,1364 @@
+{
+  "id": "weixin-DECz0TiEQ78w",
+  "source": "三折人生",
+  "title": "降息？央行出手PSL是啥意思？",
+  "author": "",
+  "publishedAt": "2026-09-30 08:00:00",
+  "url": "https://mp.weixin.qq.com/s/DECz0TiEQ78wrM1ekBK8lA",
+  "section": "macro",
+  "sectionName": "宏观",
+  "excerpt": "央行下调 PSL 利率并扩大规模，同时增加科技创新、支农支小再贷款额度，相关操作指向降低特定领域融资成本。",
+  "entities": [
+    "PSL",
+    "中国人民银行",
+    "再贷款",
+    "棚改",
+    "货币政策"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "马上要国庆节啦，"
+    },
+    {
+      "type": "p",
+      "text": "央行突然出手，打出货币政策组合拳！",
+      "runs": [
+        {
+          "t": "央行突然出手，打出",
+          "b": false
+        },
+        {
+          "t": "货币政策组合拳",
+          "b": true
+        },
+        {
+          "t": "！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/01.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "央行通过PSL降息扩容、科创与支农支小再贷款增量提效等措施，",
+      "runs": [
+        {
+          "t": "央行通过",
+          "b": false
+        },
+        {
+          "t": "PSL降息扩容",
+          "b": true
+        },
+        {
+          "t": "、",
+          "b": false
+        },
+        {
+          "t": "科创",
+          "b": true
+        },
+        {
+          "t": "与",
+          "b": false
+        },
+        {
+          "t": "支农支小再贷款",
+          "b": true
+        },
+        {
+          "t": "增量提效等措施，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "落实适度宽松的政策取向！",
+      "runs": [
+        {
+          "t": "落实适度",
+          "b": false
+        },
+        {
+          "t": "宽松",
+          "b": true
+        },
+        {
+          "t": "的政策取向！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/02.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "所谓PSL嘛？",
+      "runs": [
+        {
+          "t": "所谓",
+          "b": false
+        },
+        {
+          "t": "PSL",
+          "b": true
+        },
+        {
+          "t": "嘛？",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/03.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "不不不，"
+    },
+    {
+      "type": "p",
+      "text": "PSL可不是“胖死啦”的意思。",
+      "runs": [
+        {
+          "t": "PSL",
+          "b": true
+        },
+        {
+          "t": "可不是“胖死啦”的意思。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/04.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "不不不，PSL也不是“排水量”的意思，",
+      "runs": [
+        {
+          "t": "不不不，",
+          "b": false
+        },
+        {
+          "t": "PSL",
+          "b": true
+        },
+        {
+          "t": "也不是“排水量”的意思，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "要不我们从头说起吧？"
+    },
+    {
+      "type": "p",
+      "text": "银行对我们来说并不陌生，平时接触最多的就是商业银行。",
+      "runs": [
+        {
+          "t": "银行对我们来说并不陌生，平时接触最多的就是",
+          "b": false
+        },
+        {
+          "t": "商业银行",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/05.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "但其实银行不仅是只有商业银行。",
+      "runs": [
+        {
+          "t": "但其实银行不仅是只有",
+          "b": false
+        },
+        {
+          "t": "商业银行",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "根据职能和属性的不同，"
+    },
+    {
+      "type": "p",
+      "text": "我们可以把银行进行分类。",
+      "runs": [
+        {
+          "t": "我们可以把银行进行",
+          "b": false
+        },
+        {
+          "t": "分类",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/06.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "其中，国家开发银行最早的时候和中国进出口银行、中国农业发展银行一样，都属于政策性银行，",
+      "runs": [
+        {
+          "t": "其中，",
+          "b": false
+        },
+        {
+          "t": "国家开发银行",
+          "b": true
+        },
+        {
+          "t": "最早的时候和",
+          "b": false
+        },
+        {
+          "t": "中国进出口银行",
+          "b": true
+        },
+        {
+          "t": "、",
+          "b": false
+        },
+        {
+          "t": "中国农业发展银行",
+          "b": true
+        },
+        {
+          "t": "一样，都属于",
+          "b": false
+        },
+        {
+          "t": "政策性银行",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/07.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "但后来国家开发银行进行了改制，",
+      "runs": [
+        {
+          "t": "但后来国家开发银行进行了",
+          "b": false
+        },
+        {
+          "t": "改制",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "2015年国务院将其定位为开发性金融机构。",
+      "runs": [
+        {
+          "t": "2015年国务院将其定位为",
+          "b": false
+        },
+        {
+          "t": "开发性金融机构",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/08.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "至于分类中的中央银行，简称央行，是代表政府干预经济、管理金融的特殊金融机构。",
+      "runs": [
+        {
+          "t": "至于分类中的",
+          "b": false
+        },
+        {
+          "t": "中央银行",
+          "b": true
+        },
+        {
+          "t": "，简称央行，是代表政府干预经济、管理金融的特殊金融机构。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "而央行为了调控货币政策，有一个神奇的工具箱。",
+      "runs": [
+        {
+          "t": "而央行为了",
+          "b": false
+        },
+        {
+          "t": "调控货币政策",
+          "b": true
+        },
+        {
+          "t": "，有一个神奇的工具箱。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/09.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "箱子里面有很多好用的工具，比如调整存款准备金率、公开市场操作、再贴现、MLF、SLF等等。"
+    },
+    {
+      "type": "p",
+      "text": "PSL也是其中一个工具。",
+      "runs": [
+        {
+          "t": "PSL",
+          "b": true
+        },
+        {
+          "t": "也是其中一个工具。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/10.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "PSL是央行在2014年4月创设的工具，"
+    },
+    {
+      "type": "p",
+      "text": "全称是Pledged Supplement Lending，中文名为抵押补充贷款。",
+      "runs": [
+        {
+          "t": "全称是",
+          "b": false
+        },
+        {
+          "t": "Pledged Supplement Lending",
+          "b": true
+        },
+        {
+          "t": "，中文名为",
+          "b": false
+        },
+        {
+          "t": "抵押补充贷款",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/11.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "我们先来问一个问题："
+    },
+    {
+      "type": "p",
+      "text": "你觉得银行会缺钱吗？",
+      "runs": [
+        {
+          "t": "你觉得银行会",
+          "b": false
+        },
+        {
+          "t": "缺钱",
+          "b": true
+        },
+        {
+          "t": "吗？",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/12.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "没错，那如果银行遇到临时缺钱了该咋整呢？"
+    },
+    {
+      "type": "p",
+      "text": "其实方法有很多，"
+    },
+    {
+      "type": "p",
+      "text": "比如可以向同业金融机构借，可以发行债券，",
+      "runs": [
+        {
+          "t": "比如可以向",
+          "b": false
+        },
+        {
+          "t": "同业金融机构借",
+          "b": true
+        },
+        {
+          "t": "，可以",
+          "b": false
+        },
+        {
+          "t": "发行债券",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/13.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "我们以前说过的MLF、SLF，都相当于央行借钱给银行，是投放基础货币的工具。",
+      "runs": [
+        {
+          "t": "我们以前说过的MLF、SLF，都相当于央行借钱给银行，是",
+          "b": false
+        },
+        {
+          "t": "投放基础货币",
+          "b": true
+        },
+        {
+          "t": "的工具。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "PSL也是类似这样的贷款工具，但有点特别。"
+    },
+    {
+      "type": "p",
+      "text": "PSL为特定银行提供贷款，通常仅向政策性银行和开发性金融机构提供资金支持。",
+      "runs": [
+        {
+          "t": "PSL为",
+          "b": false
+        },
+        {
+          "t": "特定",
+          "b": true
+        },
+        {
+          "t": "银行提供贷款，通常仅向",
+          "b": false
+        },
+        {
+          "t": "政策性银行",
+          "b": true
+        },
+        {
+          "t": "和",
+          "b": false
+        },
+        {
+          "t": "开发性金融机构",
+          "b": true
+        },
+        {
+          "t": "提供资金支持。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/14.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "但是PSL的钱也不是想借就能借的，"
+    },
+    {
+      "type": "p",
+      "text": "会有一定要求。",
+      "runs": [
+        {
+          "t": "会有一定",
+          "b": false
+        },
+        {
+          "t": "要求",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/15.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "PSL提供的资金具有期限长、利率低的特点。",
+      "runs": [
+        {
+          "t": "PSL提供的资金具有",
+          "b": false
+        },
+        {
+          "t": "期限长",
+          "b": true
+        },
+        {
+          "t": "、",
+          "b": false
+        },
+        {
+          "t": "利率低",
+          "b": true
+        },
+        {
+          "t": "的特点。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "PSL期限一般在1-5年。",
+      "runs": [
+        {
+          "t": "PSL",
+          "b": false
+        },
+        {
+          "t": "期限",
+          "b": true
+        },
+        {
+          "t": "一般在1-5年。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "本次新政，为了更好激励政策性银行支持实体经济、服务国家战略，央行下调了PSL利率，",
+      "runs": [
+        {
+          "t": "本次新政，为了更好激励政策性银行支持实体经济、服务国家战略，央行",
+          "b": false
+        },
+        {
+          "t": "下调",
+          "b": true
+        },
+        {
+          "t": "了PSL",
+          "b": false
+        },
+        {
+          "t": "利率",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "1年期的PSL贷款利率从1.75%降到1.5%。",
+      "runs": [
+        {
+          "t": "1年期的PSL贷款利率从",
+          "b": false
+        },
+        {
+          "t": "1.75%",
+          "b": true
+        },
+        {
+          "t": "降到",
+          "b": false
+        },
+        {
+          "t": "1.5%",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/16.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "PSL采取质押方式发放贷款，",
+      "runs": [
+        {
+          "t": "PSL采取",
+          "b": false
+        },
+        {
+          "t": "质押方式",
+          "b": true
+        },
+        {
+          "t": "发放贷款，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "也就是说，政策性开发性银行通过PSL借款，需要向央行提供合格抵押品。",
+      "runs": [
+        {
+          "t": "也就是说，政策性开发性银行通过PSL借款，需要向央行提供",
+          "b": false
+        },
+        {
+          "t": "合格抵押品",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/17.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这些抵押品包括高等级债券资产和优质信贷资产。",
+      "runs": [
+        {
+          "t": "这些抵押品包括",
+          "b": false
+        },
+        {
+          "t": "高等级债券资产",
+          "b": true
+        },
+        {
+          "t": "和",
+          "b": false
+        },
+        {
+          "t": "优质信贷资产",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/18.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "就这样，政策性开发性银行拿到了钱，但这些钱也不能随便用，央行对用途有要求，信贷需要定向投放。",
+      "runs": [
+        {
+          "t": "就这样，政策性开发性银行拿到了钱，但这些钱也不能随便用，央行对用途有要求，信贷需要",
+          "b": false
+        },
+        {
+          "t": "定向投放",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/19.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "PSL的主要功能是支持国民经济重点领域、薄弱环节和社会事业发展。",
+      "runs": [
+        {
+          "t": "PSL的",
+          "b": false
+        },
+        {
+          "t": "主要功能",
+          "b": true
+        },
+        {
+          "t": "是支持国民经济重点领域、薄弱环节和社会事业发展。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "PSL获得的资金，主要是给地方政府或平台的特定项目贷款。",
+      "runs": [
+        {
+          "t": "PSL获得的资金，主要是给",
+          "b": false
+        },
+        {
+          "t": "地方政府",
+          "b": true
+        },
+        {
+          "t": "或",
+          "b": false
+        },
+        {
+          "t": "平台",
+          "b": true
+        },
+        {
+          "t": "的",
+          "b": false
+        },
+        {
+          "t": "特定项目贷款",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/20.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "那这里所谓的特定项目贷款，具体是指啥呢？",
+      "runs": [
+        {
+          "t": "那这里所谓的",
+          "b": false
+        },
+        {
+          "t": "特定项目贷款",
+          "b": true
+        },
+        {
+          "t": "，具体是指啥呢？",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "PSL可以服务于地下管廊建设、重大水利工程等重点领域，"
+    },
+    {
+      "type": "p",
+      "text": "但其实PSL工具的诞生，"
+    },
+    {
+      "type": "p",
+      "text": "主要是为了棚改货币化安置。",
+      "runs": [
+        {
+          "t": "主要是为了",
+          "b": false
+        },
+        {
+          "t": "棚改货币化安置",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/21.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "那我们就把事情掰开了说清楚，"
+    },
+    {
+      "type": "p",
+      "text": "这里的棚改就是棚户区改造。",
+      "runs": [
+        {
+          "t": "这里的",
+          "b": false
+        },
+        {
+          "t": "棚改",
+          "b": true
+        },
+        {
+          "t": "就是",
+          "b": false
+        },
+        {
+          "t": "棚户区改造",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "棚户区是指在城市中房屋质量差、凌乱不齐、居住拥挤、卫生状况堪忧、",
+      "runs": [
+        {
+          "t": "棚户区",
+          "b": true
+        },
+        {
+          "t": "是指在城市中房屋质量差、凌乱不齐、居住拥挤、卫生状况堪忧、",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "安全隐患大的房屋集中区域。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/22.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "面对这类治安和消防隐患大、使用年限久远、基础设施配套不全的区域，",
+      "runs": [
+        {
+          "t": "面对这类治安和消防隐患大、使用年限久远、基础设施配套不全的",
+          "b": false
+        },
+        {
+          "t": "区域",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "政府该怎么处理呢？"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/23.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "下面我们就来看看，"
+    },
+    {
+      "type": "p",
+      "text": "政府是如何通过PSL来解决这个问题的。",
+      "runs": [
+        {
+          "t": "政府是如何通过",
+          "b": false
+        },
+        {
+          "t": "PSL",
+          "b": true
+        },
+        {
+          "t": "来解决这个问题的。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/24.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "为了改善居民居住条件，"
+    },
+    {
+      "type": "p",
+      "text": "政府开始对棚户区进行改造。",
+      "runs": [
+        {
+          "t": "政府开始对棚户区进行",
+          "b": false
+        },
+        {
+          "t": "改造",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/25.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "早先的时候，基本以实物安置为主，",
+      "runs": [
+        {
+          "t": "早先的时候，基本以",
+          "b": false
+        },
+        {
+          "t": "实物安置",
+          "b": true
+        },
+        {
+          "t": "为主，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "也就是拆你旧房子，还你新房子。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/26.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "但造大房子不是一蹴而就的，拆迁户一般需要等待较长的时间，政府还要为此支付在这期间的安置费。",
+      "runs": [
+        {
+          "t": "但造大房子不是一蹴而就的，拆迁户一般需要等待较长的时间，政府还要为此支付在这期间的",
+          "b": false
+        },
+        {
+          "t": "安置费",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/27.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "2015年，国务院要求进一步做好城市棚户区改造，"
+    },
+    {
+      "type": "p",
+      "text": "并积极推进货币化安置。",
+      "runs": [
+        {
+          "t": "并积极推进",
+          "b": false
+        },
+        {
+          "t": "货币化安置",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "换句话说，"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/28.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这就是棚改货币化，指政府直接以货币的形式补偿被拆迁棚户区居民，而后居民再到商品房市场上购置住房。",
+      "runs": [
+        {
+          "t": "这就是",
+          "b": false
+        },
+        {
+          "t": "棚改货币化",
+          "b": true
+        },
+        {
+          "t": "，指政府直接以",
+          "b": false
+        },
+        {
+          "t": "货币",
+          "b": true
+        },
+        {
+          "t": "的形式补偿被拆迁棚户区居民，而后居民再到商品房市场上购置住房。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "然而支付拆迁款可是要拿出真金白银的，但是政府也有烦恼，"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/29.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "那么这个钱从哪里来呢？"
+    },
+    {
+      "type": "p",
+      "text": "PSL就派上用场了，我们来看个具体例子。"
+    },
+    {
+      "type": "p",
+      "text": "首先，央行通过PSL向国家开发银行发放贷款。国家开发银行有钱了，就通过棚改专项贷款向地方政府发放贷款，",
+      "runs": [
+        {
+          "t": "首先，央行通过PSL向",
+          "b": false
+        },
+        {
+          "t": "国家开发银行",
+          "b": true
+        },
+        {
+          "t": "发放贷款。国家开发银行有钱了，就通过棚改专项贷款向地方政府发放贷款，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/30.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "地方政府有钱了，"
+    },
+    {
+      "type": "p",
+      "text": "就可以通过货币化安置向棚户区居民发放拆迁补偿款。",
+      "runs": [
+        {
+          "t": "就可以通过",
+          "b": false
+        },
+        {
+          "t": "货币化安置",
+          "b": true
+        },
+        {
+          "t": "向棚户区居民发放拆迁补偿款。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/31.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "居民有钱了，就可以根据自己的偏好，购买自己喜欢的房子，改善住房条件，还能帮助楼市实现去库存。",
+      "runs": [
+        {
+          "t": "居民有钱了，就可以根据自己的偏好，购买自己喜欢的房子，改善住房条件，还能帮助楼市实现",
+          "b": false
+        },
+        {
+          "t": "去库存",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/32.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "地方政府在拆迁卖地后，就有钱归还国家开发银行的贷款。这样国家开发银行又有钱归还央行的PSL贷款。",
+      "runs": [
+        {
+          "t": "地方政府在拆迁",
+          "b": false
+        },
+        {
+          "t": "卖地",
+          "b": true
+        },
+        {
+          "t": "后，就有钱归还国家开发银行的贷款。这样国家开发银行又有钱归还央行的PSL贷款。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "一环套一环，所以上面整个过程如下：",
+      "runs": [
+        {
+          "t": "一环套一环，所以上面整个",
+          "b": false
+        },
+        {
+          "t": "过程",
+          "b": true
+        },
+        {
+          "t": "如下：",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/33.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "近年来随着棚改工作陆续结束，PSL的投向也扩大到基础建设、生态环保、重大区域发展战略、先进制造业等多种领域。",
+      "runs": [
+        {
+          "t": "近年来随着棚改工作陆续结束，PSL的",
+          "b": false
+        },
+        {
+          "t": "投向",
+          "b": true
+        },
+        {
+          "t": "也扩大到基础建设、生态环保、重大区域发展战略、先进制造业等",
+          "b": false
+        },
+        {
+          "t": "多种领域",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "本次新政扩大了PSL支持领域，将水网、新型电网、算力网、新一代通信网、城市地下管网、物流网等建设纳入PSL贷款支持领域，助力扩大有效投资，深入挖掘内需潜力。",
+      "runs": [
+        {
+          "t": "本次新政扩大了PSL支持领域，将",
+          "b": false
+        },
+        {
+          "t": "水网、新型电网、算力网、新一代通信网、城市地下管网、物流网",
+          "b": true
+        },
+        {
+          "t": "等建设纳入PSL贷款支持领域，助力扩大有效投资，深入挖掘内需潜力。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/34.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "总之，央行进一步调整完善货币政策工具，为经济平稳增长、高质量发展和金融市场稳定运行创造适宜的货币金融环境，推动经济持续向新向优向好发展！",
+      "runs": [
+        {
+          "t": "总之，央行进一步调整完善",
+          "b": false
+        },
+        {
+          "t": "货币政策工具",
+          "b": true
+        },
+        {
+          "t": "，为经济平稳增长、高质量发展和金融市场稳定运行创造适宜的",
+          "b": false
+        },
+        {
+          "t": "货币金融环境",
+          "b": true
+        },
+        {
+          "t": "，推动经济持续向新向优向好发展！",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "好了，今天就说到这儿吧。"
+    },
+    {
+      "type": "p",
+      "text": "你觉得世界上什么最值钱？"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/38.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/35.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/36.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-DECz0TiEQ78w/37.jpeg",
+      "width": "70%"
+    }
+  ],
+  "related": [
+    "weixin-7mFNFIQOuqJp",
+    "weixin-ya94Jt15vY21",
+    "weixin-sERs2o5JFWbe",
+    "weixin-dN5o0OmNgnJy"
+  ]
+}

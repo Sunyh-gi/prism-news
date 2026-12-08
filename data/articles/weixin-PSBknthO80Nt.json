@@ -1,0 +1,1271 @@
+{
+  "id": "weixin-PSBknthO80Nt",
+  "source": "三折人生",
+  "title": "把俄银行踢出去？这种制裁为啥叫“金融核弹”？",
+  "author": "",
+  "publishedAt": "2026-11-25 08:00:00",
+  "url": "https://mp.weixin.qq.com/s/PSBknthO80NtBy9sSQTypQ",
+  "section": "data",
+  "sectionName": "金融",
+  "excerpt": "11 月 23 日欧盟委员会拟将约 60 家俄罗斯银行移出 SWIFT 系统。文章梳理跨境支付中信息流与资金流的分离机制，说明这一措施的影响范围。",
+  "entities": [
+    "SWIFT",
+    "欧盟委员会",
+    "冯德莱恩",
+    "俄罗斯",
+    "SPFS",
+    "CIPS",
+    "CHIPS",
+    "Fedwire",
+    "跨境结算"
+  ],
+  "related": [
+    "weixin-RR8hKhfYT1uk",
+    "hibor-20261127-dalio",
+    "zaobao-9936837",
+    "caixin-weekly-202641-france"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "11月23日欧盟委员会主席冯德莱恩发表声明，欧委会拟将约60家俄罗斯银行移出SWIFT系统。",
+      "runs": [
+        {
+          "t": "11月23日欧盟委员会主席冯德莱恩发表声明，欧委会拟将约60家俄罗斯银行移出",
+          "b": false
+        },
+        {
+          "t": "SWIFT系统",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/01.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这种制裁手段"
+    },
+    {
+      "type": "p",
+      "text": "号称“金融核弹”。",
+      "runs": [
+        {
+          "t": "号称“",
+          "b": false
+        },
+        {
+          "t": "金融核弹",
+          "b": true
+        },
+        {
+          "t": "”。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/02.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "h2",
+      "text": "SWIFT到底是啥来头？有这么厉害吗？"
+    },
+    {
+      "type": "p",
+      "text": "今天我们就来捋一捋。"
+    },
+    {
+      "type": "p",
+      "text": "很早以前，大家做生意，使用实物货币，崇尚的是面对面交易。",
+      "runs": [
+        {
+          "t": "很早以前，大家做生意，使用",
+          "b": false
+        },
+        {
+          "t": "实物货币",
+          "b": true
+        },
+        {
+          "t": "，崇尚的是面对面交易。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/03.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "但是生意越做越大，特别是要和外国人做跨境生意的时候，带着实物货币总不是很方便。",
+      "runs": [
+        {
+          "t": "但是生意越做越大，特别是要和外国人做",
+          "b": false
+        },
+        {
+          "t": "跨境生意",
+          "b": true
+        },
+        {
+          "t": "的时候，带着实物货币总不是很方便。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/04.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "而且当面交割费时费力，效率很低，",
+      "runs": [
+        {
+          "t": "而且",
+          "b": false
+        },
+        {
+          "t": "当面交割",
+          "b": true
+        },
+        {
+          "t": "费时费力，效率很低，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "不利于业务开展。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/05.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/06.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这可真是个头疼的问题。"
+    },
+    {
+      "type": "p",
+      "text": "但是随着科技的进步，19世纪电报被发明出来。",
+      "runs": [
+        {
+          "t": "但是随着科技的进步，19世纪",
+          "b": false
+        },
+        {
+          "t": "电报",
+          "b": true
+        },
+        {
+          "t": "被发明出来。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/07.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "于是乎，"
+    },
+    {
+      "type": "p",
+      "text": "出现了一种新型的结算方式。",
+      "runs": [
+        {
+          "t": "出现了一种新型的",
+          "b": false
+        },
+        {
+          "t": "结算方式",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/08.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/09.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/10.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/11.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这样就完成了跨境结算，效率提高了不少。",
+      "runs": [
+        {
+          "t": "这样就完成了",
+          "b": false
+        },
+        {
+          "t": "跨境结算",
+          "b": true
+        },
+        {
+          "t": "，效率提高了不少。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "这种结算方式主要分2步：",
+      "runs": [
+        {
+          "t": "这种结算方式主要",
+          "b": false
+        },
+        {
+          "t": "分2步",
+          "b": true
+        },
+        {
+          "t": "：",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/12.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这极大地促进了跨境交易的发展，但还是存在一些明显的问题。",
+      "runs": [
+        {
+          "t": "这极大地促进了",
+          "b": false
+        },
+        {
+          "t": "跨境交易",
+          "b": true
+        },
+        {
+          "t": "的发展，但还是存在一些明显的",
+          "b": false
+        },
+        {
+          "t": "问题",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "/不安全/"
+    },
+    {
+      "type": "p",
+      "text": "发电报有可能被人破译，万一信息被篡改了，那可咋整？"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/13.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "h2",
+      "text": "/效率低/"
+    },
+    {
+      "type": "p",
+      "text": "发电报是全人工操作，业务量不大的时候还能凑合。但随着跨境交易需求成倍数增长，靠人工效率就太低了。",
+      "runs": [
+        {
+          "t": "发电报是全",
+          "b": false
+        },
+        {
+          "t": "人工操作",
+          "b": true
+        },
+        {
+          "t": "，业务量不大的时候还能凑合。但随着",
+          "b": false
+        },
+        {
+          "t": "跨境交易需求",
+          "b": true
+        },
+        {
+          "t": "成倍数增长，靠人工效率就太低了。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/14.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "h2",
+      "text": "/出错多/"
+    },
+    {
+      "type": "p",
+      "text": "发的电报不是标准化的。",
+      "runs": [
+        {
+          "t": "发的电报不是",
+          "b": false
+        },
+        {
+          "t": "标准化",
+          "b": true
+        },
+        {
+          "t": "的。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "各家银行发出来的信息长的不太一样，表述方式千奇百怪，这样由人工理解和处理，难免会出错。",
+      "runs": [
+        {
+          "t": "各家银行发出来的信息长的不太一样，表述方式",
+          "b": false
+        },
+        {
+          "t": "千奇百怪",
+          "b": true
+        },
+        {
+          "t": "，这样由人工理解和处理，难免会出错。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/15.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "因此，这套方式也不是长久之计。"
+    },
+    {
+      "type": "p",
+      "text": "好在计算机技术进一步发展，",
+      "runs": [
+        {
+          "t": "好在",
+          "b": false
+        },
+        {
+          "t": "计算机技术",
+          "b": true
+        },
+        {
+          "t": "进一步发展，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "1973年6家来自欧洲的银行灵机一动，发起成立了一个组织，"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/16.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这个组织就是SWIFT，全称是Society for Worldwide Interbank Financial Telecommunications，",
+      "runs": [
+        {
+          "t": "这个组织就是",
+          "b": false
+        },
+        {
+          "t": "SWIFT",
+          "b": true
+        },
+        {
+          "t": "，全称是Society for Worldwide Interbank Financial Telecommunications，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "中文名叫做“环球银行金融电讯协会”。",
+      "runs": [
+        {
+          "t": "中文名叫做“",
+          "b": false
+        },
+        {
+          "t": "环球银行金融电讯协会",
+          "b": true
+        },
+        {
+          "t": "”。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "当时共有15个国家的239家银行参与创立，总部设在比利时的布鲁塞尔。",
+      "runs": [
+        {
+          "t": "当时共有15个国家的239家银行参与创立，总部设在比利时的",
+          "b": false
+        },
+        {
+          "t": "布鲁塞尔",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/17.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "加入SWIFT的每个成员会获得一个独立的代码作为身份标示，也就是SWIFT代码，你可以理解为你聊微信时候的账号。",
+      "runs": [
+        {
+          "t": "加入SWIFT的每个成员会获得一个",
+          "b": false
+        },
+        {
+          "t": "独立的代码",
+          "b": true
+        },
+        {
+          "t": "作为身份标示，也就是",
+          "b": false
+        },
+        {
+          "t": "SWIFT代码",
+          "b": true
+        },
+        {
+          "t": "，你可以理解为你聊微信时候的账号。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/18.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "SWIFT其实就是一个为成员之间提供信息传递服务的通讯系统，将全球原本互不往来的金融机构串联起来。",
+      "runs": [
+        {
+          "t": "SWIFT其实就是一个为成员之间提供信息传递服务的",
+          "b": false
+        },
+        {
+          "t": "通讯系统",
+          "b": true
+        },
+        {
+          "t": "，将全球原本互不往来的金融机构",
+          "b": false
+        },
+        {
+          "t": "串联",
+          "b": true
+        },
+        {
+          "t": "起来。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "有了SWIFT，跨境结算会怎么做呢？"
+    },
+    {
+      "type": "p",
+      "text": "过程还是包括2步。",
+      "runs": [
+        {
+          "t": "过程",
+          "b": true
+        },
+        {
+          "t": "还是包括2步。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "/1/ 信息流"
+    },
+    {
+      "type": "p",
+      "text": "首先需要做一定的准备工作，"
+    },
+    {
+      "type": "p",
+      "text": "两家银行会找一家清算机构，预存一定的资金。",
+      "runs": [
+        {
+          "t": "两家银行会找一家清算机构，",
+          "b": false
+        },
+        {
+          "t": "预存",
+          "b": true
+        },
+        {
+          "t": "一定的资金。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/19.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "开始跨境交易了，成员就在SWIFT系统中进行各种汇兑信息的传递。",
+      "runs": [
+        {
+          "t": "开始跨境交易了，成员就在",
+          "b": false
+        },
+        {
+          "t": "SWIFT",
+          "b": true
+        },
+        {
+          "t": "系统中进行各种汇兑",
+          "b": false
+        },
+        {
+          "t": "信息",
+          "b": true
+        },
+        {
+          "t": "的传递。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/20.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "可见，在这个过程中，SWIFT只是提供信息传递服务，并不涉及资金划转。",
+      "runs": [
+        {
+          "t": "可见，在这个过程中，SWIFT只是提供信息传递服务，并不涉及",
+          "b": false
+        },
+        {
+          "t": "资金划转",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "/2/ 资金流"
+    },
+    {
+      "type": "p",
+      "text": "下面就要进行资金的实际划转，",
+      "runs": [
+        {
+          "t": "下面就要进行资金的",
+          "b": false
+        },
+        {
+          "t": "实际划转",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "包括资金的清算和结算。",
+      "runs": [
+        {
+          "t": "包括资金的",
+          "b": false
+        },
+        {
+          "t": "清算",
+          "b": true
+        },
+        {
+          "t": "和",
+          "b": false
+        },
+        {
+          "t": "结算",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "这一阶段实际是由各个国家的相应清结算系统来完成。",
+      "runs": [
+        {
+          "t": "这一阶段实际是由各个国家的相应",
+          "b": false
+        },
+        {
+          "t": "清结算系统",
+          "b": true
+        },
+        {
+          "t": "来完成。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/21.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "清算就是用系统处理支付指令，通过预存在清算行的资金验证支付能力，从而计算出各个银行账户的增减金额。",
+      "runs": [
+        {
+          "t": "清算",
+          "b": true
+        },
+        {
+          "t": "就是用系统处理",
+          "b": false
+        },
+        {
+          "t": "支付指令",
+          "b": true
+        },
+        {
+          "t": "，通过预存在清算行的资金",
+          "b": false
+        },
+        {
+          "t": "验证支付能力",
+          "b": true
+        },
+        {
+          "t": "，从而计算出各个银行账户的",
+          "b": false
+        },
+        {
+          "t": "增减金额",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "各种货币用的清算系统不一样。比如，美元清算一般用的是CHIPS（纽约银行间清算系统），人民币清算用的是CIPS（人民币跨境支付系统）。",
+      "runs": [
+        {
+          "t": "各种货币用的清算系统不一样。比如，美元清算一般用的是",
+          "b": false
+        },
+        {
+          "t": "CHIPS",
+          "b": true
+        },
+        {
+          "t": "（纽约银行间清算系统），人民币清算用的是",
+          "b": false
+        },
+        {
+          "t": "CIPS",
+          "b": true
+        },
+        {
+          "t": "（人民币跨境支付系统）。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/22.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "下一步是结算，就是进行划拨资金。",
+      "runs": [
+        {
+          "t": "下一步是",
+          "b": false
+        },
+        {
+          "t": "结算",
+          "b": true
+        },
+        {
+          "t": "，就是进行",
+          "b": false
+        },
+        {
+          "t": "划拨资金",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "美元结算一般用的是Fedwire（美元大额支付系统），人民币结算用的是CNAPS（中国现代化支付系统）。",
+      "runs": [
+        {
+          "t": "美元结算一般用的是",
+          "b": false
+        },
+        {
+          "t": "Fedwire",
+          "b": true
+        },
+        {
+          "t": "（美元大额支付系统），人民币结算用的是",
+          "b": false
+        },
+        {
+          "t": "CNAPS",
+          "b": true
+        },
+        {
+          "t": "（中国现代化支付系统）。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/23.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "当然实际情况会比这个复杂，也有多种模式，我们就不展开说了。",
+      "runs": [
+        {
+          "t": "当然实际情况会比这个复杂，也有",
+          "b": false
+        },
+        {
+          "t": "多种模式",
+          "b": true
+        },
+        {
+          "t": "，我们就不展开说了。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "我们简单总结下跨境结算的基本步骤：",
+      "runs": [
+        {
+          "t": "我们简单总结下跨境结算的",
+          "b": false
+        },
+        {
+          "t": "基本步骤",
+          "b": true
+        },
+        {
+          "t": "：",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/24.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "通过SWIFT，提高了银行互相通信的效率，降低了复杂程度，而且SWIFT定义了很多标准，统一了银行间的通讯格式。",
+      "runs": [
+        {
+          "t": "通过SWIFT，提高了银行互相",
+          "b": false
+        },
+        {
+          "t": "通信的效率",
+          "b": true
+        },
+        {
+          "t": "，降低了复杂程度，而且SWIFT定义了很多",
+          "b": false
+        },
+        {
+          "t": "标准",
+          "b": true
+        },
+        {
+          "t": "，",
+          "b": false
+        },
+        {
+          "t": "统一",
+          "b": true
+        },
+        {
+          "t": "了银行间的通讯格式。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/25.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "这时候，大家都按照同一个“语境”传递信息，消除理解上的歧义。",
+      "runs": [
+        {
+          "t": "这时候，大家都按照同一个“语境”传递信息，消除",
+          "b": false
+        },
+        {
+          "t": "理解",
+          "b": true
+        },
+        {
+          "t": "上的歧义。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/26.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "正是由于SWIFT便捷、安全、高效，推出以后成员数量不断增加，几乎垄断了跨境汇款市场。",
+      "runs": [
+        {
+          "t": "正是由于SWIFT",
+          "b": false
+        },
+        {
+          "t": "便捷",
+          "b": true
+        },
+        {
+          "t": "、",
+          "b": false
+        },
+        {
+          "t": "安全",
+          "b": true
+        },
+        {
+          "t": "、",
+          "b": false
+        },
+        {
+          "t": "高效",
+          "b": true
+        },
+        {
+          "t": "，推出以后成员数量不断增加，几乎",
+          "b": false
+        },
+        {
+          "t": "垄断",
+          "b": true
+        },
+        {
+          "t": "了跨境汇款市场。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/27.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "目前SWIFT的成员已经超过11000家。",
+      "runs": [
+        {
+          "t": "目前SWIFT的成员已经超过",
+          "b": false
+        },
+        {
+          "t": "11000家",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "SWIFT在国际金融信息传输领域中发挥了越来越重要的作用，掌握了全球资金流向信息。",
+      "runs": [
+        {
+          "t": "SWIFT在",
+          "b": false
+        },
+        {
+          "t": "国际金融信息传输领域",
+          "b": true
+        },
+        {
+          "t": "中发挥了越来越重要的作用，掌握了全",
+          "b": false
+        },
+        {
+          "t": "球资金流向信息",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "正因为SWIFT很重要，因而也成为一些国家制裁别国的工具。",
+      "runs": [
+        {
+          "t": "正因为SWIFT很重要，因而也成为一些国家",
+          "b": false
+        },
+        {
+          "t": "制裁别国的工具",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/28.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "比如在2012年，美国联合欧洲升级对伊朗的金融制裁，将伊朗4家重要银行从SWIFT中剔除，导致伊朗减少了快一半的石油出口收入，损失惨重。",
+      "runs": [
+        {
+          "t": "比如在2012年，美国联合欧洲升级对伊朗的",
+          "b": false
+        },
+        {
+          "t": "金融制裁",
+          "b": true
+        },
+        {
+          "t": "，将伊朗4家重要银行从SWIFT中剔除，导致伊朗减少了快一半的石油出口收入，",
+          "b": false
+        },
+        {
+          "t": "损失惨重",
+          "b": true
+        },
+        {
+          "t": "。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/29.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/30.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "可见，一旦银行这类金融机构移出了SWIFT系统，影响巨大，造成的后果很严重，因此被人形容为“金融核弹”。",
+      "runs": [
+        {
+          "t": "可见，一旦银行这类金融机构移出了SWIFT系统，影响巨大，造成的后果很严重，因此被人形容为“",
+          "b": false
+        },
+        {
+          "t": "金融核弹",
+          "b": true
+        },
+        {
+          "t": "”。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/31.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "所以欧盟这次制裁一旦实施，"
+    },
+    {
+      "type": "p",
+      "text": "可能会对俄罗斯经济产生重大影响。",
+      "runs": [
+        {
+          "t": "可能会对俄罗斯",
+          "b": false
+        },
+        {
+          "t": "经济",
+          "b": true
+        },
+        {
+          "t": "产生重大影响。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "但是这个方案仍需要欧盟成员国一致批准才能生效，目前还未正式实施。",
+      "runs": [
+        {
+          "t": "但是这个方案仍需要欧盟成员国",
+          "b": false
+        },
+        {
+          "t": "一致批准",
+          "b": true
+        },
+        {
+          "t": "才能生效，目前还未正式实施。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "你觉得，这次“金融核弹”会被引爆吗？"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/32.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/33.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/40.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "换成其他聊天工具当然也是可以的，但全世界都在使用SWIFT，其他渠道没有SWIFT覆盖面广。",
+      "runs": [
+        {
+          "t": "换成其他聊天工具当然也是可以的，但全世界都在使用",
+          "b": false
+        },
+        {
+          "t": "SWIFT",
+          "b": true
+        },
+        {
+          "t": "，其他渠道没有SWIFT覆盖面广。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "一旦形成了某种共识，就捆绑了绝大多数人的利益，想要马上改变很难。",
+      "runs": [
+        {
+          "t": "一旦形成了某种共识，就",
+          "b": false
+        },
+        {
+          "t": "捆绑",
+          "b": true
+        },
+        {
+          "t": "了绝大多数人的利益，想要马上改变很难。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/41.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/42.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "其实在2014年俄罗斯就意识到需要自己搞一套系统，用于替代SWIFT的功能，这个系统叫做SPFS。",
+      "runs": [
+        {
+          "t": "其实在2014年俄罗斯就意识到需要自己搞一套系统，用于",
+          "b": false
+        },
+        {
+          "t": "替代",
+          "b": true
+        },
+        {
+          "t": "SWIFT的功能，这个系统叫做SPFS。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "可是俄罗斯货币在国际贸易中占比很小，该系统现在主要还是俄罗斯自己的银行在用。",
+      "runs": [
+        {
+          "t": "可是俄罗斯货币在",
+          "b": false
+        },
+        {
+          "t": "国际贸易",
+          "b": true
+        },
+        {
+          "t": "中占比很小，该系统现在主要还是俄罗斯自己的银行在用。",
+          "b": false
+        }
+      ]
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-PSBknthO80Nt/43.jpeg",
+      "width": "70%"
+    },
+    {
+      "type": "p",
+      "text": "有些东西，"
+    },
+    {
+      "type": "p",
+      "text": "还是要掌握在自己手里。"
+    },
+    {
+      "type": "ref",
+      "text": "本文不构成任何投资建议！"
+    }
+  ]
+}
