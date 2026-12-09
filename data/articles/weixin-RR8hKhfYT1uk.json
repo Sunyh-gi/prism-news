@@ -7,7 +7,7 @@
   "url": "https://mp.weixin.qq.com/s/RR8hKhfYT1ukUzgPwPN_hg",
   "section": "macro",
   "sectionName": "宏观",
-  "excerpt": "欧洲、中东与东南亚多国持续将黄金运回本国存放，减少对海外托管体系的依赖。",
+  "excerpt": "布雷顿森林体系确立美元与黄金挂钩后，各国黄金长期存放海外。近年欧洲、中东与东南亚多国持续将黄金运回本国，减少对海外托管体系的依赖。文章梳理这一趋势的动因，涉及对美元信用、地缘风险与储备安全的重新评估。",
   "entities": [
     "黄金储备",
     "美元",
@@ -16,6 +16,13 @@
     "纽约联储",
     "外汇储备",
     "宏观经济"
+  ],
+  "related": [
+    "weixin-PSBknthO80Nt",
+    "caixin-weekly-202641-france",
+    "hibor-20261127-dalio",
+    "caixin-weekly-202641-rmb",
+    "weixin-nUsrgrDKbOR3"
   ],
   "blocks": [
     {
@@ -845,12 +852,5 @@
       "src": "assets/img/articles/weixin-RR8hKhfYT1uk/25.jpeg",
       "width": "70%"
     }
-  ],
-  "related": [
-    "weixin-PSBknthO80Nt",
-    "caixin-weekly-202641-france",
-    "hibor-20261127-dalio",
-    "caixin-weekly-202641-rmb",
-    "weixin-nUsrgrDKbOR3"
   ]
 }

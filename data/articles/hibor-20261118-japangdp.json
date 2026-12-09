@@ -7,7 +7,7 @@
   "url": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=mQmRtQrQrN",
   "section": "macro",
   "sectionName": "宏观",
-  "excerpt": "日本三季度 GDP 年率为负 0.1%，环比负 0.02%，低于市场预期的正 0.2%。个人消费连续两季负增长，净出口拖累 0.6 个百分点，仅有 AI 相关设备投资形成支撑。12 月二次速报与日本央行决议是下一个观察点。",
+  "excerpt": "日本三季度 GDP 年率为负 0.1%，环比负 0.02%，低于预期。个人消费连续两季负增长，净出口拖累 0.6 个百分点，仅 AI 设备投资形成支撑。12 月二次速报与央行决议是下一观察点。",
   "entities": [
     "日本GDP",
     "个人消费",
@@ -15,6 +15,11 @@
     "设备投资",
     "日银",
     "春斗"
+  ],
+  "related": [
+    "hibor-20261122-nasdaq",
+    "caixin-weekly-202642-techstock",
+    "weixin-5QQAk2NXzhQg"
   ],
   "blocks": [
     {
@@ -97,10 +102,5 @@
         }
       ]
     }
-  ],
-  "related": [
-    "hibor-20261122-nasdaq",
-    "caixin-weekly-202642-techstock",
-    "weixin-5QQAk2NXzhQg"
   ]
 }

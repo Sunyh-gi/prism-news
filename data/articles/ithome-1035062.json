@@ -5,6 +5,22 @@
   "author": "",
   "publishedAt": "2026-12-01 15:50:23",
   "url": "https://www.ithome.com/1/035/062.htm",
+  "section": "industry",
+  "sectionName": "行业",
+  "sub": "电子",
+  "excerpt": "世界半导体贸易统计组织秋季预测，2026 年全球半导体市场规模 1.803 万亿美元，同比增 126.6%，2027 年达 2.599 万亿美元。存储器今年营收超 1 万亿美元，美洲与亚太继续领先。",
+  "entities": [
+    "WSTS",
+    "全球半导体市场",
+    "存储器",
+    "逻辑芯片",
+    "半导体预测"
+  ],
+  "related": [
+    "zaobao-9907729",
+    "hibor-20261022-mlcc",
+    "hibor-20261101-intel"
+  ],
   "blocks": [
     {
       "type": "p",
@@ -38,21 +54,5 @@
       "type": "ref",
       "text": "https://www.wsts.org/esraCMS/extension/media/f/WST/7884/WSTS-Autumn-FC-Release-2026-12-01-draft.pdf"
     }
-  ],
-  "section": "industry",
-  "sub": "电子",
-  "sectionName": "行业",
-  "excerpt": "世界半导体贸易统计组织秋季预测，2026 年全球半导体市场规模 1.803 万亿美元，同比增长 126.6%，2027 年达 2.599 万亿美元。存储器今年营收超过 1 万亿美元，美洲与亚太地区继续领先。",
-  "entities": [
-    "WSTS",
-    "全球半导体市场",
-    "存储器",
-    "逻辑芯片",
-    "半导体预测"
-  ],
-  "related": [
-    "zaobao-9907729",
-    "hibor-20261022-mlcc",
-    "hibor-20261101-intel"
   ]
 }

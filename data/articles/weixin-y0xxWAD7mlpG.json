@@ -5,6 +5,26 @@
   "author": "",
   "publishedAt": "2026-12-04 16:55:06",
   "url": "https://mp.weixin.qq.com/s/y0xxWAD7mlpGHym7c0_xTw",
+  "section": "industry",
+  "sectionName": "行业",
+  "sub": "地产",
+  "excerpt": "作者以今年卖房经历与看房调研，反驳止跌回暖与 K 型分化两类判断。北京房价跌约 40%，核心区学区房跌幅不小于远郊，全市商品住宅约 800 万套、年需求仅 20 万套，租金收益率约 1.5%。",
+  "entities": [
+    "北京房价",
+    "学区房",
+    "二手房",
+    "第四代宅",
+    "租金收益率",
+    "K型分化",
+    "李迅雷",
+    "马光远"
+  ],
+  "related": [
+    "weixin-5QQAk2NXzhQg",
+    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
+    "time-weekly-330020",
+    "zaobao-9975174"
+  ],
   "blocks": [
     {
       "type": "p",
@@ -316,25 +336,5 @@
       "type": "p",
       "text": "以上的分析也仅限于北京，每个城市发展历史不同，即便是同时一线城市，北京住宅的供应结构、供应质量、需求量跟深圳都有巨大差别，更何况一二三线城市之间，大家要具体问题具体分析。"
     }
-  ],
-  "section": "industry",
-  "sectionName": "行业",
-  "sub": "地产",
-  "excerpt": "作者以今年卖房经历与看房调研，反驳止跌回暖与 K 型分化两类判断。北京整体房价下跌约 40%，核心区学区房跌幅不小于远郊，全市商品住宅约 800 万套，年需求仅 20 万套，核心区租金收益率约 1.5%。",
-  "entities": [
-    "北京房价",
-    "学区房",
-    "二手房",
-    "第四代宅",
-    "租金收益率",
-    "K型分化",
-    "李迅雷",
-    "马光远"
-  ],
-  "related": [
-    "weixin-5QQAk2NXzhQg",
-    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
-    "time-weekly-330020",
-    "zaobao-9975174"
   ]
 }

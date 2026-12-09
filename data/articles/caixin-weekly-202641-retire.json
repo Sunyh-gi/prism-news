@@ -5,6 +5,24 @@
   "author": "",
   "publishedAt": "2026-10-26 10:00:00",
   "url": "https://weekly.caixin.com/2026-10-23/102496293.html",
+  "section": "industry",
+  "sectionName": "行业",
+  "sub": "消费",
+  "excerpt": "70 后女性集中进入退休阶段，前婚礼策划师赵捷转做退休生活策划，通过民宿活动帮退休女性调适心态、重建自我。文章以贵州遵义案例呈现银发服务的理想，也揭示这类备老服务在获客与经营中遇到的困难。",
+  "entities": [
+    "银发经济",
+    "退休",
+    "70后",
+    "赵捷",
+    "备老"
+  ],
+  "related": [
+    "zaobao-10046891",
+    "zaobao-9873670",
+    "zaobao-9989005",
+    "caixin-weekly-202640-outdoor",
+    "weixin-aDkidsx653Xs"
+  ],
   "blocks": [
     {
       "type": "img",
@@ -520,23 +538,5 @@
       "type": "p",
       "text": "图片编辑 | 翁倩"
     }
-  ],
-  "section": "industry",
-  "sectionName": "行业",
-  "excerpt": "70 后女性集中进入退休阶段，一位前婚礼策划师转做退休生活策划，为她们设计退休方案。这类备老服务在实际经营中遇到困难。",
-  "entities": [
-    "银发经济",
-    "退休",
-    "70后",
-    "赵捷",
-    "备老"
-  ],
-  "sub": "消费",
-  "related": [
-    "zaobao-10046891",
-    "zaobao-9873670",
-    "zaobao-9989005",
-    "caixin-weekly-202640-outdoor",
-    "weixin-aDkidsx653Xs"
   ]
 }

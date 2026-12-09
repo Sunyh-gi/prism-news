@@ -5,6 +5,25 @@
   "author": "",
   "publishedAt": "2026-12-01 18:36:30",
   "url": "https://mp.weixin.qq.com/s/CKS6o1mab-B5rjIGfXoNmw",
+  "section": "society",
+  "sectionName": "社会",
+  "excerpt": "河南新蔡猪场主王飞、刘素敏夫妇因涉嫌骗取 100 万元补贴被羁押，刘素敏 227 天、王飞 485 天后获释，猪场 3100 多头猪大批死亡。检察院撤回起诉、赔偿约 41 万元，数百万元损失未获认定。",
+  "entities": [
+    "王飞",
+    "刘素敏",
+    "河南新蔡县",
+    "国家赔偿",
+    "取保候审",
+    "骗取国家补贴",
+    "正面连接",
+    "猪场"
+  ],
+  "related": [
+    "weixin-_UQoL_VZ1ivx",
+    "caixin-weekly-202642-job",
+    "zaobao-9930483",
+    "zaochenbao-0586743"
+  ],
   "blocks": [
     {
       "type": "img",
@@ -339,24 +358,5 @@
       "text": "原载于「正面连接」，点击阅读原文",
       "href": "https://mp.weixin.qq.com/s/CKS6o1mab-B5rjIGfXoNmw"
     }
-  ],
-  "section": "society",
-  "sectionName": "社会",
-  "excerpt": "河南新蔡县猪场主王飞、刘素敏夫妇因涉嫌虚报冷库成本、骗取 100 万元国家补贴被带走，刘素敏 227 天后取保、王飞 485 天后于 2024 年 5 月获释；两人被羁押期间，猪场 3100 多头猪断水断料、生病无药，大批死亡。检察院最终撤回起诉、以“事实不清、证据不足”赔偿约 41 万元（每日 475.52 元），数百万元猪场与加工厂损失未获认定。原文刊于「正面连接」，中国数字时代存档。",
-  "entities": [
-    "王飞",
-    "刘素敏",
-    "河南新蔡县",
-    "国家赔偿",
-    "取保候审",
-    "骗取国家补贴",
-    "正面连接",
-    "猪场"
-  ],
-  "related": [
-    "weixin-_UQoL_VZ1ivx",
-    "caixin-weekly-202642-job",
-    "zaobao-9930483",
-    "zaochenbao-0586743"
   ]
 }

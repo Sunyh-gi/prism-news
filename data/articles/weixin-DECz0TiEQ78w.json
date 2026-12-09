@@ -7,13 +7,19 @@
   "url": "https://mp.weixin.qq.com/s/DECz0TiEQ78wrM1ekBK8lA",
   "section": "macro",
   "sectionName": "宏观",
-  "excerpt": "央行下调 PSL 利率并扩大规模，同时增加科技创新、支农支小再贷款额度，相关操作指向降低特定领域融资成本。",
+  "excerpt": "央行在国庆前打出货币政策组合拳，通过 PSL 降息扩容、科创与支农支小再贷款增量提效，指向降低特定领域融资成本。文章解释 PSL 是什么、如何运作，以及对实体信贷的影响。",
   "entities": [
     "PSL",
     "中国人民银行",
     "再贷款",
     "棚改",
     "货币政策"
+  ],
+  "related": [
+    "weixin-7mFNFIQOuqJp",
+    "weixin-ya94Jt15vY21",
+    "weixin-sERs2o5JFWbe",
+    "weixin-dN5o0OmNgnJy"
   ],
   "blocks": [
     {
@@ -1354,11 +1360,5 @@
       "src": "assets/img/articles/weixin-DECz0TiEQ78w/37.jpeg",
       "width": "70%"
     }
-  ],
-  "related": [
-    "weixin-7mFNFIQOuqJp",
-    "weixin-ya94Jt15vY21",
-    "weixin-sERs2o5JFWbe",
-    "weixin-dN5o0OmNgnJy"
   ]
 }

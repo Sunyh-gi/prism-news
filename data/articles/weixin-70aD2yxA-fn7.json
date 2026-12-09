@@ -5,6 +5,28 @@
   "author": "",
   "publishedAt": "2026-09-01 18:30:33",
   "url": "https://mp.weixin.qq.com/s/70aD2yxA-fn7CApV10-1IQ",
+  "section": "macro",
+  "sectionName": "宏观",
+  "excerpt": "7 月粮农组织食品价格指数升至 131.1 点，为 2023 年 1 月以来最高。中国夏粮首破 3000 亿斤，口粮绝对安全，但国内粮价低位运行已让种粮收益连续三年承压，全球食品通胀风险犹存。",
+  "entities": [
+    "联合国粮农组织",
+    "摩根大通",
+    "汇丰银行",
+    "国际谷物理事会",
+    "程国强",
+    "胡冰川",
+    "夏粮产量",
+    "粮食安全保障法",
+    "农业法",
+    "APEC"
+  ],
+  "related": [
+    "zaobao-9832072",
+    "weixin-aDkidsx653Xs",
+    "weixin-ocGlMsNJy-lG",
+    "zaobao-10047563",
+    "caixin-weekly-202640-outdoor"
+  ],
   "blocks": [
     {
       "type": "img",
@@ -196,27 +218,5 @@
       "type": "byline",
       "text": "责编 | 要琢"
     }
-  ],
-  "section": "macro",
-  "sectionName": "宏观",
-  "excerpt": "7月联合国粮农组织食品价格指数升至131.1点，为2023年1月以来最高，仍比2022年峰值低18.2%。摩根大通以战争、天气、仓储、水与浪费五个维度提示2027年上半年全球食品通胀或达5%。中国夏粮首破3000亿斤，口粮绝对安全，但国内粮价低位运行已让种粮收益连续三年承压。",
-  "entities": [
-    "联合国粮农组织",
-    "摩根大通",
-    "汇丰银行",
-    "国际谷物理事会",
-    "程国强",
-    "胡冰川",
-    "夏粮产量",
-    "粮食安全保障法",
-    "农业法",
-    "APEC"
-  ],
-  "related": [
-    "zaobao-9832072",
-    "weixin-aDkidsx653Xs",
-    "weixin-ocGlMsNJy-lG",
-    "zaobao-10047563",
-    "caixin-weekly-202640-outdoor"
   ]
 }

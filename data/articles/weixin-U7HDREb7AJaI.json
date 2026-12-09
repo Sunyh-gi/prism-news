@@ -5,6 +5,30 @@
   "author": "",
   "publishedAt": "2026-06-26 13:09:32",
   "url": "https://mp.weixin.qq.com/s/U7HDREb7AJaI7WPunpgSqw",
+  "section": "industry",
+  "sectionName": "行业",
+  "sub": "汽车",
+  "excerpt": "2025 年全球汽车销量回升至 9980 万辆，中国以 3440 万辆占约三分之一，新能源渗透率升至 47.9%。比亚迪、吉利进入全球前十，但海外占比仍落后丰田、大众。关税与碳规则把竞争转向体系能力。",
+  "entities": [
+    "OICA",
+    "国际能源署",
+    "中国汽车工业协会",
+    "比亚迪",
+    "吉利控股",
+    "丰田",
+    "大众",
+    "欧盟反补贴税",
+    "通胀削减法案",
+    "净零工业法案",
+    "欧盟电池法规"
+  ],
+  "related": [
+    "zaobao-9936837",
+    "caixin-weekly-202641-leap",
+    "caixin-weekly-202640-lithium",
+    "hibor-20261126-lithium",
+    "zaobao-9907729"
+  ],
   "blocks": [
     {
       "type": "img",
@@ -220,29 +244,5 @@
       "type": "byline",
       "text": "责编 | 张生婷"
     }
-  ],
-  "section": "industry",
-  "sectionName": "行业",
-  "sub": "汽车",
-  "excerpt": "2025 年全球汽车销量回升至 9980 万辆，中国以 3440 万辆占约三分之一，新能源汽车渗透率升至 47.9%。比亚迪、吉利进入全球前十，但海外销量占比与区域均衡度仍落后丰田、大众。关税、本地化生产与碳规则正把竞争从产品转向体系能力。",
-  "entities": [
-    "OICA",
-    "国际能源署",
-    "中国汽车工业协会",
-    "比亚迪",
-    "吉利控股",
-    "丰田",
-    "大众",
-    "欧盟反补贴税",
-    "通胀削减法案",
-    "净零工业法案",
-    "欧盟电池法规"
-  ],
-  "related": [
-    "zaobao-9936837",
-    "caixin-weekly-202641-leap",
-    "caixin-weekly-202640-lithium",
-    "hibor-20261126-lithium",
-    "zaobao-9907729"
   ]
 }

@@ -7,11 +7,19 @@
   "url": "https://www.zaobao.com.sg/news/china/story20261028-9907729",
   "section": "industry",
   "sectionName": "行业",
-  "excerpt": "路透社引述知情人士报道，长鑫存储计划量产 HBM3E 高带宽存储芯片，先进制程良率约为 20%。",
+  "sub": "电子",
+  "excerpt": "路透社称长鑫存储计划量产 HBM3E 高带宽存储芯片，尽管先进制程良率可能低至 20%。该决定凸显中国 AI 存储芯片严重短缺。作为国内最大 DRAM 厂商，长鑫已向本土 AI 芯片设计公司提供样品。",
   "entities": [
     "长鑫存储",
     "HBM3E",
     "美国出口管制"
+  ],
+  "related": [
+    "time-weekly-330020",
+    "weixin-9C8C164RpRua",
+    "ithome-1035062",
+    "hibor-20261022-mlcc",
+    "hibor-20261030-usedphone"
   ],
   "blocks": [
     {
@@ -52,13 +60,5 @@
       "type": "p",
       "text": "美国科技媒体The Information 8月底曾报道，阿里巴巴旗下平头哥、总部位于北京的寒武纪等多家中国晶片设计公司，正在测试将长鑫存储的HBM3E与自家处理器搭配使用。如果进展顺利，这些公司最早将于明年在产品中采用这款存储器。"
     }
-  ],
-  "sub": "电子",
-  "related": [
-    "time-weekly-330020",
-    "weixin-9C8C164RpRua",
-    "ithome-1035062",
-    "hibor-20261022-mlcc",
-    "hibor-20261030-usedphone"
   ]
 }

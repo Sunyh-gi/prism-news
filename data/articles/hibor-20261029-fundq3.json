@@ -7,7 +7,7 @@
   "url": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=nRsPnNwOyQ",
   "section": "stock",
   "sectionName": "股市",
-  "excerpt": "三季度公募规模近 39.3 万亿元，环比小幅回落。债基单季增加超 5000 亿元，主动权益仓位降至 83.01%，TMT 仓位从 61.6% 降至 53.5%。医药与有色金属获得加仓，被动与主动资金在算力龙头股上方向相反。",
+  "excerpt": "三季度公募规模近 39.3 万亿元，环比小幅回落。债基单季增超 5000 亿元，主动权益仓位降至 83.01%，TMT 仓位从 61.6% 降至 53.5%。医药与有色获加仓。",
   "entities": [
     "公募基金",
     "债券型基金",
@@ -17,6 +17,12 @@
     "贵州茅台",
     "药明康德",
     "紫金矿业"
+  ],
+  "related": [
+    "weixin-9C8C164RpRua",
+    "weixin-ZYSlC0oY0ViK",
+    "caixin-weekly-202640-insurance",
+    "caixin-weekly-202641-ma"
   ],
   "blocks": [
     {
@@ -95,11 +101,5 @@
         }
       ]
     }
-  ],
-  "related": [
-    "weixin-9C8C164RpRua",
-    "weixin-ZYSlC0oY0ViK",
-    "caixin-weekly-202640-insurance",
-    "caixin-weekly-202641-ma"
   ]
 }

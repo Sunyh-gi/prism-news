@@ -5,6 +5,25 @@
   "author": "",
   "publishedAt": "2026-11-10 16:11:06",
   "url": "https://www.zaobao.com.sg/news/china/story20261110-9975174",
+  "section": "industry",
+  "sectionName": "行业",
+  "sub": "地产",
+  "excerpt": "惠誉将珠海华发集团长期发行人违约评级从 BBB 下调至 BB+，永续债从 BBB- 降至 BB，均列入负面观察。政府支持评分由 35 分降至 30 分。华发此前已出现非标信托逾期兑付等流动性压力。",
+  "entities": [
+    "惠誉",
+    "珠海华发集团",
+    "珠海市政府",
+    "格力集团",
+    "横琴粤澳深度合作区",
+    "珠海市国资委"
+  ],
+  "related": [
+    "zaochenbao-0186548",
+    "zaobao-8835421",
+    "zaobao-10080834",
+    "weixin-y0xxWAD7mlpG",
+    "zaobao-10091992"
+  ],
   "blocks": [
     {
       "type": "img",
@@ -64,24 +83,5 @@
       "type": "p",
       "text": "据南方财经，珠海市通过整合重组资源、市场化运作等方式，已落地支持资金超400亿元，后续还将统筹各类资源近700亿元，全力支持企业应对阶段性挑战，推动业务转型升级。"
     }
-  ],
-  "section": "industry",
-  "sectionName": "行业",
-  "excerpt": "惠誉下调珠海华发集团发行人违约评级，并调低其获得政府支持的可能性评估。",
-  "entities": [
-    "惠誉",
-    "珠海华发集团",
-    "珠海市政府",
-    "格力集团",
-    "横琴粤澳深度合作区",
-    "珠海市国资委"
-  ],
-  "sub": "地产",
-  "related": [
-    "zaochenbao-0186548",
-    "zaobao-8835421",
-    "zaobao-10080834",
-    "weixin-y0xxWAD7mlpG",
-    "zaobao-10091992"
   ]
 }

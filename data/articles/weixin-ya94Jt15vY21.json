@@ -7,13 +7,20 @@
   "url": "https://mp.weixin.qq.com/s/ya94Jt15vY21onSWyUqfwA",
   "section": "macro",
   "sectionName": "宏观",
-  "excerpt": "央行在 9 月 28 日至 10 月 8 日开展隔夜逆回购操作，每日操作量不超过 10000 亿元。",
+  "excerpt": "央行公告在 9 月 28 日至 10 月 8 日开展隔夜逆回购，每日操作量不超过 10000 亿元。隔夜逆回购是央行短期投放流动性的工具，期限一天。文章解释其含义与连续操作释放的跨季资金面信号。",
   "entities": [
     "逆回购",
     "中国人民银行",
     "7天逆回购利率",
     "流动性",
     "货币政策"
+  ],
+  "related": [
+    "weixin-sERs2o5JFWbe",
+    "weixin-7mFNFIQOuqJp",
+    "weixin-Ko0dcNRT5iNC",
+    "weixin-DECz0TiEQ78w",
+    "weixin-lTghbmcMaRMS"
   ],
   "blocks": [
     {
@@ -873,12 +880,5 @@
       "src": "assets/img/articles/weixin-ya94Jt15vY21/39.jpeg",
       "width": "70%"
     }
-  ],
-  "related": [
-    "weixin-sERs2o5JFWbe",
-    "weixin-7mFNFIQOuqJp",
-    "weixin-Ko0dcNRT5iNC",
-    "weixin-DECz0TiEQ78w",
-    "weixin-lTghbmcMaRMS"
   ]
 }

@@ -5,6 +5,21 @@
   "author": "",
   "publishedAt": "2026-11-10 12:05:54",
   "url": "https://www.zaobao.com.sg/news/china/story20261110-9973626",
+  "section": "society",
+  "sectionName": "社会",
+  "excerpt": "国家发改委官员表示，幼儿园、小学、初中学龄人口已经达峰，高中与高等教育学龄人口仍在增长，对资源配置提出新要求。十四五期间这三类在校生减少近 1700 万人。文章讨论学龄人口结构变化下的教育资源配置。",
+  "entities": [
+    "国家发展改革委",
+    "教育部",
+    "义务教育",
+    "学龄人口"
+  ],
+  "related": [
+    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
+    "zaobao-9895467",
+    "zaobao-9976781",
+    "weixin-JWz1h-YkA9MK"
+  ],
   "blocks": [
     {
       "type": "img",
@@ -44,20 +59,5 @@
       "type": "p",
       "text": "根据中国教育部数据，去年全国幼儿园、小学和初中的在校生总人数约为1亿8900万人。去年，中国人口出生率降至至少1949年以来的最低水平。与此同时，65岁及以上老年人口突破2亿2300万人，创下历史新高。"
     }
-  ],
-  "section": "society",
-  "sectionName": "社会",
-  "excerpt": "国家发展改革委官员表示，幼儿园、小学、初中学龄人口已经达峰，高中与高等教育学龄人口仍在增长，需要优化义务教育资源配置。",
-  "entities": [
-    "国家发展改革委",
-    "教育部",
-    "义务教育",
-    "学龄人口"
-  ],
-  "related": [
-    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
-    "zaobao-9895467",
-    "zaobao-9976781",
-    "weixin-JWz1h-YkA9MK"
   ]
 }

@@ -7,11 +7,18 @@
   "url": "https://time-weekly.com/post/330020",
   "section": "industry",
   "sectionName": "行业",
-  "excerpt": "房地产进入调整期，大型企业上市带来的购房需求减弱。合肥 5 月市区新房成交均价超过 2 万元每平方米。",
+  "sub": "地产",
+  "excerpt": "长鑫科技科创板 IPO 过会，一季度营收 508 亿元、净利润 330 亿元，市场预期上市后市值或破万亿。芯片造富之下合肥楼市却静悄悄，5 月新房均价超 2 万元每平方米，产业红利未传导到购房需求。",
   "entities": [
     "长鑫科技",
     "合肥",
     "楼市"
+  ],
+  "related": [
+    "zaobao-9907729",
+    "weixin-5QQAk2NXzhQg",
+    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
+    "weixin-y0xxWAD7mlpG"
   ],
   "blocks": [
     {
@@ -172,12 +179,5 @@
       "type": "p",
       "text": "（文中受访者李明、林瀚均为化名）"
     }
-  ],
-  "sub": "地产",
-  "related": [
-    "zaobao-9907729",
-    "weixin-5QQAk2NXzhQg",
-    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
-    "weixin-y0xxWAD7mlpG"
   ]
 }

@@ -5,6 +5,24 @@
   "author": "",
   "publishedAt": "2026-11-30 21:06:51",
   "url": "https://mp.weixin.qq.com/s/nUsrgrDKbOR38yWlUpJVcQ",
+  "section": "data",
+  "sectionName": "金融",
+  "excerpt": "金价从 1 月的 5596 美元跌至 11 月的 3427 美元每盎司，跌幅超 38%，市场同时出现小克重金条买入与积存金赎回。世界黄金协会建议把黄金作为配置资产，中国组合占比在 5% 至 28%。",
+  "entities": [
+    "现货黄金",
+    "菜百",
+    "世界黄金协会",
+    "黄金ETF",
+    "积存金",
+    "资产配置",
+    "夏普比率"
+  ],
+  "related": [
+    "weixin-RR8hKhfYT1uk",
+    "caixin-weekly-202641-rmb",
+    "hibor-20261127-dalio",
+    "weixin-ZYSlC0oY0ViK"
+  ],
   "blocks": [
     {
       "type": "img",
@@ -152,23 +170,5 @@
       "type": "byline",
       "text": "责编 | 王祎"
     }
-  ],
-  "section": "data",
-  "sectionName": "金融",
-  "excerpt": "国际金价从 1 月 29 日的 5596.12 美元每盎司跌至 11 月 25 日的 3426.67 美元，跌幅超过 38%，市场同时出现小克重金条买入与积存金赎回。世界黄金协会建议将黄金作为配置资产，中国组合中黄金比例在 5% 至 28% 之间。",
-  "entities": [
-    "现货黄金",
-    "菜百",
-    "世界黄金协会",
-    "黄金ETF",
-    "积存金",
-    "资产配置",
-    "夏普比率"
-  ],
-  "related": [
-    "weixin-RR8hKhfYT1uk",
-    "caixin-weekly-202641-rmb",
-    "hibor-20261127-dalio",
-    "weixin-ZYSlC0oY0ViK"
   ]
 }

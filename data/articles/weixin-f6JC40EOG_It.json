@@ -7,13 +7,18 @@
   "url": "https://mp.weixin.qq.com/s/f6JC40EOG_ItLLsGGFFvlg",
   "section": "society",
   "sectionName": "社会",
-  "excerpt": "肠易激综合征患者约一亿人，确诊困难且常被误解，抑郁与焦虑会加重症状。",
+  "excerpt": "肠易激综合征以反复腹胀腹痛与腹泻困扰约一亿中国患者，确诊难、根治更难，许多人只能长期与病痛共存。抑郁与焦虑会加重症状，形成肠胃与情绪互相牵制的循环。",
   "entities": [
     "肠易激综合征",
     "IBS",
     "脑-肠轴",
     "抑郁",
     "焦虑"
+  ],
+  "related": [
+    "weixin-dgu_yG55kSdp",
+    "zaobao-9930483",
+    "zaochenbao-2185927"
   ],
   "blocks": [
     {
@@ -256,10 +261,5 @@
       "type": "ref",
       "text": "[8] 维基百科. (2024). 可酵解食物. Retrieved 18 October 2026 from https://zh.wikipedia.org/wiki/可酵解食物."
     }
-  ],
-  "related": [
-    "weixin-dgu_yG55kSdp",
-    "zaobao-9930483",
-    "zaochenbao-2185927"
   ]
 }

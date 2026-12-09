@@ -7,13 +7,18 @@
   "url": "https://mp.weixin.qq.com/s/dgu_yG55kSdpS_o96RTCdw",
   "section": "society",
   "sectionName": "社会",
-  "excerpt": "中国居民维生素摄入不足较为普遍，女性缺乏比例高于男性，文章以数据说明不同人群的营养缺口。",
+  "excerpt": "疲惫、腰背酸痛、走两步腿软，这些说不清的亏空感多与缺乏维生素 D 有关。中国居民维生素 D 摄入不足较为普遍，女性缺乏比例高于男性。文章以调查数据说明不同人群的营养缺口与健康影响。",
   "entities": [
     "维生素D",
     "维生素D缺乏",
     "中国成年人",
     "骨质疏松",
     "晒太阳"
+  ],
+  "related": [
+    "weixin-f6JC40EOG_It",
+    "zaobao-9930483",
+    "zaochenbao-2185927"
   ],
   "blocks": [
     {
@@ -288,10 +293,5 @@
       "type": "ref",
       "text": "[10] National Institutes of Health, Office of Dietary Supplements. (2025). Vitamin D: Fact sheet for health professionals."
     }
-  ],
-  "related": [
-    "weixin-f6JC40EOG_It",
-    "zaobao-9930483",
-    "zaochenbao-2185927"
   ]
 }

@@ -7,11 +7,18 @@
   "url": "https://www.zaobao.com.sg/news/china/story20261026-9895467",
   "section": "society",
   "sectionName": "社会",
-  "excerpt": "中国家庭规模持续缩小，去年平均每户 2.52 人，比十年前减少 0.58 人。",
+  "excerpt": "全国 1% 人口抽样调查显示，中国平均每户 2.52 人，较十年前少 0.58 人。民政部指出人口已转入减量发展，2025 年末 60 岁以上人口超 3.2 亿、占 23%，老龄化持续加深。",
   "entities": [
     "国家统计局",
     "民政部",
     "人口"
+  ],
+  "related": [
+    "zaobao-9976781",
+    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
+    "zaobao-9973626",
+    "weixin-5QQAk2NXzhQg",
+    "weixin-JWz1h-YkA9MK"
   ],
   "blocks": [
     {
@@ -52,12 +59,5 @@
       "type": "p",
       "text": "此外，中国总理李强上周主持召开的国务院常务会议提出，要加快建设生育友好型社会，持续完善婚嫁、生育、养育、教育等政策，优化面向家庭的财税、社保、住房等支持举措，努力稳定新出生人口规模。"
     }
-  ],
-  "related": [
-    "zaobao-9976781",
-    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
-    "zaobao-9973626",
-    "weixin-5QQAk2NXzhQg",
-    "weixin-JWz1h-YkA9MK"
   ]
 }

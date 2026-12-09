@@ -7,13 +7,18 @@
   "url": "https://mp.weixin.qq.com/s/lTghbmcMaRMShMYCmdVcrQ",
   "section": "macro",
   "sectionName": "宏观",
-  "excerpt": "央行宣布自 2026 年 11 月 15 日起将外汇存款准备金率从 4% 上调至 6%。",
+  "excerpt": "央行公告自 2026 年 11 月 15 日起将外汇存款准备金率从 4% 上调至 6%，以加强金融机构外汇流动性管理。提高这一比率会回收银行体系外汇流动性、抑制外汇贷款扩张。文章解释该工具与政策信号。",
   "entities": [
     "外汇存款准备金率",
     "央行",
     "人民币升值",
     "结售汇",
     "外汇贷款"
+  ],
+  "related": [
+    "caixin-weekly-202641-rmb",
+    "weixin-sERs2o5JFWbe",
+    "weixin-ya94Jt15vY21"
   ],
   "blocks": [
     {
@@ -1173,10 +1178,5 @@
       "type": "p",
       "text": "央行会重点防范汇率短期大幅波动！"
     }
-  ],
-  "related": [
-    "caixin-weekly-202641-rmb",
-    "weixin-sERs2o5JFWbe",
-    "weixin-ya94Jt15vY21"
   ]
 }

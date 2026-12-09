@@ -7,7 +7,7 @@
   "url": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=sOnQtQsMoO",
   "section": "stock",
   "sectionName": "股市",
-  "excerpt": "纳斯达克 100 指数单日下跌 5.61%，单周下跌 10.43%，年内收益转负，较 10 月高点回撤 20%。英伟达一周下跌超过 20%，市值减少 2.7 万亿美元。数据中心审批收紧与程序化交易放大跌幅。",
+  "excerpt": "纳斯达克 100 指数单日跌 5.61%，单周跌 10.43%，年内收益转负，较 10 月高点回撤 20%。英伟达一周跌超 20%，市值减 2.7 万亿美元。数据中心审批收紧与程序化交易放大跌幅。",
   "entities": [
     "纳斯达克100",
     "英伟达",
@@ -15,6 +15,13 @@
     "VIX",
     "数据中心审批",
     "程序化交易"
+  ],
+  "related": [
+    "hibor-20261101-intel",
+    "hibor-20261112-huang",
+    "caixin-weekly-202642-techstock",
+    "hibor-20261118-japangdp",
+    "hibor-20261127-dalio"
   ],
   "blocks": [
     {
@@ -93,12 +100,5 @@
         }
       ]
     }
-  ],
-  "related": [
-    "hibor-20261101-intel",
-    "hibor-20261112-huang",
-    "caixin-weekly-202642-techstock",
-    "hibor-20261118-japangdp",
-    "hibor-20261127-dalio"
   ]
 }

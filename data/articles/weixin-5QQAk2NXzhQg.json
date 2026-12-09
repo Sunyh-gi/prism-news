@@ -7,13 +7,21 @@
   "url": "https://mp.weixin.qq.com/s/5QQAk2NXzhQgoNYy4FdwiQ",
   "section": "industry",
   "sectionName": "行业",
-  "excerpt": "把中国、日本、美国的住宅价格指数按距离见顶的年数对齐，可以看到三条不同的调整路径。",
+  "sub": "地产",
+  "excerpt": "中日美住宅价格按距离见顶的年数对齐可见三条路径。日本 1991 年见顶后跌 18 年、约 46.5%。美国 2006 年见顶后跌 5 年、约 31%，11 年收复。中国 2021 年见顶，跌幅约两成。",
   "entities": [
     "日本房价",
     "美国房价",
     "中国房价",
     "房地产周期",
     "国际清算银行"
+  ],
+  "related": [
+    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
+    "time-weekly-330020",
+    "zaobao-9895467",
+    "hibor-20261118-japangdp",
+    "weixin-y0xxWAD7mlpG"
   ],
   "blocks": [
     {
@@ -54,13 +62,5 @@
       "type": "p",
       "text": "这几年你对买房的看法有改变吗，如果让你给十年后的自己一个关于买房的建议，你会说什么？欢迎在评论区留言。"
     }
-  ],
-  "sub": "地产",
-  "related": [
-    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
-    "time-weekly-330020",
-    "zaobao-9895467",
-    "hibor-20261118-japangdp",
-    "weixin-y0xxWAD7mlpG"
   ]
 }

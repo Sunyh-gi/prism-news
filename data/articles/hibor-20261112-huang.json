@@ -7,7 +7,7 @@
   "url": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=mQqNsQrNqM",
   "section": "stock",
   "sectionName": "股市",
-  "excerpt": "Kalshi 数据显示，黄仁勋在明年 7 月前卸任的隐含概率约 40%，年底前离职概率 13.2%。市场定价反映调查结论、法律进程与 AI 资本开支放缓的叠加影响，以及创始人深度绑定公司形成的治理折价。",
+  "excerpt": "Kalshi 数据显示，黄仁勋在明年 7 月前卸任的隐含概率约 40%，年底前离职概率 13.2%。市场定价反映调查结论、法律进程与 AI 资本开支放缓的叠加影响，以及创始人绑定的治理折价。",
   "entities": [
     "黄仁勋",
     "英伟达",
@@ -16,6 +16,12 @@
     "苏姿丰",
     "创始人溢价",
     "AI资本开支"
+  ],
+  "related": [
+    "hibor-20261122-nasdaq",
+    "hibor-20261101-intel",
+    "caixin-weekly-202642-aiipo",
+    "weixin-9C8C164RpRua"
   ],
   "blocks": [
     {
@@ -98,11 +104,5 @@
         }
       ]
     }
-  ],
-  "related": [
-    "hibor-20261122-nasdaq",
-    "hibor-20261101-intel",
-    "caixin-weekly-202642-aiipo",
-    "weixin-9C8C164RpRua"
   ]
 }

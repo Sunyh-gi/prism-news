@@ -5,6 +5,26 @@
   "author": "",
   "publishedAt": "2026-12-02 20:13:16",
   "url": "https://mp.weixin.qq.com/s/JWz1h-YkA9MK1ThbZzziWA",
+  "section": "society",
+  "sectionName": "社会",
+  "excerpt": "平均初婚年龄 20 年间推迟约 4 岁，结婚登记从 2013 年峰值降至 2024 年的 610.6 万对，离结比升至约 57%。文章参照日韩经验预判五个趋势，主张政策从鼓励结婚转向包容多元选择。",
+  "entities": [
+    "初婚年龄",
+    "结婚登记",
+    "离结比",
+    "终身不婚",
+    "家庭规模",
+    "婚育政策",
+    "日本",
+    "韩国"
+  ],
+  "related": [
+    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
+    "zaobao-9895467",
+    "zaobao-9973626",
+    "zaobao-10046891",
+    "zaobao-9976781"
+  ],
   "blocks": [
     {
       "type": "img",
@@ -310,25 +330,5 @@
       "type": "byline",
       "text": "责编 | 王祎"
     }
-  ],
-  "section": "society",
-  "sectionName": "社会",
-  "excerpt": "平均初婚年龄 20 年间推迟约 4 岁，结婚登记从 2013 年峰值 1346.9 万对降至 2024 年的 610.6 万对，离结比升至约 57%。文章参照日本与韩国经验预判五个趋势，主张政策从鼓励结婚转向包容多元选择。",
-  "entities": [
-    "初婚年龄",
-    "结婚登记",
-    "离结比",
-    "终身不婚",
-    "家庭规模",
-    "婚育政策",
-    "日本",
-    "韩国"
-  ],
-  "related": [
-    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
-    "zaobao-9895467",
-    "zaobao-9973626",
-    "zaobao-10046891",
-    "zaobao-9976781"
   ]
 }

@@ -7,7 +7,7 @@
   "url": "https://mp.weixin.qq.com/s/dN5o0OmNgnJyZr0F5fNN4w",
   "section": "macro",
   "sectionName": "宏观",
-  "excerpt": "银行贷款利率由客户风险状况、信贷条件等因素决定，同时需要参考基准利率。双锚机制指贷款定价同时挂钩两个基准。",
+  "excerpt": "央行行长在金融街论坛宣布推动贷款利率定价基准改革，探索双锚机制。银行贷款利率原本由客户风险与信贷条件决定，双锚指定价同时挂钩两个基准，兼顾政策利率传导与市场供求。文章解释改革方向与影响。",
   "entities": [
     "DR001",
     "DR007",
@@ -15,6 +15,11 @@
     "中国人民银行",
     "贷款利率",
     "货币政策"
+  ],
+  "related": [
+    "weixin-Ko0dcNRT5iNC",
+    "weixin-sERs2o5JFWbe",
+    "weixin-DECz0TiEQ78w"
   ],
   "blocks": [
     {
@@ -1582,10 +1587,5 @@
       "type": "p",
       "text": "这背后的故事，我们有机会再讲。"
     }
-  ],
-  "related": [
-    "weixin-Ko0dcNRT5iNC",
-    "weixin-sERs2o5JFWbe",
-    "weixin-DECz0TiEQ78w"
   ]
 }
