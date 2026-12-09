@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-09T00:39:36+08:00",
+  "generatedAt": "2026-12-09T14:11:32+08:00",
   "articles": [
+    {
+      "id": "ithome-1039113",
+      "date": "2026-12-09",
+      "ts": "2026-12-09 12:09:14",
+      "source": "IT之家",
+      "title": "消息称大众内部爆发“权力斗争”：要不要把小鹏的软件引入欧洲",
+      "author": "",
+      "url": "https://www.ithome.com/1/039/113.htm",
+      "cover": "assets/img/articles/ithome-1039113/01.jpg",
+      "section": "industry",
+      "sectionName": "行业",
+      "sub": "汽车",
+      "excerpt": "大众高管层就中国团队与小鹏联合开发的电子电气架构能否引入欧洲产生分歧。内部测算中国方案成本约每小时 32 美元，Rivian 约 280 美元，但引入面临出口管制与地缘风险。",
+      "entities": [
+        "大众汽车",
+        "小鹏汽车",
+        "奥博穆",
+        "施文韬",
+        "贝瑞德",
+        "Rivian",
+        "路透社",
+        "比亚迪",
+        "斯特兰蒂斯",
+        "中国电子电气架构"
+      ],
+      "related": [
+        "weixin-U7HDREb7AJaI",
+        "zaobao-9936837",
+        "caixin-weekly-202641-leap",
+        "zaobao-10122912"
+      ]
+    },
     {
       "id": "zaobao-10123381",
       "date": "2026-12-08",
