@@ -497,6 +497,36 @@
     return html + '</div>';
   }
 
+  /* ---------------- 板块摘要（2026-12-09） ----------------
+     板块页（宏观/股市/…）列表顶部的一段总述，概括该板块内所有文章的现状、事实与趋势。
+     数据在 data/board_abstracts.json：boards[板块key]、subs[板块key|二级类]。
+     晨报（reports）与「全部」不显示；检索态不显示（用户在看具体命中，不是板块全貌）。 */
+  var BOARD_ABS = null;
+  var BOARD_ABS_LOADING = false;
+
+  function loadBoardAbstracts() {
+    if (BOARD_ABS || BOARD_ABS_LOADING) return;
+    BOARD_ABS_LOADING = true;
+    fetchJSON(DATA_ROOT + 'board_abstracts.json').then(function (d) {
+      BOARD_ABS = d; BOARD_ABS_LOADING = false;
+      if (isBoardFilter() && !state.q) renderOverview();
+    }).catch(function () {
+      BOARD_ABS_LOADING = false; BOARD_ABS = { boards: {}, subs: {} };
+    });
+  }
+
+  function boardAbstractHtml() {
+    if (!isBoardFilter()) return '';
+    var text = '';
+    if (BOARD_ABS) {
+      var sub = state.sub || '';
+      text = (sub && BOARD_ABS.subs && BOARD_ABS.subs[state.section + '|' + sub]) ||
+             (BOARD_ABS.boards && BOARD_ABS.boards[state.section]) || '';
+    }
+    if (!text) return '';
+    return '<div class="board-abstract">' + esc(text) + '</div>';
+  }
+
   /* ---------------- 数据栏目（折线图，2026-11-22 新增） ----------------
      行情卡从「金融」板块撤掉后，改由这里用折线看趋势。指标量纲差异极大
      （指数三千多点 / 人民币 6.7），所以一指标一图，不做同轴多线。
@@ -1242,6 +1272,11 @@
     }
 
     var hitInfo = '';
+    /* 板块摘要：只在板块页、非检索态出现，排在新闻列表最上面。
+       首次进入时数据未到（boardAbstractHtml 返回空），这里先发起加载，
+       加载完成后会重渲染一次。 */
+    if (isBoardFilter() && !q) loadBoardAbstracts();
+    var boardAbs = q ? '' : boardAbstractHtml();
     if (q && rows.length) {
       hitInfo = '<div class="hitbar">「' + esc(q) + '」的检索结果</div>';
     }
@@ -1305,7 +1340,7 @@
         ? '<div class="hitbar">更早期次还未载入' +
           '<button class="load-more" type="button" data-loadall="1">载入后重新检索</button></div>'
         : '';
-      feed = hitInfo + searchMore + rows.join('<div class="card-divider"></div>') + moreBlock;
+      feed = boardAbs + hitInfo + searchMore + rows.join('<div class="card-divider"></div>') + moreBlock;
     } else {
       var emptyHint = q
         ? '「' + esc(q) + '」未命中任何条目，换个关键词试试'
@@ -1313,7 +1348,7 @@
             ? '「行业 · ' + esc(subFilter) + '」暂无资讯，换个分类看看'
             : (srcName ? '「' + esc(srcName) + '」暂无更多资讯'
                        : (isBoardFilter() ? '该板块暂无文章，换个板块看看' : '切换上方板块试试')));
-      feed = '<div class="empty">没有匹配的资讯' +
+      feed = boardAbs + '<div class="empty">没有匹配的资讯' +
         '<div class="empty__hint">' + emptyHint + '</div>' +
         ((q && unloaded > 0)
           ? '<div class="empty__hint">' +

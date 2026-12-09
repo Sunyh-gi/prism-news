@@ -422,6 +422,20 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
   padding-top: 16px;
 }
 
+/* ---------- 板块摘要（2026-12-09） ----------
+   板块页列表顶部的一段总述。视觉与文章摘要框（.article__abstract）同源：
+   1px #ececec 描边、12px 圆角、不填底色、13px/21px 灰字。
+   差别只在宽度——这里占满新闻列（不限 644），因为内容更长、面向整个板块。 */
+.board-abstract {
+  border: 1px solid #ececec;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 0 0 24px;
+  font: 400 13px/21px var(--serif);
+  color: var(--c-ink-2);
+  letter-spacing: var(--ls-body);
+}
+
 /* ---------- 报告卡 ---------- */
 .card {
   background: var(--c-canvas);
