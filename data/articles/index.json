@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-12T18:52:58+08:00",
+  "generatedAt": "2026-12-12T19:24:02+08:00",
   "articles": [
+    {
+      "id": "weixin-jBVJFj0M-UfO",
+      "date": "2026-12-12",
+      "ts": "2026-12-12 16:43:25",
+      "source": "财经杂志",
+      "title": "适当提高两类养老金，中央经济工作会议定调居民增收",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/jBVJFj0M-UfOgL5jEpFXbA",
+      "cover": "assets/img/articles/weixin-jBVJFj0M-UfO/03.jpeg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "excerpt": "中央经济工作会议把居民增收列为2027年经济工作的系统工程，除适当提高两类基本养老金，还从稳就业、提高“两个比重”、增强转移支付、改善财产收入环境四方面部署，并首次写入加强外包领域治理、要求监测人工智能对就业的影响。",
+      "entities": [
+        "中央经济工作会议",
+        "居民增收",
+        "养老金",
+        "两个比重",
+        "就业优先",
+        "人工智能就业影响",
+        "转移支付",
+        "财产净收入",
+        "王静仪",
+        "伍超明",
+        "李迅雷",
+        "万喆"
+      ],
+      "related": [
+        "zaobao-10135791",
+        "weixin-_G3ZNNAiQ-Ir",
+        "zaochenbao-1287112",
+        "weixin-vcjCCnui_kck",
+        "weixin-Dnqhx0iVjg_9"
+      ]
+    },
     {
       "id": "zaochenbao-1287112",
       "date": "2026-12-12",
@@ -63,7 +98,8 @@
         "zaobao-10135791",
         "zaochenbao-1287112",
         "weixin-Dnqhx0iVjg_9",
-        "weixin-vcjCCnui_kck"
+        "weixin-vcjCCnui_kck",
+        "weixin-jBVJFj0M-UfO"
       ]
     },
     {
