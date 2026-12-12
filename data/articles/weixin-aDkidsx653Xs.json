@@ -31,7 +31,7 @@
       "type": "img",
       "src": "assets/img/articles/weixin-aDkidsx653Xs/03.jpeg",
       "width": "",
-      "caption": ""
+      "caption": "视觉中国"
     },
     {
       "type": "p",
@@ -300,10 +300,6 @@
     {
       "type": "byline",
       "text": "责编 | 王祎"
-    },
-    {
-      "type": "p",
-      "text": "题图来源｜视觉中国"
     }
   ]
 }

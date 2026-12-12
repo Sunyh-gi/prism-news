@@ -32,7 +32,7 @@
       "type": "img",
       "src": "assets/img/articles/weixin-70aD2yxA-fn7/03.png",
       "width": "",
-      "caption": ""
+      "caption": "视觉中国"
     },
     {
       "type": "p",
@@ -80,7 +80,7 @@
     {
       "type": "h2",
       "text": "华尔街“五个W”：粮食安全为何失衡？",
-      "color": "#ffffff"
+      "color": "#004387"
     },
     {
       "type": "p",
@@ -128,7 +128,7 @@
     {
       "type": "h2",
       "text": "真实的数字：粮价涨了，但还没破历史高位",
-      "color": "#ffffff"
+      "color": "#004387"
     },
     {
       "type": "p",
@@ -176,7 +176,7 @@
     {
       "type": "h2",
       "text": "端牢“中国饭碗”粮价会不会更贵？",
-      "color": "#ffffff"
+      "color": "#004387"
     },
     {
       "type": "p",
@@ -241,10 +241,6 @@
     {
       "type": "byline",
       "text": "责编 | 要琢"
-    },
-    {
-      "type": "p",
-      "text": "题图来源｜视觉中国"
     }
   ]
 }
