@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:28:32+08:00",
+  "generatedAt": "2026-12-12T14:42:55+08:00",
   "articles": [
     {
       "id": "zaochenbao-1287112",
@@ -29,7 +29,8 @@
         "weixin-Dnqhx0iVjg_9",
         "weixin-vcjCCnui_kck",
         "zaobao-10103290",
-        "zaobao-9894640"
+        "zaobao-9894640",
+        "zaobao-10135791"
       ]
     },
     {
@@ -243,7 +244,8 @@
       "related": [
         "zaobao-8835421",
         "bbc-ck7v27vn9659o",
-        "bbc-ckx2q587wvrqo"
+        "bbc-ckx2q587wvrqo",
+        "zaochenbao-2639302"
       ]
     },
     {
@@ -2298,7 +2300,8 @@
       "related": [
         "bbc-ck7v27vn9659o",
         "zaobao-10102147",
-        "zaobao-8835421"
+        "zaobao-8835421",
+        "zaochenbao-2639302"
       ]
     },
     {
@@ -3025,6 +3028,32 @@
         "zaochenbao-0186548",
         "dw-79917807",
         "zaobao-10036265"
+      ]
+    },
+    {
+      "id": "zaochenbao-2639302",
+      "date": "2025-03-26",
+      "ts": "2025-03-26 22:15",
+      "source": "联合早报",
+      "title": "下午察：中国升级《清史》话语权争夺战？",
+      "author": "",
+      "url": "https://www.zaochenbao.com/news/china/202503/2639302.html",
+      "cover": "assets/img/articles/zaochenbao-2639302/01.jpg",
+      "section": "politics",
+      "sectionName": "政治",
+      "sub": "",
+      "excerpt": "中共 2002 年启动编撰的《清史》历时 16 年完稿送审后迟迟未有进展，近年传出书稿被审查批评，编书工程停滞。中国社科院 3 月 21 日成立清史研究中心，被外界视为加强历史话语权、回应领土疆域与民族宗教等议题的举措。",
+      "entities": [
+        "清史",
+        "中国社会科学院",
+        "清史研究中心",
+        "高翔",
+        "历史话语权",
+        "中共审查"
+      ],
+      "related": [
+        "zaobao-10102147",
+        "bbc-ckx2q587wvrqo"
       ]
     },
     {
