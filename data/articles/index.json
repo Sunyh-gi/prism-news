@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:53:59+08:00",
+  "generatedAt": "2026-12-12T16:51:01+08:00",
   "articles": [
     {
       "id": "zaochenbao-1287112",
@@ -31,6 +31,39 @@
         "zaobao-10103290",
         "zaobao-9894640",
         "zaobao-10135791"
+      ]
+    },
+    {
+      "id": "weixin-_G3ZNNAiQ-Ir",
+      "date": "2026-12-11",
+      "ts": "2026-12-11 13:51:13",
+      "source": "财经杂志",
+      "title": "2027中国经济：钱往哪里投、就业怎么增？",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/_G3ZNNAiQ-IrEO2KTsiATw",
+      "cover": "assets/img/articles/weixin-_G3ZNNAiQ-Ir/01.jpeg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "excerpt": "中央经济工作会议部署 2027 年经济工作，把扩大内需与就业优先摆在突出位置。政策重心转向居民增收，将提高劳动报酬与居民收入两个比重、上调养老金、优化以旧换新，并首次要求监测人工智能对就业的影响。机构预计明年经济增速在 4% 至 4.5%，财政赤字率或不低于 4%。",
+      "entities": [
+        "中央经济工作会议",
+        "扩大内需",
+        "就业优先",
+        "居民增收",
+        "人工智能就业影响",
+        "养老金",
+        "以旧换新",
+        "财政赤字率",
+        "刘劲",
+        "朱锋",
+        "罗志恒"
+      ],
+      "related": [
+        "zaobao-10135791",
+        "zaochenbao-1287112",
+        "weixin-Dnqhx0iVjg_9",
+        "weixin-vcjCCnui_kck"
       ]
     },
     {
