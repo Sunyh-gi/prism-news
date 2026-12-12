@@ -1685,7 +1685,9 @@
                  '<div class="gallery__caps">' + caps + '</div>' +
                '</section>';
       }
-      if (b.type === 'h2') return '<h2 class="art-h2">' + esc(b.text) + '</h2>';
+      /* 小标题：原文带颜色时保留（如财经杂志的深蓝），取不到就用默认墨色（2026-12-12 用户要求）。 */
+      if (b.type === 'h2') return '<h2 class="art-h2"' +
+        (b.color ? ' style="color:' + esc(b.color) + '"' : '') + '>' + esc(b.text) + '</h2>';
       /* 二级小标题（2026-12-06）：原文有「章 → 节」两级标题时，节落 h3，
          样式见 style.css 的 .art-h3（比 .art-h2 小一档）。 */
       if (b.type === 'h3') return '<h3 class="art-h3">' + esc(b.text) + '</h3>';
