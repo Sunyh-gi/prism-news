@@ -26,9 +26,9 @@
   "blocks": [
     {
       "type": "img",
-      "src": "assets/img/articles/weixin-nUsrgrDKbOR3/01.jpeg",
+      "src": "assets/img/articles/weixin-nUsrgrDKbOR3/03.jpeg",
       "width": "",
-      "caption": "题图来源｜视觉中国"
+      "caption": ""
     },
     {
       "type": "p",
@@ -75,6 +75,13 @@
       "text": "世界黄金协会11月26日发布的《中国不同经济周期下的黄金配置比例》显示，不同经济周期下，黄金配置比例可在5%至28%之间：在增速放缓甚至进入增长停滞时期，黄金配置比例可以提升至整体投资组合的21%至28%，借助较高的黄金占比从而分散风险。为保持至少98%的回报保留率，动能复苏时期的黄金配置比例应为约11%，发展繁荣时期则为约5%。"
     },
     {
+      "type": "img",
+      "src": "assets/img/articles/weixin-nUsrgrDKbOR3/04.png",
+      "width": "50%",
+      "caption": "",
+      "align": "left"
+    },
+    {
       "type": "h2",
       "text": "有人“抄底”有人“割肉”"
     },
@@ -117,6 +124,13 @@
     {
       "type": "p",
       "text": "“金价上涨时，账面收益看起来确实可观，但只要没有落袋，就不能算真正赚到；金价下跌时，只要不卖出，浮亏也不会转化为实际亏损。”有投资者感叹，过去她也会随着金价波动而情绪起伏，金价上涨便欣喜不已，稍有下跌便整夜思量。如今她认为，普通人进行理财，应避免将全部资金投入单一品类。黄金可以作为资产配置的一部分，用于分散风险。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-nUsrgrDKbOR3/05.png",
+      "width": "50%",
+      "caption": "",
+      "align": "left"
     },
     {
       "type": "h2",
@@ -167,8 +181,18 @@
       "text": "上述报告进一步显示，在经济衰退时期，要使模拟投资组合的夏普比率边际改善最大化，黄金配置比例需提高至约21%；在增长停滞时期，这一比例进一步升至28%。为保持至少98%的回报保留率，动能复苏时期的黄金配置比例应为约11%，发展繁荣时期则为约5%。"
     },
     {
+      "type": "img",
+      "src": "assets/img/articles/weixin-nUsrgrDKbOR3/06.png",
+      "width": "",
+      "caption": ""
+    },
+    {
       "type": "byline",
       "text": "责编 | 王祎"
+    },
+    {
+      "type": "p",
+      "text": "题图来源｜视觉中国"
     }
   ]
 }

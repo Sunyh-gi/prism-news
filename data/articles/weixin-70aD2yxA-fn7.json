@@ -30,9 +30,9 @@
   "blocks": [
     {
       "type": "img",
-      "src": "assets/img/articles/weixin-70aD2yxA-fn7/01.png",
+      "src": "assets/img/articles/weixin-70aD2yxA-fn7/03.png",
       "width": "",
-      "caption": "题图来源｜视觉中国"
+      "caption": ""
     },
     {
       "type": "p",
@@ -43,7 +43,7 @@
       "text": "文｜《财经》记者 邹碧颖"
     },
     {
-      "type": "byline",
+      "type": "p",
       "text": "编辑丨王延春"
     },
     {
@@ -69,6 +69,13 @@
     {
       "type": "p",
       "text": "全球粮价上行、供应链扰动加剧。但对中国而言，口粮自给率超过95%、谷物自给率90%以上、人均粮食占有量约500公斤——当外部不确定性上升时，内部确定性就是最好的答案。一边是仓廪充实的中国底气，一边是全球供应链的叠加压力。这场“冰与火”的对照，正是理解全球粮食安全图景的关键——当外部风浪来袭，中国碗里的饭，到底稳不稳？"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-70aD2yxA-fn7/04.png",
+      "width": "50%",
+      "caption": "",
+      "align": "left"
     },
     {
       "type": "h2",
@@ -111,6 +118,13 @@
       "text": "这份报告指出，最新海洋和大气指标显示，厄尔尼诺现象正在迅速增强，到2026年底，发展为超级厄尔尼诺的概率为81%，并有97%的概率持续至2027年春季。由于农业影响通常在海洋厄尔尼诺峰值后6个月至12个月达到顶点，完整的作物和价格效应仍在累积。"
     },
     {
+      "type": "img",
+      "src": "assets/img/articles/weixin-70aD2yxA-fn7/05.png",
+      "width": "50%",
+      "caption": "",
+      "align": "left"
+    },
+    {
       "type": "h2",
       "text": "真实的数字：粮价涨了，但还没破历史高位"
     },
@@ -149,6 +163,13 @@
     {
       "type": "p",
       "text": "汇丰2026年5月的一份报告指出，在全球通胀加剧的背景下，新兴市场比发达市场更容易受到影响，因为食品在通胀篮子中的占比更高。而美国银行分析师罗伯特·奥姆斯（Robert Ohmes）预计，今年秋季，商超货架上的食品价格可能会迎来新一轮明显上涨。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-70aD2yxA-fn7/06.png",
+      "width": "50%",
+      "caption": "",
+      "align": "left"
     },
     {
       "type": "h2",
@@ -215,8 +236,18 @@
       "text": "手中有粮，心里不慌，依然是这场全球性预警中，为数不多可以确认的确定性之一。"
     },
     {
+      "type": "img",
+      "src": "assets/img/articles/weixin-70aD2yxA-fn7/07.png",
+      "width": "",
+      "caption": ""
+    },
+    {
       "type": "byline",
       "text": "责编 | 要琢"
+    },
+    {
+      "type": "p",
+      "text": "题图来源｜视觉中国"
     }
   ]
 }

@@ -5,12 +5,31 @@
   "author": "",
   "publishedAt": "2026-12-04 14:07:17",
   "url": "https://mp.weixin.qq.com/s/_UQoL_VZ1ivxJqP7TXhJXQ",
+  "section": "society",
+  "sectionName": "社会",
+  "excerpt": "64 岁的德昌离异独居，把晚年托付给社会组织，一份 20 多页的意定监护协议涵盖母亲照护与宠物安置。全国 60 岁以上人口 3.23 亿，占 23.0%，专业监护机构与监督机制仍不足。",
+  "entities": [
+    "意定监护",
+    "独居老人",
+    "中华遗嘱库",
+    "慈孝监护服务中心",
+    "杨立新",
+    "北京东城法院",
+    "深度老龄化",
+    "遗赠扶养协议"
+  ],
+  "related": [
+    "zaobao-10046891",
+    "zaobao-9895467",
+    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
+    "cdt-734494"
+  ],
   "blocks": [
     {
       "type": "img",
-      "src": "assets/img/articles/weixin-_UQoL_VZ1ivx/01.jpeg",
+      "src": "assets/img/articles/weixin-_UQoL_VZ1ivx/03.jpeg",
       "width": "",
-      "caption": "题图来源｜视觉中国"
+      "caption": ""
     },
     {
       "type": "p",
@@ -43,6 +62,13 @@
     {
       "type": "p",
       "text": "德昌希望趁自己清醒，提前自主安排养老和身后事。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-_UQoL_VZ1ivx/04.png",
+      "width": "50%",
+      "caption": "",
+      "align": "left"
     },
     {
       "type": "h2",
@@ -87,6 +113,13 @@
     {
       "type": "p",
       "text": "德昌也在走向衰老。迈入初老行列，房颤、疝气、呼吸系统等慢性病症缠身，他开始一趟趟跑医院。父亲去世后，德昌心绪不佳，至今没缓过劲儿来。以前闲暇时，德昌的一个爱好是去公园拍摄天鹅。观赏天鹅，他能感受到平和、自在。现在，他懒得出门了。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-_UQoL_VZ1ivx/05.png",
+      "width": "50%",
+      "caption": "",
+      "align": "left"
     },
     {
       "type": "h2",
@@ -145,6 +178,13 @@
       "text": "2012年《老年人权益保障法》修订时，杨立新建议制定老年人的意定监护制度，其参与起草相关条款，通过后成为当年立法亮点之一。当时修订草案说明指出，立法科学把握人口老龄化的发展趋势，对一些问题作出适度超前的规定。2015年《民法典》启动编纂，立法又推动意定监护前进一步，将之适用于成年人。《民法典》2020年通过后，意定监护逐渐走入公众视野。"
     },
     {
+      "type": "img",
+      "src": "assets/img/articles/weixin-_UQoL_VZ1ivx/06.png",
+      "width": "50%",
+      "caption": "",
+      "align": "left"
+    },
+    {
       "type": "h2",
       "text": "邻居亦可托付"
     },
@@ -193,6 +233,13 @@
       "text": "段旭在办理此类案件时观察到，一些当事人因尚未结婚、生育，做父母的监护人后，会在庭后冒出疑问，“我到时候（养老）怎么办”。这说明很多人不了解意定监护，也不了解由民政部门或符合条件的居（村）委会兜底式的公职监护。"
     },
     {
+      "type": "img",
+      "src": "assets/img/articles/weixin-_UQoL_VZ1ivx/07.png",
+      "width": "50%",
+      "caption": "",
+      "align": "left"
+    },
+    {
       "type": "h2",
       "text": "德昌的约定"
     },
@@ -239,6 +286,13 @@
     {
       "type": "p",
       "text": "段旭表示，在此类案件的裁判文书中，法官因此通常会进行释法说理。写明监护人应保护被监护人的人身权、财产权及其他合法权益。审慎管理被监护人的财产，留存其财产收支账目明细，做到专款专用，否则将承担法律责任。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-_UQoL_VZ1ivx/08.png",
+      "width": "50%",
+      "caption": "",
+      "align": "left"
     },
     {
       "type": "h2",
@@ -309,27 +363,18 @@
       "text": "走过这难得的人世之路，百年之后，德昌希望拥抱大海，选择海葬。身外钱财，若还有剩余，那就捐给慈善机构。"
     },
     {
+      "type": "img",
+      "src": "assets/img/articles/weixin-_UQoL_VZ1ivx/09.png",
+      "width": "",
+      "caption": ""
+    },
+    {
       "type": "byline",
       "text": "责编 |王祎"
+    },
+    {
+      "type": "p",
+      "text": "题图来源｜视觉中国"
     }
-  ],
-  "section": "society",
-  "sectionName": "社会",
-  "excerpt": "64 岁的德昌离异独居，把晚年托付给社会组织，一份 20 多页的意定监护协议涵盖母亲照护与宠物安置。全国 60 岁以上人口 3.23 亿，占 23.0%，专业监护机构与监督机制仍不足。",
-  "entities": [
-    "意定监护",
-    "独居老人",
-    "中华遗嘱库",
-    "慈孝监护服务中心",
-    "杨立新",
-    "北京东城法院",
-    "深度老龄化",
-    "遗赠扶养协议"
-  ],
-  "related": [
-    "zaobao-10046891",
-    "zaobao-9895467",
-    "weixin-1lbLUaqfYogr2ZMj2A9lrA",
-    "cdt-734494"
   ]
 }

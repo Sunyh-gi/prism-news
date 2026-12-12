@@ -29,9 +29,9 @@
   "blocks": [
     {
       "type": "img",
-      "src": "assets/img/articles/weixin-aDkidsx653Xs/01.jpeg",
+      "src": "assets/img/articles/weixin-aDkidsx653Xs/03.jpeg",
       "width": "",
-      "caption": "题图来源｜视觉中国"
+      "caption": ""
     },
     {
       "type": "p",
@@ -60,6 +60,13 @@
     {
       "type": "p",
       "text": "因此，2026年的中国消费市场就像一个“折叠屏”，把看似不同甚至矛盾的消费需求折叠进同一个时代：在分化中形成新的消费组合，也在分化中孕育新的增长空间。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-aDkidsx653Xs/04.png",
+      "width": "50%",
+      "caption": "",
+      "align": "left"
     },
     {
       "type": "h2",
@@ -100,6 +107,13 @@
     {
       "type": "p",
       "text": "但中国今天呈现出的情况有所不同。原本具有时间先后关系的不同消费理念，并没有随着经济发展依次替代，而是在收入分化和预期约束下，同时呈现于同一消费市场；消费者根据自身的收入水平、未来预期以及具体消费场景，对有限预算进行重新排序，呈现出多维度的结构性分化。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-aDkidsx653Xs/05.png",
+      "width": "50%",
+      "caption": "",
+      "align": "left"
     },
     {
       "type": "h2",
@@ -190,6 +204,13 @@
       "text": "所以，未来的消费格局并不是下沉市场崛起、高能级城市衰落，而是不同市场各自强化比较优势。"
     },
     {
+      "type": "img",
+      "src": "assets/img/articles/weixin-aDkidsx653Xs/06.png",
+      "width": "50%",
+      "caption": "",
+      "align": "left"
+    },
+    {
       "type": "h2",
       "text": "消费的下一站"
     },
@@ -276,6 +297,10 @@
     {
       "type": "byline",
       "text": "责编 | 王祎"
+    },
+    {
+      "type": "p",
+      "text": "题图来源｜视觉中国"
     }
   ]
 }
