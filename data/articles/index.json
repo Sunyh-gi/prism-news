@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:11:16+08:00",
+  "generatedAt": "2026-12-12T14:28:32+08:00",
   "articles": [
     {
       "id": "zaochenbao-1287112",
@@ -30,6 +30,36 @@
         "weixin-vcjCCnui_kck",
         "zaobao-10103290",
         "zaobao-9894640"
+      ]
+    },
+    {
+      "id": "zaobao-10135791",
+      "date": "2026-12-10",
+      "ts": "2026-12-10 18:28:39",
+      "source": "联合早报",
+      "title": "中央经济工作会议：明年把扩大内需和就业优先摆在突出位置",
+      "author": "",
+      "url": "https://www.zaobao.com.sg/news/china/story20261210-10135791",
+      "cover": "assets/img/articles/zaobao-10135791/01.jpg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "excerpt": "中央经济工作会议 12 月 9 日至 10 日在北京举行，部署 2027 年经济工作，把扩大内需与就业优先摆在突出位置，并提出加强对人工智能就业影响的监测评估。会议同时要求继续化解地方债务风险，在财政紧平衡下兼顾稳增长与防风险。",
+      "entities": [
+        "中央经济工作会议",
+        "扩大内需",
+        "就业优先",
+        "人工智能就业影响",
+        "地方政府债务",
+        "房地产市场",
+        "习近平",
+        "新华社"
+      ],
+      "related": [
+        "zaochenbao-1287112",
+        "weixin-Dnqhx0iVjg_9",
+        "weixin-vcjCCnui_kck",
+        "zaobao-10103290"
       ]
     },
     {
@@ -2016,7 +2046,8 @@
         "zaobao-10035758",
         "zaobao-9832072",
         "zaobao-10036265",
-        "weixin-vcjCCnui_kck"
+        "weixin-vcjCCnui_kck",
+        "zaochenbao-1287112"
       ]
     },
     {
