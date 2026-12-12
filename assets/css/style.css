@@ -1135,9 +1135,9 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
   margin-right: auto;
 }
 
-/* 小标题紧跟配图时收窄间距（2026-12-12 用户要求先试「不留空行」）：
-   图片下边距 20px + 标题上边距 20px 叠成约 40px，观感偏空。
-   两边都要压：figure 的 margin-bottom 归零、标题 margin-top 也归零，才是真正贴住。 */
+/* 小标题紧跟配图时收窄间距（2026-12-12 用户定稿：10px）：
+   原本 figure 下边距 20px + 标题上边距 20px = 40px，观感偏空；
+   0px 又太挤。两边各让一步，净间距 10px。 */
 .article__body .art-figure + .art-h2,
 .article__body .art-figure + .art-h3 {
   margin-top: 0;
@@ -1145,7 +1145,7 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
 
 .article__body .art-figure:has(+ .art-h2),
 .article__body .art-figure:has(+ .art-h3) {
-  margin-bottom: 0;
+  margin-bottom: 10px;
 }
 
 /* 靠左配图（仅三折人生，2026-11-19 用户定）：数据层 article.imgAlign = 'left' 时

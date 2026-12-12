@@ -47,8 +47,9 @@
     {
       "type": "img",
       "src": "assets/img/articles/weixin-_G3ZNNAiQ-Ir/02.png",
-      "width": "220px",
-      "caption": ""
+      "width": "70%",
+      "caption": "",
+      "align": "left"
     },
     {
       "type": "h2",
@@ -106,8 +107,9 @@
     {
       "type": "img",
       "src": "assets/img/articles/weixin-_G3ZNNAiQ-Ir/03.png",
-      "width": "220px",
-      "caption": ""
+      "width": "70%",
+      "caption": "",
+      "align": "left"
     },
     {
       "type": "h2",
@@ -173,8 +175,9 @@
     {
       "type": "img",
       "src": "assets/img/articles/weixin-_G3ZNNAiQ-Ir/04.png",
-      "width": "220px",
-      "caption": ""
+      "width": "70%",
+      "caption": "",
+      "align": "left"
     },
     {
       "type": "h2",

@@ -1633,8 +1633,11 @@
           capHtml = '<figcaption>' + capHtml + '</figcaption>';
         }
         /* imgAlign:'left' —— 仅三折人生（2026-11-19 用户定）：其余文章配图保持居中。
-           靠左时 figure 的 margin-left 归零、右侧留白，宽度 max-width（如 70%）不变。 */
-        var figCls = 'art-figure' + (a.imgAlign === 'left' ? ' art-figure--left' : '');
+           靠左时 figure 的 margin-left 归零、右侧留白，宽度 max-width（如 70%）不变。
+           b.align:'left' —— 单张图靠左（2026-12-12 用户定，用于章节序号图），
+           与整篇级别的 imgAlign 互不影响。 */
+        var figCls = 'art-figure' +
+          ((a.imgAlign === 'left' || b.align === 'left') ? ' art-figure--left' : '');
         return '<figure class="' + figCls + '"' +
           (b.width ? ' style="max-width:' + esc(b.width) + '"' : '') + '>' +
           '<img src="' + esc((window.__IMG_BASE__ || '') + b.src) + '" alt="' + esc(b.caption || '') + '" loading="lazy">' +
