@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:24:02+08:00",
+  "generatedAt": "2026-12-15T00:34:04+08:00",
   "articles": [
     {
       "id": "weixin-jBVJFj0M-UfO",
@@ -3042,6 +3042,40 @@
         "weixin-5QQAk2NXzhQg",
         "weixin-1lbLUaqfYogr2ZMj2A9lrA",
         "weixin-y0xxWAD7mlpG"
+      ]
+    },
+    {
+      "id": "weixin-7BwW9BASQhGm",
+      "date": "2026-04-30",
+      "ts": "2026-04-30 20:56:42",
+      "source": "城市进化论",
+      "title": "5年人口流动版图：净流入前五省份，三个都在中西部",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/7BwW9BASQhGmKqiBYvIRUw",
+      "cover": "assets/img/articles/weixin-7BwW9BASQhGm/02.jpeg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "excerpt": "31省份人口数据显示，过去5年人口净流入前五省份为浙江、湖北、江苏、四川、安徽，中西部占三席。浙江以242.19万净流入居首，制造业与人工智能产业提供就业支撑。湖北由净流出转为净流入，外出人员回流与强省会新兴产业是主要拉动，新疆凭央企投资与能源优势位居第六。",
+      "entities": [
+        "人口净流入",
+        "浙江",
+        "湖北",
+        "四川",
+        "安徽",
+        "新疆",
+        "机械增长",
+        "强省会",
+        "杭州六小龙",
+        "武汉光谷",
+        "杨弃非"
+      ],
+      "related": [
+        "weixin-jBVJFj0M-UfO",
+        "zaobao-10135791",
+        "weixin-Dnqhx0iVjg_9",
+        "zaochenbao-1287112",
+        "weixin-vcjCCnui_kck"
       ]
     },
     {
