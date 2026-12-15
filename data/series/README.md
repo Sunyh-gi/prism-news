@@ -40,9 +40,10 @@ date,value,yoy,partial
 
 数据获取在 Agent 侧（工具只在会话里可用），项目脚本不联网：
 
-1. 让 Agent 取数：批量走东财 kline 接口（`secid` 见 `tools/build_charts.py`；**Python urllib 会被拦，
-   要用系统 HTTP 客户端**，2 位小数），抽查/补点用妙想 MCP（4 位小数）。范围 2026 全年
-   （2026-01-02 起，含首行基准约 217–234 行）；页面默认只画 7-01 之后，其余靠拖动看；
+1. 让 Agent 取数：批量走东财 kline 接口（`secid` 清单见 `docs/记忆/04-数据栏目与图表.md`「取数通道」；
+   **Python urllib 会被拦，要用系统 HTTP 客户端**，2 位小数），抽查/补点用妙想 MCP（4 位小数）。范围 2026 全年
+   （2026-01-02 起，**行数随交易日推进每日增加，不要写死**）；页面默认展示**最近 12 个月**（2026-12-02 起，
+   `app.js` 的 `DEFAULT_MONTHS`），滚轮缩放 5 个交易日至全年、左键拖动平移；
 2. Agent 把结果按行写进对应的 CSV（日期升序，缺数据的日期直接不写——美股未收盘、日经休市都属正常）；
 3. `python tools/build_charts.py` → 重建 `data/charts.json`；
 4. `python tools/build_site.py` → 同步部署目录；5. 发布（见 `AGENTS.md`）。
