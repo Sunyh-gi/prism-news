@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-15T18:53:05+08:00",
+  "generatedAt": "2026-12-15T20:16:27+08:00",
   "articles": [
+    {
+      "id": "weixin-TluXZXn52HmR",
+      "date": "2026-12-15",
+      "ts": "2026-12-15 19:16:00",
+      "source": "财经杂志",
+      "title": "给人工智能供电：风口还是泡沫？",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/TluXZXn52HmRYbLCnjN_uw",
+      "cover": "assets/img/articles/weixin-TluXZXn52HmR/03.png",
+      "section": "industry",
+      "sectionName": "行业",
+      "sub": "电力",
+      "excerpt": "AI 竞赛与数据中心扩张使电力成为算力增长的约束。国际能源署预计到 2030 年全球数据中心用电量较 2025 年翻倍，中国智能算力规模已达 2592EFLOPS。枢纽节点用电结构随之改变，局部电网出现宽频振荡事件，行业从功率控制、园区储能、自备电源与绿电直连多路应对。",
+      "entities": [
+        "国际能源署",
+        "智能算力",
+        "算电协同",
+        "数据中心",
+        "乌兰察布",
+        "大同",
+        "绿电直连",
+        "储能",
+        "英伟达"
+      ],
+      "related": [
+        "hibor-20261117-deepseek",
+        "caixin-weekly-202640-power",
+        "hibor-20261025-token",
+        "caixin-weekly-202640-lithium",
+        "zaobao-9907729"
+      ]
+    },
     {
       "id": "zaobao-10155679",
       "date": "2026-12-15",
@@ -1399,7 +1431,8 @@
       "related": [
         "hibor-20261025-token",
         "hibor-20261022-mlcc",
-        "caixin-weekly-202642-techstock"
+        "caixin-weekly-202642-techstock",
+        "weixin-TluXZXn52HmR"
       ]
     },
     {
@@ -2321,7 +2354,8 @@
       "related": [
         "hibor-20261117-deepseek",
         "dw-79917807",
-        "caixin-weekly-202642-techstock"
+        "caixin-weekly-202642-techstock",
+        "weixin-TluXZXn52HmR"
       ]
     },
     {
@@ -2729,7 +2763,8 @@
         "hibor-20261126-lithium",
         "caixin-weekly-202640-lithium",
         "zaobao-10036265",
-        "bbc-crwy48g1ng9no"
+        "bbc-crwy48g1ng9no",
+        "weixin-TluXZXn52HmR"
       ]
     },
     {
