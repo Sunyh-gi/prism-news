@@ -1107,6 +1107,16 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
   margin: 20px 0 12px;
 }
 
+/* 序号型小标题（2026-12-15 用户要求）：原文「01 / 增长极」两个相邻 h2 合并到同一行，
+   序号作行内前缀、比标题小一号并用强调色，与标题基线对齐。 */
+.article__body .art-h2__num {
+  font-size: 0.789em;   /* 15 / 19：比标题小一档，仍明显大于正文强调 */
+  color: var(--c-accent);
+  margin-right: 8px;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: 0.02em;
+}
+
 /* 二级小标题（2026-12-06 新增）：正文原本只有 h2 一档，CF40 那篇是三档标题
    （3 个居中大标题 + 9 个小标题），平铺成同一档就看不出层级。
    这里只给 h3 比 h2 小一档、上间距略收，字重与字族不变。 */

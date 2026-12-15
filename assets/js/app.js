@@ -1619,7 +1619,24 @@
     else if (a.author) meta.push(a.author);
     if (a.publishedAt) meta.push(a.publishedAt + ' ' + weekdayName(a.publishedAt));
 
-    var body = a.blocks.map(function (b) {
+    var body = a.blocks.map(function (b, bi) {
+      /* 序号型小标题（2026-12-15 用户要求）：原文「01 / 增长极」是两个相邻 h2，
+         分两行渲染层级感差且序号独占一行很空。纯序号 h2 且下一块也是 h2 时，
+         把序号变成下一块标题的行内前缀，两者同行展示。 */
+      if (b.type === 'h2' && /^\d{1,2}$/.test(b.text.trim()) &&
+          a.blocks[bi + 1] && a.blocks[bi + 1].type === 'h2') {
+        return '';  /* 序号由下一块的 h2 分支吸收 */
+      }
+      if (b.type === 'h2') {
+        var num = '';
+        var prev = a.blocks[bi - 1];
+        if (prev && prev.type === 'h2' && /^\d{1,2}$/.test(prev.text.trim())) {
+          num = '<span class="art-h2__num">' + esc(prev.text.trim()) + '</span>';
+        }
+        return '<h2 class="art-h2' + (num ? ' art-h2--numbered' : '') + '"' +
+          (b.color ? ' style="color:' + esc(b.color) + '"' : '') + '>' +
+          num + esc(b.text) + '</h2>';
+      }
       if (b.type === 'img') {
         /* b.href：图注本身是某个外部页面的入口（DW 视频块 —— 站内只有封面图，
            图注文字挂视频页链接）。只包图注文字、不包图片，避免点图跳走；
@@ -1688,9 +1705,6 @@
                  '<div class="gallery__caps">' + caps + '</div>' +
                '</section>';
       }
-      /* 小标题：原文带颜色时保留（如财经杂志的深蓝），取不到就用默认墨色（2026-12-12 用户要求）。 */
-      if (b.type === 'h2') return '<h2 class="art-h2"' +
-        (b.color ? ' style="color:' + esc(b.color) + '"' : '') + '>' + esc(b.text) + '</h2>';
       /* 二级小标题（2026-12-06）：原文有「章 → 节」两级标题时，节落 h3，
          样式见 style.css 的 .art-h3（比 .art-h2 小一档）。 */
       if (b.type === 'h3') return '<h3 class="art-h3">' + esc(b.text) + '</h3>';
