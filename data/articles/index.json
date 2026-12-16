@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:32:29+08:00",
+  "generatedAt": "2026-12-17T00:34:37+08:00",
   "articles": [
     {
       "id": "zaobao-10163683",
@@ -3268,6 +3268,36 @@
         "weixin-1lbLUaqfYogr2ZMj2A9lrA",
         "weixin-y0xxWAD7mlpG",
         "zaobao-10155679"
+      ]
+    },
+    {
+      "id": "zaobao-9119030",
+      "date": "2026-05-28",
+      "ts": "2026-05-28 14:13:10",
+      "source": "联合早报",
+      "title": "子公司生产猪肉被曝抗生素超标37倍 中国肉制品巨头双汇道歉",
+      "author": "",
+      "url": "https://www.zaobao.com.sg/news/china/story20260528-9119030",
+      "cover": "assets/img/articles/zaobao-9119030/01.jpg",
+      "section": "society",
+      "sectionName": "社会",
+      "sub": "",
+      "excerpt": "黑龙江省市场监管局5月14日通告，双汇子公司望奎双汇北大荒食品生产的猪后鞧肉检出林可霉素每千克7700微克，超标37.5倍。母公司双汇发展5月28日致歉，称成立专项工作组配合排查，将加强屠宰厂源头控制。",
+      "entities": [
+        "双汇",
+        "望奎双汇北大荒食品",
+        "河南省漯河",
+        "林可霉素",
+        "黑龙江省市场监督管理局",
+        "瘦肉精",
+        "抗生素残留"
+      ],
+      "related": [
+        "zaobao-10163683",
+        "zaobao-9930483",
+        "zaobao-9848049",
+        "zaobao-9698692",
+        "zaobao-9558392"
       ]
     },
     {
