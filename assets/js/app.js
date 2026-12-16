@@ -601,6 +601,11 @@
     return v.toFixed(4).replace(/0+$/, '').replace(/\.$/, '');
   }
 
+  /* 百分比文本：固定两位小数，正数带 +、负数用 U+2212（与提示框一致） */
+  function pctText(chg) {
+    return (chg > 0 ? '+' : (chg < 0 ? '\u2212' : '')) + Math.abs(chg).toFixed(2) + '%';
+  }
+
   /* ---------------- 行情卡：可缩放 + 可拖动的滑动窗口（2026-12-02 改） ----------------
      每张卡维护 {start, span}：span = 窗口覆盖的点数（含两端），start = 窗口左端下标。
      默认 span = 最近 12 个月；拖动平移 start，滚轮缩放 span（以鼠标横向位置为锚点）。
@@ -677,11 +682,16 @@
     function xOf(i) { return PADL + stepX * i; }
     function yOf(v) { return PADT + innerH * (1 - (v - rng.lo) / (rng.hi - rng.lo)); }
 
-    /* 卡头不随窗口变：大数字 = 最新收盘；右侧 = 年初至今（基准是 CSV 首行，上一年的最后一个交易日） */
+    /* 卡头不随窗口变：大数字 = 最新收盘；
+       右上 = 当日涨跌幅（最新收盘 vs 全序列前一个交易日）；
+       左下页脚 = 年初至今（基准是 CSV 首行，上一年的最后一个交易日） */
     var first = view[0].v, last = view[cnt - 1].v;
     var ytdBase = pts[0].v, latest = pts[pts.length - 1].v;
     var chg = ytdBase ? (latest - ytdBase) / ytdBase * 100 : 0;
     var dir = chg > 0.0001 ? 'up' : (chg < -0.0001 ? 'down' : 'flat');
+    var prevClose = n > 1 ? pts[n - 2].v : null;
+    var dayChg = prevClose ? (latest - prevClose) / prevClose * 100 : null;
+    var dayDir = dayChg == null ? 'flat' : (dayChg > 0.0001 ? 'up' : (dayChg < -0.0001 ? 'down' : 'flat'));
     var color = chartColor(dir);
     var gid = 'cg-' + key + '-' + st.start;
 
@@ -767,10 +777,12 @@
     card.querySelector('.chart-card__axis').innerHTML = labels;
 
     card.querySelector('.chart-card__value').textContent = fmtVal(latest);
-    var statEl = card.querySelector('.chart-card__stat b');
-    statEl.className = 'is-' + dir;
-    statEl.textContent = (chg > 0 ? '+' : (chg < 0 ? '\u2212' : '')) +
-                         Math.abs(chg).toFixed(2) + '%';
+    var dayEl = card.querySelector('.chart-card__stat--day b');
+    dayEl.className = 'is-' + dayDir;
+    dayEl.textContent = dayChg == null ? '\u2014' : pctText(dayChg);
+    var ytdEl = card.querySelector('.chart-card__stat--ytd b');
+    ytdEl.className = 'is-' + dir;
+    ytdEl.textContent = pctText(chg);
   }
 
   /* 拖动平移窗口起点；滚轮以鼠标位置为锚点缩放窗口宽度。
@@ -831,7 +843,7 @@
       var chg = prevV ? (p.v - prevV) / prevV * 100 : null;
       var chgDir = chg == null ? 'flat' : (chg > 0.0001 ? 'up' : (chg < -0.0001 ? 'down' : 'flat'));
       var chgTxt = chg == null ? '' : ' <span style="color:' + chartColor(chgDir) + '">' +
-                   (chg > 0 ? '+' : (chg < 0 ? '\u2212' : '')) + Math.abs(chg).toFixed(2) + '%</span>';
+                   pctText(chg) + '</span>';
       tip.innerHTML = '<b>' + esc(p.d.slice(5)) + '</b><br>' + esc(fmtVal(p.v)) + chgTxt;
       tip.style.opacity = '1';
       var px = gx / CARD_W * r.width, py = gy / CARD_H * r.height;
@@ -885,13 +897,16 @@
                  '<div class="chart-card__label">' + esc(s.label) + '</div>' +
                  '<div class="chart-card__value"></div>' +
                '</div>' +
-               '<div class="chart-card__stat">年初至今<b class="is-flat"></b></div>' +
+               '<div class="chart-card__stat chart-card__stat--day">当日涨跌幅<b class="is-flat"></b></div>' +
              '</div>' +
              '<div class="chart-card__plot">' +
                '<div class="chart-card__ticks"></div>' +
                '<div class="chart-card__canvas"></div>' +
              '</div>' +
              '<div class="chart-card__axis"></div>' +
+             '<div class="chart-card__foot">' +
+               '<div class="chart-card__stat chart-card__stat--ytd">年初至今<b class="is-flat"></b></div>' +
+             '</div>' +
            '</div>';
   }
 

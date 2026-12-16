@@ -1618,7 +1618,7 @@ a.toc__row {
 
 .chart-card { border: 1px solid var(--c-line); border-radius: 8px;
               padding: 13px 14px 10px; background: var(--c-canvas); }
-/* 卡头右栏「年初至今」块与宏观卡的同比块同规格：灰标签 + 彩值，与主数值底边对齐 */
+/* 卡头右栏「当日涨跌幅」块与宏观卡的同比块同规格：灰标签 + 彩值，与主数值底边对齐 */
 .chart-card__head { display: flex; align-items: flex-end;
                     justify-content: space-between; gap: 8px; }
 .chart-card__head > div:first-child { min-width: 0; }
@@ -1636,6 +1636,10 @@ a.toc__row {
 .chart-card__stat b.is-up { color: var(--c-up); }
 .chart-card__stat b.is-down { color: var(--c-down); }
 .chart-card__stat b.is-flat { color: var(--c-ink-2); }
+/* 卡片左下角「年初至今」：与左边缘对齐，标签与彩值同行（2026-12-16 用户定） */
+.chart-card__foot { display: flex; justify-content: flex-start; margin-top: 4px; }
+.chart-card__stat--ytd { text-align: left; }
+.chart-card__stat--ytd b { display: inline; margin-left: 5px; }
 .chart-card__value { margin: 4px 0 2px; font: 400 19px/26px var(--serif);
                      color: var(--c-ink); letter-spacing: 0.01em;
                      font-variant-numeric: lining-nums tabular-nums; }
