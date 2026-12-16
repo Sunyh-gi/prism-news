@@ -897,7 +897,7 @@
                  '<div class="chart-card__label">' + esc(s.label) + '</div>' +
                  '<div class="chart-card__value"></div>' +
                '</div>' +
-               '<div class="chart-card__stat chart-card__stat--day">当日涨跌幅<b class="is-flat"></b></div>' +
+               '<div class="chart-card__stat chart-card__stat--day"><b class="is-flat"></b></div>' +
              '</div>' +
              '<div class="chart-card__plot">' +
                '<div class="chart-card__ticks"></div>' +

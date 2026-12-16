@@ -1617,8 +1617,8 @@ a.toc__row {
 .chart-head--sec + .chart-group__title { margin-top: 18px; }
 
 .chart-card { border: 1px solid var(--c-line); border-radius: 8px;
-              padding: 13px 14px 10px; background: var(--c-canvas); }
-/* 卡头右栏「当日涨跌幅」块与宏观卡的同比块同规格：灰标签 + 彩值，与主数值底边对齐 */
+              padding: 13px 14px 14px; background: var(--c-canvas); }
+/* 卡头右栏「当日涨跌幅」数值与宏观卡的同比块同规格：只显彩值，与主数值底边对齐 */
 .chart-card__head { display: flex; align-items: flex-end;
                     justify-content: space-between; gap: 8px; }
 .chart-card__head > div:first-child { min-width: 0; }
@@ -1636,9 +1636,10 @@ a.toc__row {
 .chart-card__stat b.is-up { color: var(--c-up); }
 .chart-card__stat b.is-down { color: var(--c-down); }
 .chart-card__stat b.is-flat { color: var(--c-ink-2); }
-/* 卡片左下角「年初至今」：与左边缘对齐，标签与彩值同行（2026-12-16 用户定） */
-.chart-card__foot { display: flex; justify-content: flex-start; margin-top: 4px; }
-.chart-card__stat--ytd { text-align: left; }
+/* 卡片左下角「年初至今」：与左边缘对齐，标签与彩值同行同字号 12.5px/19px；
+   上下留白略大（上 8px、卡片底 14px），2026-12-16 用户定 */
+.chart-card__foot { display: flex; justify-content: flex-start; margin-top: 8px; }
+.chart-card__stat--ytd { text-align: left; font-size: 12.5px; line-height: 19px; }
 .chart-card__stat--ytd b { display: inline; margin-left: 5px; }
 .chart-card__value { margin: 4px 0 2px; font: 400 19px/26px var(--serif);
                      color: var(--c-ink); letter-spacing: 0.01em;
