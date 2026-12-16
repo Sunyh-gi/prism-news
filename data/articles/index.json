@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:37:01+08:00",
+  "generatedAt": "2026-12-17T00:39:18+08:00",
   "articles": [
     {
       "id": "zaobao-10163683",
@@ -3390,6 +3390,37 @@
         "zaochenbao-1657427",
         "bbc-ck7v27vn9659o",
         "bbc-ckx2q587wvrqo"
+      ]
+    },
+    {
+      "id": "zaochenbao-1667023",
+      "date": "2026-03-16",
+      "ts": "2026-03-16 22:10",
+      "source": "联合早报",
+      "title": "下午察：中国食安问题连环爆",
+      "author": "",
+      "url": "https://www.zaochenbao.com/news/china/202603/1667023.html",
+      "cover": "assets/img/articles/zaochenbao-1667023/01.jpg",
+      "section": "society",
+      "sectionName": "社会",
+      "sub": "",
+      "excerpt": "3月15日前后，双氧水漂白网红鸡爪、冻干草莓镉超标14.56倍、网红锅巴厂卫生恶劣等食安乱象被媒体密集曝光。市场监管总局部署网络食品安全专项行动，官媒评论批评治理层层失守，呼吁告别运动式执法。",
+      "entities": [
+        "315晚会",
+        "双氧水鸡爪",
+        "冻干草莓",
+        "镉",
+        "新京报",
+        "市场监管总局",
+        "大象新闻",
+        "网络食品安全"
+      ],
+      "related": [
+        "zaochenbao-2172314",
+        "zaobao-9567810",
+        "zaobao-10163683",
+        "zaobao-9930483",
+        "zaobao-9119030"
       ]
     },
     {
