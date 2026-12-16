@@ -1636,11 +1636,11 @@ a.toc__row {
 .chart-card__stat b.is-up { color: var(--c-up); }
 .chart-card__stat b.is-down { color: var(--c-down); }
 .chart-card__stat b.is-flat { color: var(--c-ink-2); }
-/* 卡片左下角「年初至今」：与左边缘对齐，标签与彩值同行同字号 12.5px/19px；
+/* 卡片左下角「年初至今」：相对左内边距右移 6px，标签与彩值同行同字号 11.5px/19px；
    上下留白略大（上 8px、卡片底 14px），2026-12-16 用户定 */
-.chart-card__foot { display: flex; justify-content: flex-start; margin-top: 8px; }
-.chart-card__stat--ytd { text-align: left; font-size: 12.5px; line-height: 19px; }
-.chart-card__stat--ytd b { display: inline; margin-left: 5px; }
+.chart-card__foot { display: flex; justify-content: flex-start; margin-top: 8px; padding-left: 6px; }
+.chart-card__stat--ytd { text-align: left; font-size: 11.5px; line-height: 19px; }
+.chart-card__stat--ytd b { display: inline; margin-left: 5px; font-size: 11.5px; line-height: 19px; }
 .chart-card__value { margin: 4px 0 2px; font: 400 19px/26px var(--serif);
                      color: var(--c-ink); letter-spacing: 0.01em;
                      font-variant-numeric: lining-nums tabular-nums; }
