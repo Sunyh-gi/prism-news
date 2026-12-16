@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:22:40+08:00",
+  "generatedAt": "2026-12-17T00:25:19+08:00",
   "articles": [
     {
       "id": "zaobao-10163683",
@@ -2965,7 +2965,8 @@
       "related": [
         "zaobao-9930483",
         "zaobao-10163683",
-        "zaobao-10010860"
+        "zaobao-10010860",
+        "zaobao-9558392"
       ]
     },
     {
@@ -3057,6 +3058,36 @@
         "weixin-ocGlMsNJy-lG",
         "zaobao-10047563",
         "caixin-weekly-202640-outdoor"
+      ]
+    },
+    {
+      "id": "zaobao-9558392",
+      "date": "2026-08-23",
+      "ts": "2026-08-23 17:04:07",
+      "source": "联合早报",
+      "title": "河北大白菜被曝蘸甲醛溶液保鲜 收购商被采取强制措施",
+      "author": "",
+      "url": "https://www.zaobao.com.sg/news/china/story20260822-9558392",
+      "cover": "assets/img/articles/zaobao-9558392/01.jpg",
+      "section": "society",
+      "sectionName": "社会",
+      "sub": "",
+      "excerpt": "河北张家口康保县大白菜收购商被曝在装车前蘸取甲醛溶液保鲜，拟运往江苏宿迁农贸市场。康保县政府通报初步核查情况属实，已对涉事人员和车辆采取强制措施并追溯流向。北京市丰台区称涉事白菜未流入新发地，合肥监管部门称相关批次应已被截获、正在调查。",
+      "entities": [
+        "张家口",
+        "康保县",
+        "甲醛",
+        "大白菜",
+        "渔猎齐哥",
+        "北京新发地",
+        "合肥市市场监督管理局",
+        "澎湃新闻"
+      ],
+      "related": [
+        "zaobao-9698692",
+        "zaobao-9930483",
+        "zaobao-10163683",
+        "zaobao-10010860"
       ]
     },
     {
