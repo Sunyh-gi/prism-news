@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:08:01+08:00",
+  "generatedAt": "2026-12-17T00:22:40+08:00",
   "articles": [
     {
       "id": "zaobao-10163683",
@@ -28,7 +28,8 @@
         "zaobao-9930483",
         "zaobao-10010860",
         "zaobao-10036944",
-        "zaobao-10047563"
+        "zaobao-10047563",
+        "zaobao-9698692"
       ]
     },
     {
@@ -1408,7 +1409,8 @@
         "zaobao-9930483",
         "caixin-weekly-202640-outdoor",
         "caixin-weekly-202642-job",
-        "zaobao-10163683"
+        "zaobao-10163683",
+        "zaobao-9698692"
       ]
     },
     {
@@ -2935,6 +2937,35 @@
         "weixin-Ko0dcNRT5iNC",
         "weixin-DECz0TiEQ78w",
         "weixin-lTghbmcMaRMS"
+      ]
+    },
+    {
+      "id": "zaobao-9698692",
+      "date": "2026-09-18",
+      "ts": "2026-09-18 17:50:05",
+      "source": "联合早报",
+      "title": "“甲醛白菜”后中国再曝“硫磺熏笋” 官方：情况属实",
+      "author": "",
+      "url": "https://www.zaobao.com.sg/news/china/story20260918-9698692",
+      "cover": "assets/img/articles/zaobao-9698692/01.jpg",
+      "section": "society",
+      "sectionName": "社会",
+      "sub": "",
+      "excerpt": "继8月河北“甲醛白菜”后，博主“渔猎齐哥”再曝广东清远英德加工点用硫磺熏制竹笋，竹笋检出二氧化硫浓度接近每千克五千毫克，远超安全标准。清远市监局通报初步核查情况属实，已查封原料并对相关人员采取措施，评论指出此类爆料均出自自媒体而非日常巡查。",
+      "entities": [
+        "渔猎齐哥",
+        "甲醛白菜",
+        "硫磺熏笋",
+        "广东清远",
+        "英德",
+        "麻竹笋",
+        "清远市市场监督管理局",
+        "二氧化硫"
+      ],
+      "related": [
+        "zaobao-9930483",
+        "zaobao-10163683",
+        "zaobao-10010860"
       ]
     },
     {
