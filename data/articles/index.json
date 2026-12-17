@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:22:11+08:00",
+  "generatedAt": "2026-12-17T16:33:48+08:00",
   "articles": [
     {
       "id": "zaobao-10163683",
@@ -62,6 +62,39 @@
         "weixin-ocGlMsNJy-lG",
         "weixin-c3WU4Bf6zk8O",
         "weixin-vcjCCnui_kck",
+        "zaobao-9832072"
+      ]
+    },
+    {
+      "id": "xueqiu-421131301",
+      "date": "2026-12-15",
+      "ts": "2026-12-15 21:00:04",
+      "source": "木禾黑猫",
+      "title": "一文看懂金融和产业情况",
+      "author": "",
+      "url": "https://www.xueqiu.com/1617223892/421131301",
+      "cover": "assets/img/articles/xueqiu-421131301/01.jpg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "excerpt": "文章分析11月金融和实体数据称，M2同比增长7.1%、M1增长4.2%，M2增量约四成由财政创造。固定资产投资同比下降8.9%，社零增长0.5%，住户贷款减少1.8万亿元，出口增长23.4%但难抵内需结构性走弱。",
+      "entities": [
+        "M0",
+        "M1",
+        "M2",
+        "社会融资规模",
+        "财政存款",
+        "固定资产投资",
+        "社会消费品零售总额",
+        "住户贷款",
+        "出口",
+        "房地产"
+      ],
+      "related": [
+        "weixin-XtJd-ACRx0ZT",
+        "zaobao-10123381",
+        "weixin-aDkidsx653Xs",
+        "zaochenbao-1287112",
         "zaobao-9832072"
       ]
     },
@@ -320,7 +353,8 @@
         "zaobao-10122912",
         "weixin-U7HDREb7AJaI",
         "zaobao-10103290",
-        "zaobao-9832072"
+        "zaobao-9832072",
+        "xueqiu-421131301"
       ]
     },
     {
