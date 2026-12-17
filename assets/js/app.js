@@ -242,8 +242,15 @@
     return WEEKDAYS[d.getDay()];
   }
 
-  /* 文章二级标签：非行业文章按内容人工标注的 1–2 个两字词，
-     在列表卡的「来源 · 日期」后与详情页同一行紧跟来源日期显示。 */
+  /* 文章二级标签的统一取法：非行业文章用人工 `tags`；
+     行业文章已有二级行业分类 `sub`，直接把它当作二级标签显示（2026-12-18 用户定）。 */
+  function displayTags(a) {
+    if (!a) return [];
+    if (a.tags && a.tags.length) return a.tags;
+    return a.sub ? [a.sub] : [];
+  }
+
+  /* 文章二级标签：列表卡与文章详情页显示在「来源 · 日期」之后。 */
   function metaTagsHtml(tags) {
     if (!tags || !tags.length) return '';
     return '<span class="meta-tags">' + tags.map(function (t) {
@@ -1220,7 +1227,7 @@
               date: (m.publishedAt || '').slice(0, 10),
               weekday: weekdayName(m.publishedAt),
               sourceUrl: m.url,
-              tags: m.tags || [],
+              tags: displayTags(m),
               sections: [{ key: m.section || 'body',
                            name: m.sectionName || '正文',
                            kind: 'list',
@@ -1256,7 +1263,7 @@
               date: (a.publishedAt || '').slice(0, 10),
               weekday: weekdayName(a.publishedAt),
               sourceUrl: a.url,
-              tags: a.tags || [],
+              tags: displayTags(a),
               sections: [{ key: m.section || 'body',
                            name: m.sectionName || '正文',
                            kind: 'list',
@@ -1752,7 +1759,7 @@
             '<h1 class="article__title">' + esc(a.title) + '</h1>' +
             '<div class="article__meta">' +
               '<span class="article__source">' + esc(meta.join(' · ')) + '</span>' +
-              metaTagsHtml(a.tags) +
+              metaTagsHtml(displayTags(a)) +
               (a.url ? '<a class="card__url" href="' + esc(a.url) +
                        '" target="_blank" rel="noopener">原文链接</a>' : '') +
             '</div>' +
@@ -2283,7 +2290,7 @@
         date: m.date,
         weekday: weekdayName(m.date),
         sourceUrl: m.url,
-        tags: m.tags || [],
+        tags: displayTags(m),
         sections: [{ key: m.section, name: m.sectionName || '未归类',
                      kind: 'list', items: [m.excerpt || ''] }]
       };
