@@ -477,24 +477,23 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
   color: var(--c-ink-2);
 }
 
-/* 二级标签：非行业文章按内容与方向标注的 1–2 个两字词，
-   在列表卡与文章详情页的来源、日期之后显示（2026-12-18 用户定）。 */
+/* 二级标签（2026-12-18 用户定）：只在文章详情页展示，浅灰底；
+   详情页里放在蓝底一级分类标签 `.tag` 之后，两者同高同圆角。 */
 .meta-tags {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
   white-space: nowrap;
 }
 
 .meta-tag {
   display: inline-flex;
   align-items: center;
-  height: 18px;
-  padding: 0 6px;
-  border: 1px solid var(--c-line);
-  border-radius: 4px;
-  background: var(--c-canvas);
-  font: 400 11px/17px var(--serif);
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 6px;
+  background: var(--c-subtle);
+  font: 500 11px/17px var(--serif);
   color: var(--c-ink-2);
   letter-spacing: 0.02em;
   white-space: nowrap;
@@ -912,13 +911,6 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
 }
 
 .article__meta .meta-tags { gap: 6px; }
-
-.article__meta .meta-tag {
-  height: 22px;
-  padding: 0 8px;
-  font-size: 12px;
-  line-height: 19px;
-}
 
 .article__source {
   font: 400 13px/19px var(--serif);

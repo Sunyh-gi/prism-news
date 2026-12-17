@@ -242,20 +242,24 @@
     return WEEKDAYS[d.getDay()];
   }
 
-  /* 文章二级标签的统一取法：非行业文章用人工 `tags`；
-     行业文章已有二级行业分类 `sub`，直接把它当作二级标签显示（2026-12-18 用户定）。 */
+  /* 文章详情页标签组（2026-12-18 用户定）：只在文章详情页展示；
+     一级分类标签（蓝底 `.tag`）在前，二级标签（浅灰底 `.meta-tag`）在后。
+     非行业文章二级标签取人工 `tags`（每篇 1 个），行业文章直接把 `sub` 当二级标签。 */
   function displayTags(a) {
     if (!a) return [];
     if (a.tags && a.tags.length) return a.tags;
     return a.sub ? [a.sub] : [];
   }
 
-  /* 文章二级标签：列表卡与文章详情页显示在「来源 · 日期」之后。 */
-  function metaTagsHtml(tags) {
-    if (!tags || !tags.length) return '';
-    return '<span class="meta-tags">' + tags.map(function (t) {
-      return '<span class="meta-tag">' + esc(t) + '</span>';
-    }).join('') + '</span>';
+  function articleTagsHtml(a) {
+    var html = '';
+    if (a && a.sectionName) {
+      html += '<span class="tag">' + esc(a.sectionName) + '</span>';
+    }
+    displayTags(a).forEach(function (t) {
+      html += '<span class="meta-tag">' + esc(t) + '</span>';
+    });
+    return html ? '<span class="meta-tags">' + html + '</span>' : '';
   }
 
   function findByKey(r, key) {
@@ -437,7 +441,6 @@
                   '<span>' + esc(r.source) + '</span>' +
                   (r.date ? '<span class="dot"></span><span>' + esc(r.date) +
                             (r.weekday ? ' ' + esc(r.weekday) : '') + '</span>' : '') +
-                  (r.tags && r.tags.length ? '<span class="dot"></span>' + metaTagsHtml(r.tags) : '') +
                 '</div>' +
               '</div>' +
               '<div class="card__head-right">' +
@@ -1759,7 +1762,7 @@
             '<h1 class="article__title">' + esc(a.title) + '</h1>' +
             '<div class="article__meta">' +
               '<span class="article__source">' + esc(meta.join(' · ')) + '</span>' +
-              metaTagsHtml(displayTags(a)) +
+              articleTagsHtml(a) +
               (a.url ? '<a class="card__url" href="' + esc(a.url) +
                        '" target="_blank" rel="noopener">原文链接</a>' : '') +
             '</div>' +
