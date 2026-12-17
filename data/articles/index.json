@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:39:18+08:00",
+  "generatedAt": "2026-12-17T16:22:11+08:00",
   "articles": [
     {
       "id": "zaobao-10163683",
@@ -30,6 +30,39 @@
         "zaobao-10036944",
         "zaobao-10047563",
         "zaobao-9698692"
+      ]
+    },
+    {
+      "id": "weixin-XtJd-ACRx0ZT",
+      "date": "2026-12-16",
+      "ts": "2026-12-16 21:00:00",
+      "source": "木禾黑猫",
+      "title": "消费真的要起来了吗？",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/XtJd-ACRx0ZTIsVNNGz4xQ",
+      "cover": "assets/img/articles/weixin-XtJd-ACRx0ZT/01.png",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "excerpt": "从2027年1月1日起，小汽车、摩托车、游艇及贵重首饰珠宝的消费税由生产或进口环节后移至零售环节。文章认为，改革意在让地方获得促消费动力、扩大税基并推动全国统一大市场建设，烟酒成品油等品目暂未纳入，全面推行仍面临阻力。",
+      "entities": [
+        "消费税",
+        "消费税后移",
+        "小汽车",
+        "摩托车",
+        "游艇",
+        "贵重珠宝",
+        "增值税",
+        "地方财政",
+        "统一大市场",
+        "地方保护"
+      ],
+      "related": [
+        "weixin-aDkidsx653Xs",
+        "weixin-ocGlMsNJy-lG",
+        "weixin-c3WU4Bf6zk8O",
+        "weixin-vcjCCnui_kck",
+        "zaobao-9832072"
       ]
     },
     {
