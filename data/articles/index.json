@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:33:48+08:00",
+  "generatedAt": "2026-12-17T19:35:09+08:00",
   "articles": [
     {
       "id": "zaobao-10163683",
@@ -63,6 +63,33 @@
         "weixin-c3WU4Bf6zk8O",
         "weixin-vcjCCnui_kck",
         "zaobao-9832072"
+      ]
+    },
+    {
+      "id": "weixin-uj4NYYz8X4OX",
+      "date": "2026-12-16",
+      "ts": "2026-12-16 17:16:00",
+      "source": "财经杂志",
+      "title": "消费税改革能改变汽车行业内卷吗？",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/uj4NYYz8X4OXgXCUbrO3UQ",
+      "cover": "assets/img/articles/weixin-uj4NYYz8X4OX/03.jpeg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "excerpt": "财政部等三部门12月14日公告明确，自2027年1月1日起小汽车等五个品目消费税征收环节后移，小汽车消费税由生产环节调整至零售环节，税率不变。文章分析改革对车企现金流、经销商税负与地方政府招商激励的影响，指出纯电动车免征消费税使税基随渗透率提升而收窄，按排量计税也需重估。",
+      "entities": [
+        "财政部",
+        "国家税务总局",
+        "海关总署",
+        "乘联分会"
+      ],
+      "related": [
+        "weixin-XtJd-ACRx0ZT",
+        "weixin-U7HDREb7AJaI",
+        "zaobao-10122912",
+        "weixin-aDkidsx653Xs",
+        "weixin-c3WU4Bf6zk8O"
       ]
     },
     {
