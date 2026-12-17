@@ -7,6 +7,10 @@
   "url": "https://www.zaobao.com.sg/news/china/story20261023-9882147",
   "section": "stock",
   "sectionName": "股市",
+  "tags": [
+    "估值",
+    "大盘"
+  ],
   "excerpt": "A 股上周五盘中跌破 3600 点，市场情绪偏弱，多只国家队持仓的 ETF 成交明显放大，带动指数回升。分析师认为估值尚未见底。",
   "entities": [
     "上证指数",

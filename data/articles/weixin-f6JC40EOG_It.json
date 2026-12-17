@@ -7,6 +7,10 @@
   "url": "https://mp.weixin.qq.com/s/f6JC40EOG_ItLLsGGFFvlg",
   "section": "society",
   "sectionName": "社会",
+  "tags": [
+    "健康",
+    "医疗"
+  ],
   "excerpt": "肠易激综合征以反复腹胀腹痛与腹泻困扰约一亿中国患者，确诊难、根治更难，许多人只能长期与病痛共存。抑郁与焦虑会加重症状，形成肠胃与情绪互相牵制的循环。",
   "entities": [
     "肠易激综合征",

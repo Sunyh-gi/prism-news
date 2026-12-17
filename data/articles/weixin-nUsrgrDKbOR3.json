@@ -7,6 +7,10 @@
   "url": "https://mp.weixin.qq.com/s/nUsrgrDKbOR38yWlUpJVcQ",
   "section": "data",
   "sectionName": "金融",
+  "tags": [
+    "黄金",
+    "配置"
+  ],
   "excerpt": "金价从 1 月的 5596 美元跌至 11 月的 3427 美元每盎司，跌幅超 38%，市场同时出现小克重金条买入与积存金赎回。世界黄金协会建议把黄金作为配置资产，中国组合占比在 5% 至 28%。",
   "entities": [
     "现货黄金",

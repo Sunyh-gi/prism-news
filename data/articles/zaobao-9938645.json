@@ -7,6 +7,10 @@
   "url": "https://www.zaobao.com.sg/news/china/story20261103-9938645",
   "section": "stock",
   "sectionName": "股市",
+  "tags": [
+    "政策",
+    "预期"
+  ],
   "excerpt": "中国最新股市维稳措施未能有效提振市场，11 月 3 日 AI 相关股票领跌，投资者认为金融支持力度不足。沪深 300 与上证综指早盘一度跌超 1%，科创 50 跌幅一度扩至 4%，创业板指跌超 2%。",
   "entities": [
     "沪深300",

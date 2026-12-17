@@ -7,6 +7,10 @@
   "url": "https://mp.weixin.qq.com/s/sERs2o5JFWbeJBsPIAr8kg",
   "section": "macro",
   "sectionName": "宏观",
+  "tags": [
+    "利率",
+    "货币"
+  ],
   "excerpt": "央行自 2026 年 11 月 2 日起将主要政策利率从 7 天逆回购利率切换为隔夜利率，DR001 成为贷款市场基准利率，操作工具与调控目标首次实现期限匹配。",
   "entities": [
     "政策利率",

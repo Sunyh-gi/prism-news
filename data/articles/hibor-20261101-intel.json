@@ -7,6 +7,10 @@
   "url": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=nRrMpOpNqQ",
   "section": "stock",
   "sectionName": "股市",
+  "tags": [
+    "美股",
+    "芯片"
+  ],
   "excerpt": "英特尔四季度指引营收 150 至 160 亿美元，低于市场预期，股价单日下跌近三成。PC 需求疲软预计持续到 2027 年上半年，费城半导体指数下跌 7.2%，市场重新评估 AI 投入的回报周期。",
   "entities": [
     "英特尔",

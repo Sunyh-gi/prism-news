@@ -7,6 +7,10 @@
   "url": "https://mp.weixin.qq.com/s/7mFNFIQOuqJpigsrg68Fqg",
   "section": "macro",
   "sectionName": "宏观",
+  "tags": [
+    "货币",
+    "债市"
+  ],
   "excerpt": "BNSF 指债市非银大额赎回互换便利，英文全称为 Bond Market NBFI Swap Facility，是央行新设的政策工具。",
   "entities": [
     "BNSF",

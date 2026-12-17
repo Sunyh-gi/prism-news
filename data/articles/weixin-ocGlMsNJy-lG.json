@@ -7,6 +7,10 @@
   "url": "https://mp.weixin.qq.com/s/ocGlMsNJy-lGB4VR4JNQjw",
   "section": "macro",
   "sectionName": "宏观",
+  "tags": [
+    "内需",
+    "收入"
+  ],
   "excerpt": "《财经》调研发现居民消费不振已传导至电子元器件、装备制造等上游企业。文章归因于就业与收入预期偏弱、社保不完善与房价下跌的负财富效应，并从居民增收、完善社保、扩大服务消费与激发民间投资梳理扩内需路径。",
   "entities": [
     "居民消费",

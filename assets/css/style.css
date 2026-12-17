@@ -470,9 +470,34 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
 .card__meta {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 6px;
+  row-gap: 4px;
   font: 400 12px/17px var(--serif);
   color: var(--c-ink-2);
+}
+
+/* 二级标签：非行业文章按内容与方向标注的 1–2 个两字词，
+   在列表卡与文章详情页的来源、日期之后显示（2026-12-18 用户定）。 */
+.meta-tags {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.meta-tag {
+  display: inline-flex;
+  align-items: center;
+  height: 18px;
+  padding: 0 6px;
+  border: 1px solid var(--c-line);
+  border-radius: 4px;
+  background: var(--c-canvas);
+  font: 400 11px/17px var(--serif);
+  color: var(--c-ink-2);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
 }
 
 /* 元信息分隔点 */
@@ -882,8 +907,17 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
 .article__meta {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
   height: 32px;
+}
+
+.article__meta .meta-tags { gap: 6px; }
+
+.article__meta .meta-tag {
+  height: 22px;
+  padding: 0 8px;
+  font-size: 12px;
+  line-height: 19px;
 }
 
 .article__source {
@@ -1056,7 +1090,7 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
   .card__head, .card__body, .card__foot { padding-left: 0; padding-right: 0; }
   .quote { width: 100%; }
   .article__title { font-size: 22px; line-height: 32px; }
-  .article__meta { flex-wrap: wrap; gap: 10px; }
+  .article__meta { flex-wrap: wrap; gap: 10px; height: auto; }
   .article__meta .card__url { margin-left: 0; }
 }
 

@@ -7,6 +7,10 @@
   "url": "https://mp.weixin.qq.com/s/nYJeK8o3eWr_ZSRBBfA3lQ",
   "section": "macro",
   "sectionName": "宏观",
+  "tags": [
+    "财政",
+    "银行"
+  ],
   "excerpt": "8 家公司合计增资 3600 亿元，其中 3000 亿元由财政部发行特别国债募集，600 亿元由烟草公司等中央企业以自有资金出资。",
   "entities": [
     "特别国债",

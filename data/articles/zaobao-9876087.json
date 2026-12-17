@@ -7,6 +7,10 @@
   "url": "https://www.zaobao.com/finance/china/story20261022-9876087",
   "section": "stock",
   "sectionName": "股市",
+  "tags": [
+    "熊市",
+    "估值"
+  ],
   "excerpt": "中国股市自 5 月高点以来市值蒸发 2.4 万亿美元，沪深 300 较 6 月高点跌 20%，进入技术性熊市。消费低迷叠加市场对 AI 盈利能力的质疑，令 A 股与港股成为全球表现最差的主要股指。",
   "entities": [
     "沪深300",

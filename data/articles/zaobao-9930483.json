@@ -7,6 +7,10 @@
   "url": "https://www.zaobao.com/news/china/story20261101-9930483",
   "section": "society",
   "sectionName": "社会",
+  "tags": [
+    "食安",
+    "监管"
+  ],
   "excerpt": "央视调查发现，山东青岛与四川成都多家商户销售经硫磺熏蒸的白芷，部分电商平台标注无硫的产品检出二氧化硫残留。两地已立案调查。",
   "entities": [
     "白芷",
