@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:49:40+08:00",
+  "generatedAt": "2026-12-20T04:45:05+08:00",
   "articles": [
     {
       "id": "zaobao-10163683",
@@ -1073,7 +1073,8 @@
         "weixin-sERs2o5JFWbe",
         "weixin-Ko0dcNRT5iNC",
         "caixin-weekly-202640-banks",
-        "weixin-nYJeK8o3eWr_"
+        "weixin-nYJeK8o3eWr_",
+        "caixin-weekly-202643-anchor"
       ]
     },
     {
@@ -2006,6 +2007,40 @@
       ]
     },
     {
+      "id": "caixin-weekly-202643-anchor",
+      "date": "2026-11-09",
+      "ts": "2026-11-09 10:00:00",
+      "source": "财新周刊",
+      "title": "利率调控“换锚”",
+      "author": "",
+      "url": "https://weekly.caixin.com/2026-11-07/102502087.html",
+      "cover": "assets/img/articles/caixin-weekly-202643-anchor/00.jpg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "tags": [
+        "利率"
+      ],
+      "excerpt": "中国人民银行自2026年11月2日起常态化开展隔夜逆回购操作，主要政策利率由7天期逆回购利率转为隔夜逆回购利率，利率走廊同步下移15个基点。此次“换锚”是否具有降息效果，对债券收益率、同业存单利率和银行资产负债定价有何影响，成为市场关注焦点。",
+      "entities": [
+        "中国人民银行",
+        "隔夜逆回购",
+        "7天期逆回购",
+        "DR001",
+        "MLF",
+        "LPR",
+        "利率走廊",
+        "同业存单"
+      ],
+      "related": [
+        "weixin-sERs2o5JFWbe",
+        "zaobao-10080766",
+        "weixin-ya94Jt15vY21",
+        "weixin-Ko0dcNRT5iNC",
+        "weixin-7mFNFIQOuqJp"
+      ]
+    },
+    {
       "id": "weixin-lTghbmcMaRMS",
       "date": "2026-11-04",
       "ts": "2026-11-04 08:00:00",
@@ -2490,7 +2525,8 @@
       "related": [
         "zaobao-9935462",
         "weixin-DECz0TiEQ78w",
-        "weixin-ya94Jt15vY21"
+        "weixin-ya94Jt15vY21",
+        "caixin-weekly-202643-anchor"
       ]
     },
     {
