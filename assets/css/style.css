@@ -1644,10 +1644,11 @@ a.toc__row {
 
 .chart-card { border: 1px solid var(--c-line); border-radius: 8px;
               padding: 13px 14px 14px; background: var(--c-canvas); }
-/* 卡头右栏「当日涨跌幅」数值与宏观卡的同比块同规格：只显彩值，与主数值底边对齐 */
+/* 卡头右栏「年初至今」与宏观卡的同比块同规格；主数值右侧的「当日涨跌幅」同字号，
+   前带红色上指 / 绿色下指实心三角（与涨跌幅同一水平线），2026-12-20 用户定 */
 .chart-card__head { display: flex; align-items: flex-end;
                     justify-content: space-between; gap: 8px; }
-.chart-card__head > div:first-child { min-width: 0; }
+.chart-card__main { min-width: 0; }
 .chart-card__label { font: 400 12.5px/19px var(--serif); color: var(--c-ink-2);
                      letter-spacing: var(--ls-body);
                      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
@@ -1662,14 +1663,21 @@ a.toc__row {
 .chart-card__stat b.is-up { color: var(--c-up); }
 .chart-card__stat b.is-down { color: var(--c-down); }
 .chart-card__stat b.is-flat { color: var(--c-ink-2); }
-/* 卡片左下角「年初至今」：相对左内边距右移 6px，标签与彩值同行同字号 10.5px/19px；
-   上下留白略大（上 8px、卡片底 14px），2026-12-16 用户定 */
-.chart-card__foot { display: flex; justify-content: flex-start; margin-top: 8px; padding-left: 6px; }
-.chart-card__stat--ytd { text-align: left; font-size: 10.5px; line-height: 19px; }
-.chart-card__stat--ytd b { display: inline; margin-left: 5px; font-size: 10.5px; line-height: 19px; }
+/* 主数值与当日涨跌幅同一行：指数值在前，三角 + 涨跌幅紧随其后 */
+.chart-card__valrow { display: flex; align-items: baseline; gap: 7px; min-width: 0; }
+.chart-card__stat--day { display: inline-flex; align-items: center; gap: 4px;
+                         text-align: left; line-height: 19px; }
+.chart-card__stat--day b { display: inline; }
+.chart-card__tri { display: inline-block; width: 0; height: 0; flex: none;
+                   border-left: 3.5px solid transparent;
+                   border-right: 3.5px solid transparent; }
+.chart-card__tri.is-up { border-bottom: 6px solid var(--c-up); }
+.chart-card__tri.is-down { border-top: 6px solid var(--c-down); }
+.chart-card__tri.is-flat { display: none; }
 .chart-card__value { margin: 4px 0 2px; font: 400 19px/26px var(--serif);
                      color: var(--c-ink); letter-spacing: 0.01em;
                      font-variant-numeric: lining-nums tabular-nums; }
+.chart-card__valrow .chart-card__value { margin: 4px 0 0; }
 
 /* 绘图区左侧留 36px 给纵轴刻度；SVG 与端点放在内层 canvas 里，
    这样端点的百分比定位相对的是「绘图区」，不会被刻度那一栏带偏。 */

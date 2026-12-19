@@ -703,8 +703,8 @@
     function yOf(v) { return PADT + innerH * (1 - (v - rng.lo) / (rng.hi - rng.lo)); }
 
     /* 卡头不随窗口变：大数字 = 最新收盘；
-       右上 = 当日涨跌幅（最新收盘 vs 全序列前一个交易日）；
-       左下页脚 = 年初至今（基准是 CSV 首行，上一年的最后一个交易日） */
+       大数字右侧 = 当日涨跌幅（最新收盘 vs 全序列前一个交易日，左侧带涨跌实心三角）；
+       右上 = 年初至今（基准是 CSV 首行，上一年的最后一个交易日） */
     var first = view[0].v, last = view[cnt - 1].v;
     var ytdBase = pts[0].v, latest = pts[pts.length - 1].v;
     var chg = ytdBase ? (latest - ytdBase) / ytdBase * 100 : 0;
@@ -798,8 +798,10 @@
 
     card.querySelector('.chart-card__value').textContent = fmtVal(latest);
     var dayEl = card.querySelector('.chart-card__stat--day b');
+    var dayTri = card.querySelector('.chart-card__tri');
     dayEl.className = 'is-' + dayDir;
     dayEl.textContent = dayChg == null ? '\u2014' : pctText(dayChg);
+    dayTri.className = 'chart-card__tri is-' + dayDir;
     var ytdEl = card.querySelector('.chart-card__stat--ytd b');
     ytdEl.className = 'is-' + dir;
     ytdEl.textContent = pctText(chg);
@@ -913,20 +915,23 @@
     SERIES[s.key] = { s: s, pts: pts, start: win.start, span: win.span };
     return '<div class="chart-card" data-series="' + esc(s.key) + '">' +
              '<div class="chart-card__head">' +
-               '<div>' +
+               '<div class="chart-card__main">' +
                  '<div class="chart-card__label">' + esc(s.label) + '</div>' +
-                 '<div class="chart-card__value"></div>' +
+                 '<div class="chart-card__valrow">' +
+                   '<span class="chart-card__value"></span>' +
+                   '<span class="chart-card__stat chart-card__stat--day">' +
+                     '<i class="chart-card__tri is-flat" aria-hidden="true"></i>' +
+                     '<b class="is-flat"></b>' +
+                   '</span>' +
+                 '</div>' +
                '</div>' +
-               '<div class="chart-card__stat chart-card__stat--day"><b class="is-flat"></b></div>' +
+               '<div class="chart-card__stat chart-card__stat--ytd">年初至今<b class="is-flat"></b></div>' +
              '</div>' +
              '<div class="chart-card__plot">' +
                '<div class="chart-card__ticks"></div>' +
                '<div class="chart-card__canvas"></div>' +
              '</div>' +
              '<div class="chart-card__axis"></div>' +
-             '<div class="chart-card__foot">' +
-               '<div class="chart-card__stat chart-card__stat--ytd">年初至今<b class="is-flat"></b></div>' +
-             '</div>' +
            '</div>';
   }
 
