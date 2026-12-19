@@ -1644,9 +1644,9 @@ a.toc__row {
 
 .chart-card { border: 1px solid var(--c-line); border-radius: 8px;
               padding: 13px 14px 14px; background: var(--c-canvas); }
-/* 卡头右栏「年初至今」与宏观卡的同比块同规格；主数值右侧的「当日涨跌幅」同字号，
-   前带红色上指 / 绿色下指实心三角（与涨跌幅同一水平线），2026-12-20 用户定 */
-.chart-card__head { display: flex; align-items: flex-end;
+/* 卡头右栏「年初至今」、主数值右侧「当日涨跌幅」同字号 11.5px/19px；
+   三角与涨跌幅同一水平线；主数值、三角、当日涨跌幅、年初至今数值四者中心同一高度（2026-12-20 用户定） */
+.chart-card__head { display: flex; align-items: flex-start;
                     justify-content: space-between; gap: 8px; }
 .chart-card__main { min-width: 0; }
 .chart-card__label { font: 400 12.5px/19px var(--serif); color: var(--c-ink-2);
@@ -1663,11 +1663,17 @@ a.toc__row {
 .chart-card__stat b.is-up { color: var(--c-up); }
 .chart-card__stat b.is-down { color: var(--c-down); }
 .chart-card__stat b.is-flat { color: var(--c-ink-2); }
-/* 主数值与当日涨跌幅同一行：指数值在前，三角 + 涨跌幅紧随其后 */
-.chart-card__valrow { display: flex; align-items: baseline; gap: 7px; min-width: 0; }
+/* 主数值与当日涨跌幅同一行：指数值在前，三角 + 涨跌幅紧随其后；align-items:center 让中心对齐。
+   上间距放在行容器上，行高精确等于主数值 26px，避免主数值的 margin 使行容器变高、把右侧拉偏。 */
+.chart-card__valrow { display: flex; align-items: center; gap: 7px;
+                      min-width: 0; margin-top: 4px; }
 .chart-card__stat--day { display: inline-flex; align-items: center; gap: 4px;
                          text-align: left; line-height: 19px; }
 .chart-card__stat--day b { display: inline; }
+.chart-card__stat--day b,
+.chart-card__stat--ytd b { font-size: 11.5px; }
+/* 年初至今标签行高 15px + 数值行高 19px；下移 11.5px 后数值中心与左侧 26px 主数值中心同高 */
+.chart-card__stat--ytd { margin-top: 11.5px; }
 .chart-card__tri { display: inline-block; width: 0; height: 0; flex: none;
                    border-left: 3.5px solid transparent;
                    border-right: 3.5px solid transparent; }
@@ -1677,7 +1683,7 @@ a.toc__row {
 .chart-card__value { margin: 4px 0 2px; font: 400 19px/26px var(--serif);
                      color: var(--c-ink); letter-spacing: 0.01em;
                      font-variant-numeric: lining-nums tabular-nums; }
-.chart-card__valrow .chart-card__value { margin: 4px 0 0; }
+.chart-card__valrow .chart-card__value { margin: 0; }
 
 /* 绘图区左侧留 36px 给纵轴刻度；SVG 与端点放在内层 canvas 里，
    这样端点的百分比定位相对的是「绘图区」，不会被刻度那一栏带偏。 */
