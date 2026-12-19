@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:45:05+08:00",
+  "generatedAt": "2026-12-20T04:54:07+08:00",
   "articles": [
     {
       "id": "zaobao-10163683",
@@ -2038,6 +2038,37 @@
         "weixin-ya94Jt15vY21",
         "weixin-Ko0dcNRT5iNC",
         "weixin-7mFNFIQOuqJp"
+      ]
+    },
+    {
+      "id": "caixin-weekly-202643-homestay",
+      "date": "2026-11-09",
+      "ts": "2026-11-09 10:00:00",
+      "source": "财新周刊",
+      "title": "民宿挤泡沫",
+      "author": "",
+      "url": "https://weekly.caixin.com/2026-11-07/102502103.html",
+      "cover": "assets/img/articles/caixin-weekly-202643-homestay/00.jpg",
+      "section": "industry",
+      "sectionName": "行业",
+      "sub": "消费",
+      "tags": [],
+      "excerpt": "疫情后民宿供给快速扩张，2025年底全国存量达37.5万家，而游客增速与消费力回落，行业陷入价格战与转让困境。随着酒店下沉和同质化竞争加剧，民宿业从规模扩张转向存量调整，专业化运营、在地文化与特色体验成为存活和溢价的关键。",
+      "entities": [
+        "大理",
+        "莫干山",
+        "景德镇",
+        "途家",
+        "木鸟民宿",
+        "美团民宿",
+        "飞猪"
+      ],
+      "related": [
+        "caixin-weekly-202640-outdoor",
+        "caixin-weekly-202641-retire",
+        "weixin-aDkidsx653Xs",
+        "zaobao-10047563",
+        "dw-79917807"
       ]
     },
     {
