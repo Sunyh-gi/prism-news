@@ -1130,8 +1130,9 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
   font: 700 19px/28px var(--serif);
   color: var(--c-ink);
   letter-spacing: var(--ls-heading);
-  /* 2026-12-21 用户定：二级标题上间距在 20px 基础上增加一行（正文 15px × 1.6 = 24px） */
-  margin: 44px 0 12px;
+  /* 2026-12-21 用户复核：正文后的二级标题保持原 20px 上边距（视觉间距 36px）；
+     只有配图后的标题走下方 .art-figure + .art-h2 的 24px。 */
+  margin: 20px 0 12px;
 }
 
 /* 序号型小标题（2026-12-15 用户要求）：原文「01 / 增长极」两个相邻 h2 合并到同一行，
@@ -1172,11 +1173,9 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
   margin-right: auto;
 }
 
-/* 小标题紧跟配图时收窄间距（2026-12-12 用户定稿：10px）：
-   原本 figure 下边距 20px + 标题上边距 20px = 40px，观感偏空；
-   0px 又太挤。两边各让一步，净间距 10px。 */
+/* 小标题紧跟配图时收窄 figure 下边距至 10px（2026-12-12 用户定）；标题上边距 2026-12-21
+   由 0 调为 24px，使配图及图注到标题的实际间距为 34px（原 0px 过窄，与正文后 36px 基本一致）。 */
 .article__body .art-figure + .art-h2 {
-  /* 配图后紧跟的二级标题同样增加一行上间距：figure 下边距 10px + 24px */
   margin-top: 24px;
 }
 
