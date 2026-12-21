@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:48:26+08:00",
+  "generatedAt": "2026-12-21T15:58:42+08:00",
   "articles": [
     {
       "id": "zaobao-10163683",
@@ -197,7 +197,8 @@
         "weixin-y0xxWAD7mlpG",
         "weixin-5QQAk2NXzhQg",
         "time-weekly-330020",
-        "zaobao-9975174"
+        "zaobao-9975174",
+        "iwantrun-10725"
       ]
     },
     {
@@ -3961,6 +3962,36 @@
         "zaobao-10163683",
         "zaobao-9930483",
         "zaobao-9119030"
+      ]
+    },
+    {
+      "id": "iwantrun-10725",
+      "date": "2026-01-29",
+      "ts": "2026-01-29 13:26:00",
+      "source": "黑噪音",
+      "title": "为什么大多数人都没有意识在最高点卖掉房子？",
+      "author": "",
+      "url": "https://www.sohu.com/a/981377790_122504958",
+      "cover": "",
+      "section": "industry",
+      "sectionName": "行业",
+      "sub": "地产",
+      "tags": [],
+      "excerpt": "文章从2021至2022年房价见顶后多数人仍持有甚至在高位加杠杆购房切入，以路径依赖解释中国家庭对房产升值的长期信念，并延伸至个人认知固化与代际观念冲突，认为房价只涨不跌的预期已失去基本面支撑。",
+      "entities": [
+        "房价",
+        "路径依赖",
+        "房地产市场",
+        "居民财富",
+        "贾国龙",
+        "罗永浩",
+        "破坏性创造"
+      ],
+      "related": [
+        "weixin-y0xxWAD7mlpG",
+        "weixin-5QQAk2NXzhQg",
+        "zaobao-10155679",
+        "weixin-ocGlMsNJy-lG"
       ]
     },
     {
