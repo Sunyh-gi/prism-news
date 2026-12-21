@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-21T15:58:42+08:00",
+  "generatedAt": "2026-12-21T16:16:53+08:00",
   "articles": [
+    {
+      "id": "cdt-735222",
+      "date": "2026-12-19",
+      "ts": "2026-12-19 22:21:00",
+      "source": "好大的奕",
+      "title": "当初抨击懂车帝的博主一长串，如今仅有1人道歉。",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/wLvFTSf0eYM-3nzw-bcELQ",
+      "cover": "assets/img/articles/cdt-735222/01.png",
+      "section": "industry",
+      "sectionName": "行业",
+      "sub": "汽车",
+      "tags": [],
+      "excerpt": "江淮汽车认定尊界V800制动踏板支架结构强度设计不足，召回尊界S800、V800、V680共25321辆。作者梳理部分汽车博主在调查结论公布前的表态，分析车企商业投放与粉丝经济如何影响自媒体判断，并批评以贬低测试者替代讨论产品缺陷的做法。",
+      "entities": [
+        "尊界V800",
+        "尊界S800",
+        "尊界V680",
+        "江淮汽车",
+        "懂车帝",
+        "东门健男",
+        "闫闯",
+        "制动踏板",
+        "汽车召回"
+      ],
+      "related": [
+        "zaobao-10122912",
+        "caixin-weekly-202641-leap",
+        "ithome-1039113",
+        "zaobao-9119030"
+      ]
+    },
     {
       "id": "zaobao-10163683",
       "date": "2026-12-16",
@@ -408,7 +440,8 @@
         "weixin-U7HDREb7AJaI",
         "zaobao-9936837",
         "caixin-weekly-202641-leap",
-        "zaobao-10122912"
+        "zaobao-10122912",
+        "cdt-735222"
       ]
     },
     {
