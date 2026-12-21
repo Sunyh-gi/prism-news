@@ -1130,7 +1130,8 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
   font: 700 19px/28px var(--serif);
   color: var(--c-ink);
   letter-spacing: var(--ls-heading);
-  margin: 20px 0 12px;
+  /* 2026-12-21 用户定：二级标题上间距在 20px 基础上增加一行（正文 15px × 1.6 = 24px） */
+  margin: 44px 0 12px;
 }
 
 /* 序号型小标题（2026-12-15 用户要求）：原文「01 / 增长极」两个相邻 h2 合并到同一行，
@@ -1174,7 +1175,11 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
 /* 小标题紧跟配图时收窄间距（2026-12-12 用户定稿：10px）：
    原本 figure 下边距 20px + 标题上边距 20px = 40px，观感偏空；
    0px 又太挤。两边各让一步，净间距 10px。 */
-.article__body .art-figure + .art-h2,
+.article__body .art-figure + .art-h2 {
+  /* 配图后紧跟的二级标题同样增加一行上间距：figure 下边距 10px + 24px */
+  margin-top: 24px;
+}
+
 .article__body .art-figure + .art-h3 {
   margin-top: 0;
 }
