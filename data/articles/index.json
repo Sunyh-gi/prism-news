@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:54:07+08:00",
+  "generatedAt": "2026-12-21T15:48:26+08:00",
   "articles": [
     {
       "id": "zaobao-10163683",
@@ -198,6 +198,39 @@
         "weixin-5QQAk2NXzhQg",
         "time-weekly-330020",
         "zaobao-9975174"
+      ]
+    },
+    {
+      "id": "iwantrun-18289",
+      "date": "2026-12-14",
+      "ts": "2026-12-14 23:55:00",
+      "source": "南方周末",
+      "title": "5.8级地震与62人死亡：大雪、土坯房与沉睡的村庄",
+      "author": "",
+      "url": "https://www.infzm.com/contents/347320",
+      "cover": "assets/img/articles/iwantrun-18289/01.png",
+      "section": "society",
+      "sectionName": "社会",
+      "sub": "",
+      "tags": [
+        "地震"
+      ],
+      "excerpt": "2026年12月14日清晨，甘肃会宁县发生5.8级地震，截至当日造成甘肃60人、宁夏2人遇难，甘肃6380间房屋倒损。震中老君坡镇以土坯房为主，留在村里的主要是中老年人，大雪和道路塌陷增加救援难度，农村危房改造与住房抗震问题随之凸显。",
+      "entities": [
+        "会宁县",
+        "老君坡镇",
+        "5.8级地震",
+        "土坯房",
+        "危房改造",
+        "徐锡伟",
+        "柳家岔村",
+        "谢家岔村"
+      ],
+      "related": [
+        "zaobao-10046891",
+        "zaobao-9895467",
+        "weixin-_UQoL_VZ1ivx",
+        "weixin-Dnqhx0iVjg_9"
       ]
     },
     {
@@ -606,7 +639,8 @@
         "zaobao-10046891",
         "zaobao-9895467",
         "weixin-1lbLUaqfYogr2ZMj2A9lrA",
-        "cdt-734494"
+        "cdt-734494",
+        "iwantrun-18289"
       ]
     },
     {
