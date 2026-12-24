@@ -1757,6 +1757,8 @@
       /* 参考文献：灰色小字，与图注同一档（2026-11-02 用户要求）。
          公众号的「市场有风险，投资需谨慎！」也走这一档，让正文收尾有界线。 */
       if (b.type === 'ref') return '<p class="art-ref">' + inlineHtml(b) + '</p>';
+      /* 原始列表项（晚点等来源的 <ul><li>）：仍是 p 块，只加圆点与悬挂缩进。 */
+      if (b.type === 'p' && b.bullet) return '<p class="art-p art-li">' + inlineHtml(b) + '</p>';
       return '<p class="art-p">' + inlineHtml(b) + '</p>';
     }).join('');
 

@@ -1117,6 +1117,20 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
   margin-bottom: 16px;
 }
 
+/* 原始列表项（<ul><li> 落 p + bullet:true，2026-12-24）：
+   按晚点原文 Quill 的 1.5em 悬挂缩进，圆点右缘距正文 0.3em。 */
+.article__body .art-li {
+  position: relative;
+  padding-left: 1.5em;
+}
+.article__body .art-li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  width: 1.2em;
+  text-align: right;
+}
+
 /* 段内强调：公众号原文的关键词加粗，解析时存进 runs（2026-11-04）。
    只提字重、不动字号与颜色，避免正文被切得太碎；粗体仍用同一套衬线字族。 */
 .article__body .art-p strong,
