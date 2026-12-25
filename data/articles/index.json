@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:24:48+08:00",
+  "generatedAt": "2026-12-26T02:29:50+08:00",
   "articles": [
     {
       "id": "latepost-3876",
@@ -478,6 +478,39 @@
         "weixin-vcjCCnui_kck",
         "zaobao-10103290",
         "weixin-_G3ZNNAiQ-Ir"
+      ]
+    },
+    {
+      "id": "weixin-rke-o_MBY4AR",
+      "date": "2026-12-10",
+      "ts": "2026-12-10 10:06:01",
+      "source": "三折人生",
+      "title": "还要再加息2次？",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/rke-o_MBY4ARAOjMAv82AQ",
+      "cover": "assets/img/articles/weixin-rke-o_MBY4AR/01.jpeg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "tags": [
+        "利率"
+      ],
+      "excerpt": "美联储在2026年最后一次议息会议上加息25个基点，将联邦基金利率目标区间上调至4%至4.25%。点阵图显示17位官员预计2027年至少再加息2次，2028年才重启降息。主席沃什称明年可能不再公布点阵图，香港金管局同步上调基准利率25个基点至4.5%。",
+      "entities": [
+        "美联储",
+        "沃什",
+        "联邦基金利率",
+        "点阵图",
+        "香港金管局",
+        "川普",
+        "基准利率",
+        "加息"
+      ],
+      "related": [
+        "weixin-nUsrgrDKbOR3",
+        "caixin-weekly-202641-rmb",
+        "hibor-20261122-nasdaq",
+        "weixin-DECz0TiEQ78w"
       ]
     },
     {
@@ -1120,7 +1153,8 @@
         "weixin-RR8hKhfYT1uk",
         "caixin-weekly-202641-rmb",
         "hibor-20261127-dalio",
-        "weixin-ZYSlC0oY0ViK"
+        "weixin-ZYSlC0oY0ViK",
+        "weixin-rke-o_MBY4AR"
       ]
     },
     {
@@ -2910,7 +2944,8 @@
         "weixin-lTghbmcMaRMS",
         "weixin-RR8hKhfYT1uk",
         "caixin-weekly-202640-nobel",
-        "weixin-nUsrgrDKbOR3"
+        "weixin-nUsrgrDKbOR3",
+        "weixin-rke-o_MBY4AR"
       ]
     },
     {
@@ -3542,7 +3577,8 @@
         "weixin-7mFNFIQOuqJp",
         "weixin-ya94Jt15vY21",
         "weixin-sERs2o5JFWbe",
-        "weixin-dN5o0OmNgnJy"
+        "weixin-dN5o0OmNgnJy",
+        "weixin-rke-o_MBY4AR"
       ]
     },
     {
