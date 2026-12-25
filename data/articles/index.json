@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:05:18+08:00",
+  "generatedAt": "2026-12-26T02:24:48+08:00",
   "articles": [
     {
       "id": "latepost-3876",
@@ -35,6 +35,40 @@
         "weixin-XtJd-ACRx0ZT",
         "caixin-weekly-202641-leap",
         "zaobao-10122912"
+      ]
+    },
+    {
+      "id": "weixin-Tdh-1mC3fTe2",
+      "date": "2026-12-23",
+      "ts": "2026-12-23 18:42:50",
+      "source": "三折人生",
+      "title": "不接税务局电话？潘石屹老婆要补啥税？",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/Tdh-1mC3fTe2gRXsElHCUg",
+      "cover": "assets/img/articles/weixin-Tdh-1mC3fTe2/01.jpeg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "tags": [
+        "个税"
+      ],
+      "excerpt": "北京市税务部门公开向潘张欣等5人发出税务事项通知书，提醒其就离岸信托所得办理个人所得税申报。文章以漫画梳理信托的起源及离岸信托的运作方式，说明设立、存续、终止三个环节的纳税申报义务与境外已缴税款抵免规则，并指出此次通知属于提醒文书，拒不申报将被立案调查。",
+      "entities": [
+        "北京税务部门",
+        "税务事项通知书",
+        "潘张欣",
+        "潘石屹",
+        "离岸信托",
+        "信托",
+        "个人所得税",
+        "居民个人",
+        "非居民个人"
+      ],
+      "related": [
+        "zaobao-9866720",
+        "zaobao-10035758",
+        "weixin-ITPP-_ldfDO8",
+        "zaobao-9989005"
       ]
     },
     {
@@ -1114,7 +1148,8 @@
         "weixin-lTghbmcMaRMS",
         "zaobao-10035758",
         "zaobao-9866720",
-        "zaobao-9989005"
+        "zaobao-9989005",
+        "weixin-Tdh-1mC3fTe2"
       ]
     },
     {
@@ -1680,7 +1715,8 @@
         "zaobao-9866720",
         "zaobao-9894640",
         "zaobao-10080834",
-        "weixin-ITPP-_ldfDO8"
+        "weixin-ITPP-_ldfDO8",
+        "weixin-Tdh-1mC3fTe2"
       ]
     },
     {
@@ -3139,7 +3175,8 @@
         "zaobao-10035758",
         "zaobao-9989005",
         "zaobao-10080834",
-        "weixin-ITPP-_ldfDO8"
+        "weixin-ITPP-_ldfDO8",
+        "weixin-Tdh-1mC3fTe2"
       ]
     },
     {
