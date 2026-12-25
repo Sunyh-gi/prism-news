@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:29:50+08:00",
+  "generatedAt": "2026-12-26T02:39:55+08:00",
   "articles": [
     {
       "id": "latepost-3876",
@@ -614,6 +614,38 @@
         "zaobao-9936837",
         "caixin-weekly-202640-lithium",
         "zaobao-10123381"
+      ]
+    },
+    {
+      "id": "weixin-wl0Wpz7qIG2R",
+      "date": "2026-12-08",
+      "ts": "2026-12-08 08:00:00",
+      "source": "三折人生",
+      "title": "事关3.8万亿？社保基金和你的社保是两回事！",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/wl0Wpz7qIG2RmKrsK9674g",
+      "cover": "assets/img/articles/weixin-wl0Wpz7qIG2R/01.jpeg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "tags": [
+        "社保"
+      ],
+      "excerpt": "财政部与人力资源社会保障部发布社保基金境内投资管理办法，自2027年1月1日起施行。文章以漫画区分社会保险基金与社会保障基金，说明两者在资金来源、管理机构和投资风格上的差异，并梳理新规在投资范围、投资比例和管理费率三方面的调整。",
+      "entities": [
+        "财政部",
+        "人力资源社会保障部",
+        "社会保障基金",
+        "社会保险基金",
+        "社保基金会",
+        "全国社会保障基金理事会",
+        "彩票公益金"
+      ],
+      "related": [
+        "zaobao-9873670",
+        "zaobao-9989005",
+        "weixin-jBVJFj0M-UfO",
+        "caixin-weekly-202640-insurance"
       ]
     },
     {
@@ -3302,7 +3334,8 @@
         "caixin-weekly-202640-banks",
         "zaobao-10041971",
         "hibor-20261029-fundq3",
-        "weixin-ZYSlC0oY0ViK"
+        "weixin-ZYSlC0oY0ViK",
+        "weixin-wl0Wpz7qIG2R"
       ]
     },
     {
