@@ -1,6 +1,47 @@
 {
-  "generatedAt": "2026-12-26T02:39:55+08:00",
+  "generatedAt": "2026-12-27T01:33:37+08:00",
   "articles": [
+    {
+      "id": "weixin-HK_Y6KbiaoY7",
+      "date": "2026-12-25",
+      "ts": "2026-12-25 19:18:05",
+      "source": "财经杂志",
+      "title": "2027，重构中国经济增长",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/HK_Y6KbiaoY7raQzMlcT_A",
+      "cover": "assets/img/articles/weixin-HK_Y6KbiaoY7/03.jpeg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "tags": [
+        "增长"
+      ],
+      "excerpt": "中央经济工作会议部署2027年经济工作，机构预计明年经济增速在4%至4.5%之间。面对外需动能减弱与内需修复偏慢，经济学家建议把政策资源更多投向居民收入和消费，同时关注人工智能投资扩张对就业与收入分配的影响，财政货币保持必要支持力度。",
+      "entities": [
+        "中央经济工作会议",
+        "2027年经济增长",
+        "扩大内需",
+        "居民增收",
+        "人工智能投资",
+        "AI就业影响",
+        "财政赤字率",
+        "降准降息",
+        "张军扩",
+        "邢自强",
+        "刘劲",
+        "朱锋",
+        "蔡昉",
+        "李迅雷",
+        "宁吉喆"
+      ],
+      "related": [
+        "weixin-_G3ZNNAiQ-Ir",
+        "weixin-jBVJFj0M-UfO",
+        "zaobao-10135791",
+        "weixin-Dnqhx0iVjg_9",
+        "weixin-vcjCCnui_kck"
+      ]
+    },
     {
       "id": "latepost-3876",
       "date": "2026-12-23",
