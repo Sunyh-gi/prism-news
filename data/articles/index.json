@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:16:51+08:00",
+  "generatedAt": "2026-12-27T02:27:00+08:00",
   "articles": [
     {
       "id": "weixin-HK_Y6KbiaoY7",
@@ -78,6 +78,46 @@
         "weixin-U7HDREb7AJaI",
         "zaobao-10103290",
         "zaobao-9936837"
+      ]
+    },
+    {
+      "id": "weixin-Xd6kkFBu6uZy",
+      "date": "2026-12-24",
+      "ts": "2026-12-24 20:28:03",
+      "source": "财经杂志",
+      "title": "中东战事难终结，全球石油市场已有四大转变",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/Xd6kkFBu6uZysAr8_GemoA",
+      "cover": "assets/img/articles/weixin-Xd6kkFBu6uZy/03.jpeg",
+      "section": "industry",
+      "sectionName": "行业",
+      "sub": "石化",
+      "tags": [],
+      "excerpt": "2026年中东战事引发全球石油市场最大规模供应危机，霍尔木兹海峡航运受阻使油价高位震荡后回落。高油价加快石油替代，全球需求预计提前达峰，贸易流向重构，中东加速建设绕行管道，各国能源转型路径分化，2027年市场或转向供应宽松。",
+      "entities": [
+        "中东战事",
+        "霍尔木兹海峡",
+        "国际油价",
+        "石油需求达峰",
+        "石油贸易格局",
+        "原油管道",
+        "能源安全",
+        "能源转型",
+        "国际能源署",
+        "中石油经济技术研究院",
+        "中石化经济技术研究院",
+        "沙特东西管道",
+        "阿布扎比原油管道",
+        "美国",
+        "巴西",
+        "圭亚那"
+      ],
+      "related": [
+        "weixin-TluXZXn52HmR",
+        "weixin-U7HDREb7AJaI",
+        "caixin-weekly-202640-lithium",
+        "caixin-weekly-202640-power",
+        "weixin-POTgTZD83kKm"
       ]
     },
     {
