@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:51:21+08:00",
+  "generatedAt": "2026-12-27T03:19:52+08:00",
   "articles": [
     {
       "id": "weixin-HK_Y6KbiaoY7",
@@ -262,7 +262,51 @@
         "zaobao-10122912",
         "caixin-weekly-202641-leap",
         "ithome-1039113",
-        "zaobao-9119030"
+        "zaobao-9119030",
+        "weixin-NXsHkaKXxD0R"
+      ]
+    },
+    {
+      "id": "weixin-NXsHkaKXxD0R",
+      "date": "2026-12-19",
+      "ts": "2026-12-19 17:30:29",
+      "source": "财经杂志",
+      "title": "尊界V800刹车争议调查结果落地，涉产品缺陷，江淮召回2.5万辆并道歉",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/NXsHkaKXxD0REHXeaMlGwA",
+      "cover": "assets/img/articles/weixin-NXsHkaKXxD0R/03.jpeg",
+      "section": "industry",
+      "sectionName": "行业",
+      "sub": "汽车",
+      "tags": [],
+      "excerpt": "三部门联合调查认定，尊界V800制动踏板支架断裂源于结构强度设计不足，排除制造工艺、环境老化与外力因素。江淮汽车召回尊界S800、V800、V680共25321辆并道歉。事件暴露新车验证与集成管理短板，也令处于高端化关键期的江淮汽车承压。",
+      "entities": [
+        "尊界V800",
+        "江淮汽车",
+        "制动踏板支架",
+        "三部门联合调查组",
+        "工业和信息化部",
+        "中央网信办",
+        "市场监管总局",
+        "产品召回",
+        "结构强度设计",
+        "Stellantis",
+        "华为引望",
+        "鸿蒙智行",
+        "懂车帝",
+        "尊界S800",
+        "尊界V680",
+        "中机车辆司法鉴定中心",
+        "清华大学",
+        "中国汽车工程学会",
+        "中国汽车工业协会"
+      ],
+      "related": [
+        "cdt-735222",
+        "zaobao-10122912",
+        "weixin-uj4NYYz8X4OX",
+        "ithome-1039113",
+        "weixin-U7HDREb7AJaI"
       ]
     },
     {
