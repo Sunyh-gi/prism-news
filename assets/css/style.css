@@ -1202,9 +1202,20 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
   margin-bottom: 10px;
 }
 
-/* 靠左配图（仅三折人生，2026-11-19 用户定）：数据层 article.imgAlign = 'left' 时
-   app.js 给 figure 加 .art-figure--left —— 左边贴正文列、右侧留白。
-   宽度仍由块上的 max-width（70%）决定，图注本就左对齐，无需另改。 */
+/* 财经杂志章节序号图（.art-figure--left，50% 靠左）后接小标题：图片自带底部透明留白
+   （38/241），原先 10 + 24 = 34px 间距再加透明底边观感过远。2026-12-27 用户要求
+   单独收窄：figure 下边距归零、标题上间距收到 8px，留出底部留白后视觉约 20px。 */
+.article__body .art-figure--left + .art-h2 {
+  margin-top: 8px;
+}
+
+.article__body .art-figure--left:has(+ .art-h2) {
+  margin-bottom: 0;
+}
+
+/* 靠左配图：数据层 article.imgAlign 或 img 块 align 为 'left' 时 app.js 给 figure 加
+   .art-figure--left —— 左边贴正文列、右侧留白。当前用于财经杂志章节序号图（width 50%）。
+   宽度仍由块上的 width 决定，图注本就左对齐，无需另改。 */
 .article__body .art-figure--left {
   margin-left: 0;
   margin-right: auto;
