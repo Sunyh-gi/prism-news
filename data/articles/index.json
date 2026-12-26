@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:27:00+08:00",
+  "generatedAt": "2026-12-27T02:51:21+08:00",
   "articles": [
     {
       "id": "weixin-HK_Y6KbiaoY7",
@@ -188,6 +188,49 @@
         "zaobao-10035758",
         "weixin-ITPP-_ldfDO8",
         "zaobao-9989005"
+      ]
+    },
+    {
+      "id": "weixin-N39OXrZFlgqQ",
+      "date": "2026-12-20",
+      "ts": "2026-12-20 17:23:45",
+      "source": "财经杂志",
+      "title": "增量难寻、不良抬升，银行消费贷拐点来了？",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/N39OXrZFlgqQ9xMxLTUQ3w",
+      "cover": "assets/img/articles/weixin-N39OXrZFlgqQ/03.jpeg",
+      "section": "data",
+      "sectionName": "金融",
+      "sub": "",
+      "tags": [
+        "信贷"
+      ],
+      "excerpt": "个人住房贷款收缩、居民主动降杠杆与消费贷不良率上升并存，银行消费信贷长期依赖的增量基础正在松动。多家银行不再单纯考核净增规模，转而关注存量资产质量与客户经营，并将养老金融、服务消费场景视为新的增长方向。",
+      "entities": [
+        "银行消费贷",
+        "个人住房贷款",
+        "消费性贷款",
+        "居民杠杆率",
+        "不良率",
+        "净增规模",
+        "存量资产质量",
+        "养老金融",
+        "银发经济",
+        "服务消费",
+        "中央经济工作会议",
+        "中国人民银行",
+        "国家金融与发展实验室",
+        "Wind",
+        "青岛银行",
+        "江西银行",
+        "中国银行"
+      ],
+      "related": [
+        "caixin-weekly-202640-banks",
+        "xueqiu-421131301",
+        "zaobao-10155679",
+        "weixin-aDkidsx653Xs",
+        "weixin-ocGlMsNJy-lG"
       ]
     },
     {
@@ -3423,7 +3466,8 @@
       "related": [
         "weixin-nYJeK8o3eWr_",
         "zaobao-10080766",
-        "caixin-weekly-202640-insurance"
+        "caixin-weekly-202640-insurance",
+        "weixin-N39OXrZFlgqQ"
       ]
     },
     {
