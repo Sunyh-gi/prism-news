@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:00:55+08:00",
+  "generatedAt": "2026-12-27T02:16:51+08:00",
   "articles": [
     {
       "id": "weixin-HK_Y6KbiaoY7",
@@ -40,6 +40,44 @@
         "zaobao-10135791",
         "weixin-Dnqhx0iVjg_9",
         "weixin-vcjCCnui_kck"
+      ]
+    },
+    {
+      "id": "weixin-POTgTZD83kKm",
+      "date": "2026-12-25",
+      "ts": "2026-12-25 12:44:12",
+      "source": "财经杂志",
+      "title": "西方电机设备“去稀土”技术追踪",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/POTgTZD83kKmn8ASZIn8aQ",
+      "cover": "assets/img/articles/weixin-POTgTZD83kKm/03.png",
+      "section": "industry",
+      "sectionName": "行业",
+      "sub": "制造",
+      "tags": [],
+      "excerpt": "稀土供应集中推动美欧日企业探索电机减稀土与无稀土技术，特斯拉、Niron等企业在铁氧体、铁氮磁体、电励磁与感应电机、轴向磁通结构上推进替代。多路线仍受性能、成本和可靠性约束，中长期永磁电机仍占主流，稀土减量沿重稀土替代与电机结构改进展开。",
+      "entities": [
+        "稀土",
+        "永磁电机",
+        "铁氧体",
+        "铁氮磁体",
+        "钕铁硼",
+        "特斯拉",
+        "Niron Magnetics",
+        "电励磁同步电机",
+        "感应电机",
+        "轴向磁通电机",
+        "晶界扩散",
+        "重稀土",
+        "宝马",
+        "采埃孚"
+      ],
+      "related": [
+        "zaobao-10096648",
+        "caixin-weekly-202640-lithium",
+        "weixin-U7HDREb7AJaI",
+        "zaobao-10103290",
+        "zaobao-9936837"
       ]
     },
     {
@@ -914,7 +952,8 @@
       "related": [
         "zaobao-10103290",
         "caixin-weekly-202640-lithium",
-        "hibor-20261126-lithium"
+        "hibor-20261126-lithium",
+        "weixin-POTgTZD83kKm"
       ]
     },
     {
