@@ -1,6 +1,48 @@
 {
-  "generatedAt": "2026-12-27T03:19:52+08:00",
+  "generatedAt": "2026-12-27T19:24:10+08:00",
   "articles": [
+    {
+      "id": "weixin-bm4154OSanZ0",
+      "date": "2026-12-27",
+      "ts": "2026-12-27 16:52:03",
+      "source": "财经杂志",
+      "title": "学生越来越少了，好学校为什么还是一位难求？",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/bm4154OSanZ0uCfWDROYHw",
+      "cover": "assets/img/articles/weixin-bm4154OSanZ0/03.jpeg",
+      "section": "society",
+      "sectionName": "社会",
+      "sub": "",
+      "tags": [
+        "教育"
+      ],
+      "excerpt": "“十五五”时期义务教育学龄人口持续减少，小学在校生2023年达峰，初中2026年达峰。人口下降并未自动带来优质均衡，仍面临政策定位、就业关联与配置失衡等挑战，新格局需坚持平等融合与平衡协同，避免简单撤并学校，推进适度规模学校和小班化教学。",
+      "entities": [
+        "义务教育",
+        "优质均衡",
+        "学龄人口",
+        "储朝晖",
+        "中国教育科学研究院",
+        "“十五五”规划",
+        "教育强国建设规划纲要",
+        "教育部",
+        "小班化教学",
+        "巨型学校",
+        "乡村教育",
+        "民办学校",
+        "城乡教育融合",
+        "县域义务教育",
+        "人口高质量发展",
+        "就业结构"
+      ],
+      "related": [
+        "zaobao-9973626",
+        "weixin-1lbLUaqfYogr2ZMj2A9lrA",
+        "zaobao-9895467",
+        "weixin-7BwW9BASQhGm",
+        "caixin-weekly-202642-job"
+      ]
+    },
     {
       "id": "weixin-HK_Y6KbiaoY7",
       "date": "2026-12-25",
@@ -2416,7 +2458,8 @@
         "weixin-1lbLUaqfYogr2ZMj2A9lrA",
         "zaobao-9895467",
         "zaobao-9976781",
-        "weixin-JWz1h-YkA9MK"
+        "weixin-JWz1h-YkA9MK",
+        "weixin-bm4154OSanZ0"
       ]
     },
     {
