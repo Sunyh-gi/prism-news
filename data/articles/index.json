@@ -1,6 +1,55 @@
 {
-  "generatedAt": "2026-12-27T19:24:10+08:00",
+  "generatedAt": "2026-12-28T22:45:26+08:00",
   "articles": [
+    {
+      "id": "weixin-VuO0KqA22SDH",
+      "date": "2026-12-28",
+      "ts": "2026-12-28 19:55:00",
+      "source": "财经杂志",
+      "title": "一辆汽车，两地财政：关于消费税改革收入分配效应的初步分析",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/VuO0KqA22SDHO0GqbtNhHQ",
+      "cover": "assets/img/articles/weixin-VuO0KqA22SDH/03.jpeg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "tags": [
+        "财税"
+      ],
+      "excerpt": "财政部等三部门明确自2027年起将小汽车消费税由生产进口环节后移至零售环节，收入下划地方暂缓。本文以重庆与上海为例，测算同价增程车与纯电车在两地缴税及附加税费上的差异，指出征税环节改变将重塑生产地与销售地的财政激励，并建议按各地新乘用车零售额分配收入。",
+      "entities": [
+        "消费税改革",
+        "小汽车消费税",
+        "零售环节",
+        "财政部",
+        "海关总署",
+        "国家税务总局",
+        "增值税",
+        "教育费附加",
+        "城市维护建设税",
+        "地方教育附加",
+        "赛力斯",
+        "问界M7",
+        "蔚来",
+        "比亚迪",
+        "宜春国资",
+        "哪吒汽车",
+        "徐汇区",
+        "沙坪坝区",
+        "永达汽车",
+        "纯电动车",
+        "增程式电动车",
+        "贾康",
+        "孙善群"
+      ],
+      "related": [
+        "latepost-3876",
+        "weixin-uj4NYYz8X4OX",
+        "weixin-XtJd-ACRx0ZT",
+        "zaochenbao-0186548",
+        "zaobao-10080834"
+      ]
+    },
     {
       "id": "weixin-bm4154OSanZ0",
       "date": "2026-12-27",
@@ -195,7 +244,8 @@
         "weixin-uj4NYYz8X4OX",
         "weixin-XtJd-ACRx0ZT",
         "caixin-weekly-202641-leap",
-        "zaobao-10122912"
+        "zaobao-10122912",
+        "weixin-VuO0KqA22SDH"
       ]
     },
     {
