@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:45:26+08:00",
+  "generatedAt": "2026-12-30T17:12:24+08:00",
   "articles": [
     {
       "id": "weixin-VuO0KqA22SDH",
@@ -209,6 +209,46 @@
         "caixin-weekly-202640-lithium",
         "caixin-weekly-202640-power",
         "weixin-POTgTZD83kKm"
+      ]
+    },
+    {
+      "id": "weixin-XTrZy_8VCv__",
+      "date": "2026-12-24",
+      "ts": "2026-12-24 11:34:24",
+      "source": "答案如下",
+      "title": "为什么现在医院很少让你输液了",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/XTrZy_8VCv__y4SVXDAhYQ",
+      "cover": "assets/img/articles/weixin-XTrZy_8VCv__/01.jpeg",
+      "section": "science",
+      "sectionName": "科普",
+      "sub": "",
+      "tags": [
+        "健康"
+      ],
+      "excerpt": "静脉输液并非多数常见病的最快疗法，反而增加感染与抗生素耐药风险。中国一度因药品加成、处方回扣，叠加患者希望快速见效，形成过度输液。随着药品加成取消、门诊输液受限与信息化审核推进，输液处方减少，但患者转向急诊或社区医院的需求仍在。",
+      "entities": [
+        "静脉输液",
+        "抗生素",
+        "药品加成",
+        "以药补医",
+        "公立医院",
+        "门诊输液",
+        "抗菌药物",
+        "细菌耐药性",
+        "普通感冒",
+        "对乙酰氨基酚",
+        "克林霉素磷酸酯注射液",
+        "国家药品不良反应监测中心",
+        "国务院办公厅",
+        "中南大学湘雅医院",
+        "静脉转口服提示系统"
+      ],
+      "related": [
+        "weixin-f6JC40EOG_It",
+        "weixin-dgu_yG55kSdp",
+        "zaobao-9119030",
+        "weixin-ocGlMsNJy-lG"
       ]
     },
     {
@@ -2917,7 +2957,8 @@
       "related": [
         "weixin-f6JC40EOG_It",
         "zaobao-9930483",
-        "zaochenbao-2185927"
+        "zaochenbao-2185927",
+        "weixin-XTrZy_8VCv__"
       ]
     },
     {
@@ -3335,7 +3376,8 @@
       "related": [
         "weixin-dgu_yG55kSdp",
         "zaobao-9930483",
-        "zaochenbao-2185927"
+        "zaochenbao-2185927",
+        "weixin-XTrZy_8VCv__"
       ]
     },
     {

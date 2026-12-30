@@ -1,0 +1,445 @@
+{
+  "id": "weixin-XTrZy_8VCv__",
+  "source": "答案如下",
+  "title": "为什么现在医院很少让你输液了",
+  "author": "",
+  "publishedAt": "2026-12-24 11:34:24",
+  "url": "https://mp.weixin.qq.com/s/XTrZy_8VCv__y4SVXDAhYQ",
+  "section": "science",
+  "sectionName": "科普",
+  "tags": [
+    "健康"
+  ],
+  "excerpt": "静脉输液并非多数常见病的最快疗法，反而增加感染与抗生素耐药风险。中国一度因药品加成、处方回扣，叠加患者希望快速见效，形成过度输液。随着药品加成取消、门诊输液受限与信息化审核推进，输液处方减少，但患者转向急诊或社区医院的需求仍在。",
+  "entities": [
+    "静脉输液",
+    "抗生素",
+    "药品加成",
+    "以药补医",
+    "公立医院",
+    "门诊输液",
+    "抗菌药物",
+    "细菌耐药性",
+    "普通感冒",
+    "对乙酰氨基酚",
+    "克林霉素磷酸酯注射液",
+    "国家药品不良反应监测中心",
+    "国务院办公厅",
+    "中南大学湘雅医院",
+    "静脉转口服提示系统"
+  ],
+  "related": [
+    "weixin-f6JC40EOG_It",
+    "weixin-dgu_yG55kSdp",
+    "zaobao-9119030",
+    "weixin-ocGlMsNJy-lG"
+  ],
+  "blocks": [
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-XTrZy_8VCv__/01.jpeg",
+      "width": "",
+      "caption": ""
+    },
+    {
+      "type": "p",
+      "text": "小时候，总觉得医院是个很神奇的地方，什么小病，来了就好。"
+    },
+    {
+      "type": "p",
+      "text": "每次感冒加重，庆幸自己可以借此在家里趴上几天，觉得在上学日生病未尝不是好事时，早已坐不住的爸妈抓起你就送到了医院，大夫坐在对面头也不抬，甭管发热还是咳嗽，统统送到隔壁输液去。"
+    },
+    {
+      "type": "p",
+      "text": "针一扎，两眼一闭，一觉起来，顿感神清气爽，爸妈也喜笑颜开：真是神医啊，再快马加鞭给你送回学校，说不定还能赶得上最后几节课。"
+    },
+    {
+      "type": "p",
+      "text": "十年之后，长大后的你再次被感冒缠上，来到医院，挂上门诊，等着挂上两瓶水满血出院时，瞪眼一看诊疗单，怎么是让你去药房拿药，并且建议你回家睡觉。"
+    },
+    {
+      "type": "p",
+      "text": "我的输液去哪了？这还是医院吗？"
+    },
+    {
+      "type": "h2",
+      "text": "曾经的中国人，有多爱输液"
+    },
+    {
+      "type": "p",
+      "text": "中国人曾经有多爱输液？"
+    },
+    {
+      "type": "p",
+      "text": "虽然不是每个人一年一定要挨上几针，但如果你还记得十几年前家门口的医院大厅，就能回想起中国人对输液的热衷。不光是大医院，在社区卫生服务中心、乡镇卫生院，甚至村里的诊所，挂吊瓶也曾是相当常见的看病方式。"
+    },
+    {
+      "type": "p",
+      "text": "2012 年，一项国际研究就分析了中国 28 个城市、784 家社区卫生服务机构在 2007—2009 年间开出的 23 万余张处方[1]。研究发现，在这三年间，无论是规模相对较大的社区卫生服务中心，还是规模较小的社区卫生诊所，含有注射剂的处方比例都超过了三成。按照研究中的国际比较，中国这些基层医疗机构的注射给药比例，约为类似国家的三倍 [1]。"
+    },
+    {
+      "type": "p",
+      "text": "也就是说，在当时不少基层医疗机构，医生每开出三张处方，就可能有一个患者要挨上一针。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-XTrZy_8VCv__/02.jpeg",
+      "width": "",
+      "caption": "大到城市里的三甲医院，小到家门口的社区诊所，挂上几瓶水，坐上几个小时，是不少人共同的看病记忆 / 图虫创意"
+    },
+    {
+      "type": "p",
+      "text": "中国人生病这么多吗，要用上这么多吊瓶？排除掉少数确实如不能口服，肠胃吸收不好的患者，绝大多患者的病情其实根本用不着挂水。"
+    },
+    {
+      "type": "p",
+      "text": "2019 年，一项关于中国过度医疗的研究就讨论了这种动不动就挂吊瓶的现象[2]。"
+    },
+    {
+      "type": "p",
+      "text": "为了衡量过度医疗的程度，他们特意选择了一种大家再熟悉不过的疾病——普通感冒。"
+    },
+    {
+      "type": "p",
+      "text": "普通感冒通常由病毒引起，属于自限性疾病。说得通俗一点，就是在没有出现其他并发症的情况下，即使不接受专门的治疗，大多数患者也能逐渐恢复。因此，研究人员将普通感冒患者在门诊是否也在接受输液，作为衡量医疗服务过度使用的一个指标[2]。"
+    },
+    {
+      "type": "p",
+      "text": "而根据他们在08年在陕西省的卫生服务调查，即便是普通感冒的患者也有六成接受过输液，到了 2013 年，接受输液的比例虽然已经有所下降，但选择输液的患者仍然超过了三分之一。[2]"
+    },
+    {
+      "type": "p",
+      "text": "明明是回家休息几天就可能自行好转的病，却有不少人愿意花上几个小时，在医院的输液大厅里坐着，等护士给自己扎上一针。"
+    },
+    {
+      "type": "p",
+      "text": "咱们吃点药不行吗，怎么一定得挂个吊瓶呢？"
+    },
+    {
+      "type": "h2",
+      "text": "输液，中国人独有的生活习惯"
+    },
+    {
+      "type": "p",
+      "text": "如果去医院输液区抓个患者来问问，为什么非得给自己扎上一针，他的回答大概很简单：好得快。"
+    },
+    {
+      "type": "p",
+      "text": "2026 年，一项关于对住院患儿家属意愿的访谈调查发现，在愿意选择输液的原因中，超过九成的受访家属选择了“输液使疾病好得快”。[3]此外，还有近一半的家属认为，输液时能够得到医护人员的照护，让人感觉更加安全 [3]。"
+    },
+    {
+      "type": "p",
+      "text": "《柳叶刀》增刊也指出，即便输液也要每天需要花费约两个小时，疗程可能持续一到五天。相比于慢慢吃药，部分患者仍然偏爱输液，其根本原因就是希望自己能快速康复，重回自己的岗位或重返学校 [4]。"
+    },
+    {
+      "type": "p",
+      "text": "至于扎针疼不疼、在医院坐着累不累，和尽快把病治好相比，似乎都成了可以克服的问题。对于欠发达的地区来说，生病的时间甚至可能直接关系到一家人接下来的生计。"
+    },
+    {
+      "type": "p",
+      "text": "2023 年，一项针对山东农村乡镇卫生院医生访谈研究发现，在农忙时节，注射用抗生素的使用更加频繁。一位村医在解释患者为什么急于治病时也表现得很无奈：要是生病耽误了农活，地里的瓜都烂了，一家人来年可能就得喝西北风 [5]。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-XTrZy_8VCv__/04.jpeg",
+      "width": "",
+      "caption": "从医院的候诊排队到输液室等待，患者想要尽快结束的不仅是身体上的病痛，还有因生病而被打乱的生活 / 图虫创意"
+    },
+    {
+      "type": "p",
+      "text": "不仅如此，中国人对输液的信任，其实也是在一次次看病的经历中积累起来的。"
+    },
+    {
+      "type": "p",
+      "text": "我们每次去医院看病，实际上都会受到之前就医经历的影响[6]。第一次输液完病就好了，下次生病去二刷一下，发现依旧收获一张输液单子，顿时感觉输液简直是医界公认的绝学。久而久之，如果下次哪个医生敢不给你开输液方子，那这医生八成是个庸医。"
+    },
+    {
+      "type": "p",
+      "text": "实际上，医生这么喜欢给你开输液，大概率只是不想和钱过不去。"
+    },
+    {
+      "type": "p",
+      "text": "在中国相当长一段时间里，公立医院卖药是可以加价的。 当时为了解决公立医院的资金不足问题，国家政策允许医院设立一种收入机制，叫作“药品加成”[7]。"
+    },
+    {
+      "type": "p",
+      "text": "简单说，医院从药品供应商那里购进药品，再按照政策规定的比例（最高15%）加价卖给患者[7]。医院卖出去的药越多，理论上就能获得越多的药品加成收入[7]。"
+    },
+    {
+      "type": "p",
+      "text": "除此之外，当医生开具特定的处方时，还能收获药企的分红报酬。例如，在08年还未进行后来医疗改革时，有药企销售代表称，当地三级医院有门诊医生每月从药企获得的药品酬金最高可以达到5万元人民币。部分药品的处方酬金甚至达到零售价的20% [8]。"
+    },
+    {
+      "type": "p",
+      "text": "根据调查，静脉给药等注射类药物治疗可能会获得高于药品调配服务的额外报酬[9]。例如央视调查一款克林霉素磷酸酯注射液的定价时，就有一名医药公司负责人声称开药医生的回扣可能占中标价的四成左右[9]。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-XTrZy_8VCv__/06.jpeg",
+      "width": "",
+      "caption": "如果医生只是开了几盒口服药，患者难免会觉得这一趟来得不值。而挂吊瓶这一整套医疗流程，更令人有正在接受充分治疗的感觉 / 图虫创意"
+    },
+    {
+      "type": "p",
+      "text": "你想医生给你输液，医生也想赚钱，也更倾向让你输液。一来一回，双方形成了一个正反馈循环，让高频率的抗生素使用逐渐成为一种共识 [6]。"
+    },
+    {
+      "type": "p",
+      "text": "久而久之，对于患者来说输液甚至已经不仅仅是一种治疗手段了。最近一项在四川开展的定性访谈研究就发现，部分患者认为，住院本身就意味着应该接受输液治疗。一名受访患者就表达了这样的疑惑：“都住院了，为什么不输液呢？我觉得输液更有效。”[10]"
+    },
+    {
+      "type": "p",
+      "text": "自己好不容易请了假、挂了号，折腾半天住进了医院，最后还是吃几片药，多少会让人觉得自己没有得到充分的治疗。但只要手背上扎了针，头顶上挂着药水，似乎就能安心不少[2]。"
+    },
+    {
+      "type": "p",
+      "text": "毕竟，吃个药谁都能干，但只有医生才会扎针，看着医护人员熟练的给你挂上吊瓶，你不禁感叹自己的健康再次被现代文明的医疗成果所照耀。"
+    },
+    {
+      "type": "p",
+      "text": "罢了罢了，虽然输液贵了点，至少给我赢回了时间吧？"
+    },
+    {
+      "type": "h2",
+      "text": "输液，真不一定是个好主意"
+    },
+    {
+      "type": "p",
+      "text": "不好意思，输液真不一定能让你好得更快。"
+    },
+    {
+      "type": "p",
+      "text": "其实我们觉得输液起效快，也并非完全没有道理。相比口服药物，静脉给药跳过了胃肠道吸收，直接将药物送入血液循环。对于一些药物来说，这可以更快达到有效血药浓度，也能更早发挥药效[11]。"
+    },
+    {
+      "type": "p",
+      "text": "比如熟悉的退烧药对乙酰氨基酚，在给药后的一定时间内，静脉给药组的退热效果确实优于口服组。但是从总体上来看，两者退烧温度差距平均下来连0.3℃都不到 [11]。"
+    },
+    {
+      "type": "p",
+      "text": "也就是说，在某些特殊情况下，静脉给药有特定的用途，但我们遇到的感冒之类的疾病，实属没有必要。"
+    },
+    {
+      "type": "p",
+      "text": "一项针对尿路感染患者的试验就发现口服组和静脉给药发热时间只差0.2天，两组之间没有显著差异 [12]。类似的情况也出现在肺炎的治疗中，246 名住院肺炎患儿中，口服和静脉注射的两组患儿症状完全缓解的中位时间，都是 9 天 [13]。"
+    },
+    {
+      "type": "p",
+      "text": "也就是说，输液省下来的那点药物吸收时间，并不一定能让你换来更短的生病时间。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-XTrZy_8VCv__/08.jpeg",
+      "width": "",
+      "caption": "对于大多数没有并发症的普通流感患者，输液并不会比口服药更快缩短病程 / 图虫创意"
+    },
+    {
+      "type": "p",
+      "text": "但问题是，输液的额外风险，却是实实在在的。"
+    },
+    {
+      "type": "p",
+      "text": "人体的皮肤原本就是抵御外界微生物的一道屏障，而静脉输液需要穿刺皮肤，为微生物进入人体增加了一种可能的途径。即使使用一次性输液器材，穿刺部位的微生物也可能引起局部感染，甚至血流感染 [14]。"
+    },
+    {
+      "type": "p",
+      "text": "国家药品不良反应监测年度报告显示，2024 年和 2025 年，全国收到的药品不良反应及事件报告中，涉及静脉注射给药的均占半数以上 [15]。"
+    },
+    {
+      "type": "p",
+      "text": "而比输液这件事本身更值得关注的，是吊瓶里的抗生素。"
+    },
+    {
+      "type": "p",
+      "text": "研究发现，中国6个省份中超过一半的基层医疗机构门诊处方都含有抗生素，但其中仅有不到四成的抗生素使用符合用药标准。我们最常碰到的普通感冒，甚至有近 78% 的病例被开具了抗生素 [16]。"
+    },
+    {
+      "type": "p",
+      "text": "输液恰恰是抗生素给药的常用方式，2014年广西当地20家医疗机构开出的9000多张抗生素门诊处方中，60%都是注射给药，当地县医院这一比例甚至达到了 65%[17]。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-XTrZy_8VCv__/10.jpeg",
+      "width": "",
+      "caption": "静脉输液属于有创医疗操作，从穿刺部位的消毒、静脉通路的建立，到输液过程中对导管的维护，每一个环节都需要遵循严格的无菌操作规范 / 图虫创意"
+    },
+    {
+      "type": "p",
+      "text": "问题是，绝大多数的普通感冒都是病毒引起，无论输液还是吃药，都无法靠抗生素消灭引起普通感冒的病毒[18]。"
+    },
+    {
+      "type": "p",
+      "text": "而抗生素的不合理使用，影响的可能还不只是这一次看病。"
+    },
+    {
+      "type": "p",
+      "text": "抗生素在杀灭敏感细菌的同时，也会给耐药细菌提供生存优势。随着这些细菌的繁殖和传播，过去有效的抗生素，会逐渐对某些感染束手无策。"
+    },
+    {
+      "type": "p",
+      "text": "一项《柳叶刀》的医学研究估计，2019 年，中国约有 60.3 万人的死亡与细菌耐药性有关，其中约 14.5 万人的死亡可直接归因于细菌耐药性 [19]。"
+    },
+    {
+      "type": "p",
+      "text": "抗生素滥用的问题越发严重，这让中国开始重视医院过度输液的问题以及导致过度输液现象的“以药补医”政策。[20]"
+    },
+    {
+      "type": "h2",
+      "text": "现在输不了液，其实是自上而下的规矩"
+    },
+    {
+      "type": "p",
+      "text": "为了解决过度输液的问题，中国先从过去的药品利益机制下手："
+    },
+    {
+      "type": "p",
+      "text": "2015年，国务院办公厅发布《关于城市公立医院综合改革试点的指导意见》，明确提出破除“以药补医”机制，取消药品加成[21]。原本由药品加成承担的部分医院运营成本，则通过调整医疗服务价格、增加政府投入等方式进行合理补偿。"
+    },
+    {
+      "type": "p",
+      "text": "到了2017年9月底，这项改革已经覆盖全国所有公立医院，延续了60多年的药品加成制度正式退出历史舞台[22]。"
+    },
+    {
+      "type": "p",
+      "text": "自下而上的，医院本身也开始对输液乱象进行监督，例如中南大学湘雅医院就将一套静脉转口服提示系统嵌入医院的信息系统，当患者情况不需要开具输液处方时，系统就会强制医生对输液处方进行说明[23]。"
+    },
+    {
+      "type": "p",
+      "text": "在激励机制调整和政策严厉监管的双重作用下，我们会发现，现在想让医生给自己输液已经越来越难了。即便是住院，能吃药解决的问题，医生还是会让你乖乖吃药。"
+    },
+    {
+      "type": "img",
+      "src": "assets/img/articles/weixin-XTrZy_8VCv__/12.jpeg",
+      "width": "",
+      "caption": "随着医院信息化管理的发展，对不合理用药的干预也逐渐嵌入了医生的日常诊疗流程 / 图虫创意"
+    },
+    {
+      "type": "p",
+      "text": "仅江苏一省，从2016年 7 月 1 日起，除儿童医院外，就有 460 多家二级以上公立医院开始停止门诊静脉输注抗菌药物 [24]。而根据浙江一家医院的处方数据，实施限制措施前后各一年内，静脉抗生素处方比例几乎减半，而口服抗生素处方比例反而有所上升 [25]。"
+    },
+    {
+      "type": "p",
+      "text": "不过，在医院在想办法减少输液的同时，有些患者却在想办法输上液。"
+    },
+    {
+      "type": "p",
+      "text": "2020 年，一项研究调查了浙江限制普通门诊静脉输注抗生素后的情况[25]。在浙江一家医院的 178 名受访门诊医生中，超过 96% 的医生表示，曾经遇到过不需要静脉使用抗生素，却主动要求使用的患者。而在 113 名受访急诊医生中，有 96.5% 的医生甚至遇到过专门为了开具静脉抗生素处方而直接前往急诊的患者 [25]。"
+    },
+    {
+      "type": "p",
+      "text": "限制门诊输液就像捏气球，这头瘪了，那头又鼓了起来。"
+    },
+    {
+      "type": "p",
+      "text": "大医院不让输，还有社区医院；门诊医生不给开，还有急诊医生可以问问。"
+    },
+    {
+      "type": "p",
+      "text": "来都来了，总得挂上两瓶再走。"
+    },
+    {
+      "type": "byline",
+      "text": "撰文 / 洛鱼"
+    },
+    {
+      "type": "ref",
+      "text": "[1] Li, Y., et al. (2012). Overprescribing in China, driven by financial incentives, results in very high use of antibiotics, injections, and corticosteroids. Health Affairs, 31(5), 1075–1082."
+    },
+    {
+      "type": "ref",
+      "text": "[2] Zhang, Y., Zhou, Z., & Si, Y. (2019). When more is less: What explains the overuse of health care services in China? Social Science & Medicine, 232, 17–24."
+    },
+    {
+      "type": "ref",
+      "text": "[3] 林金香, 许倩倩, 张清池, & 吴秀萍. (2026). 基于认知差异的儿科输液药学服务优化：医患双方调查. 药物流行病学杂志, 35(8), 865–872."
+    },
+    {
+      "type": "ref",
+      "text": "[4] Kan, J., Zhu, X., Wang, T., Lu, R., & Spencer, P. S. (2015). Chinese patient demand for intravenous therapy: A preliminary survey [Poster abstract]. The Lancet, 386(Suppl. 1), S61."
+    },
+    {
+      "type": "ref",
+      "text": "[5] Shen, L., et al.(2023). Clinical uncertainty influences antibiotic prescribing for upper respiratory tract infections: A qualitative study of township hospital physicians and village doctors in rural Shandong Province, China. Antibiotics, 12(6), Article 1027."
+    },
+    {
+      "type": "ref",
+      "text": "[6] Coope, C., et al. (2022). Identifying key influences on antibiotic use in China: a systematic scoping review and narrative synthesis. BMJ Open, 12, e056348."
+    },
+    {
+      "type": "ref",
+      "text": "[7] Yang, W. (2016). How does the pharmaceutical industry influence prescription? A qualitative study of provider payment incentives and drug remunerations in hospitals in Shanghai. Health Economics, Policy and Law, 11(4), 379–395"
+    },
+    {
+      "type": "ref",
+      "text": "[8] Yang, L., et al.(2014). Public reporting improves antibiotic prescribing for upper respiratory tract infections in primary care: A matched-pair cluster-randomized trial in China. Health Research Policy and Systems, 12, Article 61."
+    },
+    {
+      "type": "ref",
+      "text": "[9] 中央电视台. (2011, 11月13日). 招出来的高药价 [电视节目单集]. 每周质量报告. 中国网络电视台."
+    },
+    {
+      "type": "ref",
+      "text": "[10] Zhong, et al. (2026). Perceptions, challenges, and improvement strategies for reducing intravenous infusion use in hospitalised patients within Chinese medical institutions: a qualitative interview study. BMC Health Services Research."
+    },
+    {
+      "type": "ref",
+      "text": "[11] Peacock, W. F., et al. (2011). A randomized study of the efficacy and safety of intravenous acetaminophen compared to oral acetaminophen for the treatment of fever. Academic Emergency Medicine, 18(4), 360–366."
+    },
+    {
+      "type": "ref",
+      "text": "[12] Mombelli, G., et al. (1999). Oral vs intravenous ciprofloxacin in the initial empirical management of severe pyelonephritis or complicated urinary tract infections. Archives of Internal Medicine, 159(1), 53–58."
+    },
+    {
+      "type": "ref",
+      "text": "[13] Atkinson, M., et al. (2007). Comparison of oral amoxicillin and intravenous benzyl penicillin for community acquired pneumonia in children (PIVOT trial). Thorax, 62, 1102–1106."
+    },
+    {
+      "type": "ref",
+      "text": "[14] O’Grady , et al. (2011). Guidelines for the prevention of intravascular catheter-related infections. Clinical Infectious Diseases, 52(9), e162–e193."
+    },
+    {
+      "type": "ref",
+      "text": "[15] 国家药品不良反应监测中心. (2025, 4月7日). 国家药品不良反应监测年度报告（2024年）."
+    },
+    {
+      "type": "ref",
+      "text": "[16] Wang, J., et al. (2014). Use and prescription of antibiotics in primary health care settings in China. JAMA Internal Medicine, 174(12), 1914–1920."
+    },
+    {
+      "type": "ref",
+      "text": "[17] Zhang, Z., et al. (2017). Antibiotic prescribing for upper respiratory infections among children in rural China: a cross-sectional study of outpatient prescriptions. Global Health Action, 10(1), 1287334."
+    },
+    {
+      "type": "ref",
+      "text": "[18] 国家卫生计生委医政医管局. (2016). 抗生素合理使用宣传手册. 中国协和医科大学出版社."
+    },
+    {
+      "type": "ref",
+      "text": "[19] Burden of infectious diseases and bacterial antimicrobial resistance in China: a systematic analysis for the global burden of disease study 2019. (2024). The Lancet Regional Health – Western Pacific, 43."
+    },
+    {
+      "type": "ref",
+      "text": "[20] 新华网, 中国政府网. (2017, 3月11日). 王贺胜：我国公立医疗机构将彻底告别“以药补医”时代."
+    },
+    {
+      "type": "ref",
+      "text": "[21] 国务院办公厅. (2015, 5月6日). 国务院办公厅关于城市公立医院综合改革试点的指导意见（国办发〔2015〕38号）."
+    },
+    {
+      "type": "ref",
+      "text": "[22] 国家卫生计生委, 财政部, 中央编办, 国家发展改革委, 人力资源社会保障部, 国家中医药局, & 国务院医改办. (2017, 4月19日).关于全面推开公立医院综合改革工作的通知（国卫体改发〔2017〕22号）."
+    },
+    {
+      "type": "ref",
+      "text": "[23] 武海亮, & 陈樱曼. (2024, 10月17日). 全国首个全医嘱静脉转口服提示系统在湘雅医院正式上线. 红网."
+    },
+    {
+      "type": "ref",
+      "text": "[24] 央视新闻. (2016).这些省份已经陆续叫停门诊输液，看看你那里什么情况？"
+    },
+    {
+      "type": "ref",
+      "text": "[25] The influence of a ban on outpatient intravenous antibiotic therapy among the secondary and tertiary hospitals in China. (2020). BMC Public Health."
+    }
+  ]
+}
