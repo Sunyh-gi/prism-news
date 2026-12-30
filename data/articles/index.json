@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:29:36+08:00",
+  "generatedAt": "2026-12-31T02:38:35+08:00",
   "articles": [
     {
       "id": "zaobao-10227415",
@@ -64,7 +64,8 @@
       "related": [
         "cdt-734494",
         "zaochenbao-0586743",
-        "weixin-_IRYgSv0hRkm"
+        "weixin-_IRYgSv0hRkm",
+        "qunzh-78851"
       ]
     },
     {
@@ -1180,7 +1181,8 @@
         "zaobao-8835421",
         "bbc-ck7v27vn9659o",
         "bbc-ckx2q587wvrqo",
-        "zaochenbao-2639302"
+        "zaochenbao-2639302",
+        "qunzh-78851"
       ]
     },
     {
@@ -3539,7 +3541,8 @@
         "bbc-ck7v27vn9659o",
         "zaobao-10102147",
         "zaobao-8835421",
-        "zaochenbao-2639302"
+        "zaochenbao-2639302",
+        "qunzh-78851"
       ]
     },
     {
@@ -4842,7 +4845,41 @@
       ],
       "related": [
         "404museum-3399",
-        "cdt-734494"
+        "cdt-734494",
+        "qunzh-78851"
+      ]
+    },
+    {
+      "id": "qunzh-78851",
+      "date": "2011-08-23",
+      "ts": "2011-08-23",
+      "source": "群众杂志",
+      "title": "批评与自我批评的武器不能丢",
+      "author": "张扣林",
+      "url": "https://www.qunzh.com/qzxlk/qz/2011/201108/202011/t20201104_78851.html",
+      "cover": "",
+      "section": "theory",
+      "sectionName": "理论",
+      "sub": "",
+      "tags": [
+        "党建"
+      ],
+      "excerpt": "文章回顾中国共产党批评与自我批评作风的形成与发展，结合毛泽东、邓小平、江泽民和胡锦涛的相关论述，阐释这一作风对保持党的先进性和推进党内民主的意义，并分析部分党员干部在开展批评与自我批评中存在的认识偏差。",
+      "entities": [
+        "批评与自我批评",
+        "中国共产党",
+        "毛泽东",
+        "邓小平",
+        "江泽民",
+        "胡锦涛",
+        "党内民主",
+        "党的作风"
+      ],
+      "related": [
+        "weixin-_IRYgSv0hRkm",
+        "404museum-3399",
+        "bbc-ckx2q587wvrqo",
+        "zaobao-10102147"
       ]
     }
   ]
