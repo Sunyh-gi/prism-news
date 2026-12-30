@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:31:22+08:00",
+  "generatedAt": "2026-12-30T17:40:23+08:00",
   "articles": [
     {
       "id": "weixin-VuO0KqA22SDH",
@@ -2941,8 +2941,8 @@
       "author": "",
       "url": "https://mp.weixin.qq.com/s/dgu_yG55kSdpS_o96RTCdw",
       "cover": "assets/img/articles/weixin-dgu_yG55kSdp/01.png",
-      "section": "society",
-      "sectionName": "社会",
+      "section": "science",
+      "sectionName": "科普",
       "sub": "",
       "tags": [
         "健康"
@@ -3361,8 +3361,8 @@
       "author": "",
       "url": "https://mp.weixin.qq.com/s/f6JC40EOG_ItLLsGGFFvlg",
       "cover": "assets/img/articles/weixin-f6JC40EOG_It/01.png",
-      "section": "society",
-      "sectionName": "社会",
+      "section": "science",
+      "sectionName": "科普",
       "sub": "",
       "tags": [
         "健康"
