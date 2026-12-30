@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-30T17:40:23+08:00",
+  "generatedAt": "2026-12-31T01:00:40+08:00",
   "articles": [
+    {
+      "id": "zaobao-10227415",
+      "date": "2026-12-30",
+      "ts": "2026-12-30 23:15:50",
+      "source": "联合早报",
+      "title": "周其仁评上海网约车新规：不必把五人吃的饭集中给三四个人",
+      "author": "",
+      "url": "https://www.zaobao.com.sg/news/china/story20261230-10227415",
+      "cover": "assets/img/articles/zaobao-10227415/01.jpg",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "tags": [
+        "监管"
+      ],
+      "excerpt": "上海12月20日起施行《上海市出租汽车条例》，将巡游出租车与网约车纳入统一监管并实行总量调控，引发清退不合规车辆争议。北京大学教授周其仁接受《每日经济新闻》专访时批评以行政管制替代市场弹性机制，认为提高门槛将部分从业者挤出市场，即便实际清退规模有限，其社会效应仍需评估。",
+      "entities": [
+        "周其仁",
+        "北京大学",
+        "每日经济新闻",
+        "上海市出租汽车条例",
+        "网约车",
+        "巡游出租车",
+        "上海市",
+        "总量调控"
+      ],
+      "related": [
+        "weixin-GgOjm9YZ-wcI",
+        "weixin-vcjCCnui_kck",
+        "zaochenbao-1287112",
+        "zaochenbao-0586743"
+      ]
+    },
     {
       "id": "weixin-VuO0KqA22SDH",
       "date": "2026-12-28",
@@ -1017,7 +1050,8 @@
       "related": [
         "cdt-734494",
         "zaochenbao-2185927",
-        "weixin-GgOjm9YZ-wcI"
+        "weixin-GgOjm9YZ-wcI",
+        "zaobao-10227415"
       ]
     },
     {
@@ -4219,7 +4253,8 @@
         "bbc-c893rg46x0ygo",
         "caixin-weekly-202642-job",
         "zaobao-9873670",
-        "zaochenbao-0586743"
+        "zaochenbao-0586743",
+        "zaobao-10227415"
       ]
     },
     {
