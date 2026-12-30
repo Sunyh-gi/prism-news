@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:52:03+08:00",
+  "generatedAt": "2026-12-31T02:13:40+08:00",
   "articles": [
     {
       "id": "zaobao-10227415",
@@ -31,7 +31,38 @@
         "weixin-GgOjm9YZ-wcI",
         "weixin-vcjCCnui_kck",
         "zaochenbao-1287112",
-        "zaochenbao-0586743"
+        "zaochenbao-0586743",
+        "weixin-JWnovHuHvxkj"
+      ]
+    },
+    {
+      "id": "weixin-JWnovHuHvxkj",
+      "date": "2026-12-29",
+      "ts": "2026-12-29 06:45:00",
+      "source": "二湘的十一维空间",
+      "title": "出租车公司董事长杨国平到底代表了谁？",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/JWnovHuHvxkjyITO49TWQg",
+      "cover": "assets/img/articles/weixin-JWnovHuHvxkj/01.png",
+      "section": "macro",
+      "sectionName": "宏观",
+      "sub": "",
+      "tags": [
+        "监管"
+      ],
+      "excerpt": "上海施行新的出租汽车条例后，大众交通董事长、市人大代表杨国平称大量网约车导致司机、乘客、企业、政府四方不满意。文章质疑企业经营者与公共利益代表的双重身份边界，借监管俘获理论分析行业利益与分散消费者之间的政策话语权不对称，主张利益关联披露与回避制度。",
+      "entities": [
+        "杨国平",
+        "大众交通",
+        "上海市出租汽车条例",
+        "网约车",
+        "监管俘获",
+        "上海市人大",
+        "出租汽车行业",
+        "乔治·斯蒂格勒"
+      ],
+      "related": [
+        "zaobao-10227415"
       ]
     },
     {
