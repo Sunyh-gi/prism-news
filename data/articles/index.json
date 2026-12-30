@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:45:09+08:00",
+  "generatedAt": "2026-12-31T01:52:03+08:00",
   "articles": [
     {
       "id": "zaobao-10227415",
@@ -62,7 +62,8 @@
       ],
       "related": [
         "cdt-734494",
-        "zaochenbao-0586743"
+        "zaochenbao-0586743",
+        "weixin-_IRYgSv0hRkm"
       ]
     },
     {
@@ -4780,6 +4781,37 @@
         "weixin-XTrZy_8VCv__",
         "weixin-dgu_yG55kSdp",
         "weixin-f6JC40EOG_It"
+      ]
+    },
+    {
+      "id": "weixin-_IRYgSv0hRkm",
+      "date": "2022-07-17",
+      "ts": "2022-07-17 11:10:36",
+      "source": "美国史教学与研究",
+      "title": "批评官员的尺度：批评的限度就是民主的尺度",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/_IRYgSv0hRkmgYZfh2_Z1A",
+      "cover": "assets/img/articles/weixin-_IRYgSv0hRkm/01.jpeg",
+      "section": "theory",
+      "sectionName": "理论",
+      "sub": "",
+      "tags": [
+        "监督"
+      ],
+      "excerpt": "本文是《批评官员的尺度》译者序，围绕《纽约时报》诉沙利文案与斯奈德诉费尔普斯案，梳理美国言论自由判例的演进，介绍作者安东尼·刘易斯的新闻与写作经历，并结合中国诽谤官员案件与相关司法实践，讨论媒体监督官员的正当性及言论自由边界。",
+      "entities": [
+        "批评官员的尺度",
+        "安东尼·刘易斯",
+        "何帆",
+        "纽约时报",
+        "美国联邦最高法院",
+        "言论自由",
+        "第一修正案",
+        "斯奈德案"
+      ],
+      "related": [
+        "404museum-3399",
+        "cdt-734494"
       ]
     }
   ]
