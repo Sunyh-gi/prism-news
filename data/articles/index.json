@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:00:40+08:00",
+  "generatedAt": "2026-12-31T01:45:09+08:00",
   "articles": [
     {
       "id": "zaobao-10227415",
@@ -31,6 +31,37 @@
         "weixin-GgOjm9YZ-wcI",
         "weixin-vcjCCnui_kck",
         "zaochenbao-1287112",
+        "zaochenbao-0586743"
+      ]
+    },
+    {
+      "id": "404museum-3399",
+      "date": "2026-12-29",
+      "ts": "2026-12-29",
+      "source": "新黄河",
+      "title": "善待民间监督就是在纪念谭秦东",
+      "author": "",
+      "url": "https://404museum.com/3399.html",
+      "cover": "assets/img/articles/404museum-3399/01.webp",
+      "section": "society",
+      "sectionName": "社会",
+      "sub": "",
+      "tags": [
+        "监督"
+      ],
+      "excerpt": "谭秦东因批评鸿茅药酒遭跨省抓捕，此后长期受健康问题困扰，于2026年12月28日离世，终年47岁。文章由其经历谈起，并联系吉首初中生正当防卫案，讨论民间舆论监督的局限与价值，认为公权力运行应承担更高注意义务，社会应包容善意监督，使纠错付出的个人代价更低。",
+      "entities": [
+        "谭秦东",
+        "鸿茅药酒",
+        "新黄河",
+        "刘璇",
+        "民间舆论监督",
+        "公权力",
+        "跨省抓捕",
+        "正当防卫"
+      ],
+      "related": [
+        "cdt-734494",
         "zaochenbao-0586743"
       ]
     },
@@ -1051,7 +1082,8 @@
         "cdt-734494",
         "zaochenbao-2185927",
         "weixin-GgOjm9YZ-wcI",
-        "zaobao-10227415"
+        "zaobao-10227415",
+        "404museum-3399"
       ]
     },
     {
@@ -1476,7 +1508,8 @@
         "weixin-_UQoL_VZ1ivx",
         "caixin-weekly-202642-job",
         "zaobao-9930483",
-        "zaochenbao-0586743"
+        "zaochenbao-0586743",
+        "404museum-3399"
       ]
     },
     {
