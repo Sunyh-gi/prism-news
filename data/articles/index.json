@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:24:03+08:00",
+  "generatedAt": "2026-12-30T17:31:22+08:00",
   "articles": [
     {
       "id": "weixin-VuO0KqA22SDH",
@@ -248,7 +248,8 @@
         "weixin-f6JC40EOG_It",
         "weixin-dgu_yG55kSdp",
         "zaobao-9119030",
-        "weixin-ocGlMsNJy-lG"
+        "weixin-ocGlMsNJy-lG",
+        "weixin-3YQud9pxOPAn"
       ]
     },
     {
@@ -2958,7 +2959,8 @@
         "weixin-f6JC40EOG_It",
         "zaobao-9930483",
         "zaochenbao-2185927",
-        "weixin-XTrZy_8VCv__"
+        "weixin-XTrZy_8VCv__",
+        "weixin-3YQud9pxOPAn"
       ]
     },
     {
@@ -3377,7 +3379,8 @@
         "weixin-dgu_yG55kSdp",
         "zaobao-9930483",
         "zaochenbao-2185927",
-        "weixin-XTrZy_8VCv__"
+        "weixin-XTrZy_8VCv__",
+        "weixin-3YQud9pxOPAn"
       ]
     },
     {
@@ -4670,6 +4673,45 @@
         "zaochenbao-1657427",
         "zaobao-10080834",
         "zaobao-9832072"
+      ]
+    },
+    {
+      "id": "weixin-3YQud9pxOPAn",
+      "date": "2022-10-08",
+      "ts": "2022-10-08 11:58:43",
+      "source": "答案如下",
+      "title": "对不起，中年发福真不关代谢什么事",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/3YQud9pxOPAn6AM8PJDrgw",
+      "cover": "assets/img/articles/weixin-3YQud9pxOPAn/02.jpeg",
+      "section": "science",
+      "sectionName": "科普",
+      "sub": "",
+      "tags": [
+        "健康"
+      ],
+      "excerpt": "一项覆盖29个国家6421名受试者的研究显示，20至60岁人群的总代谢和基础代谢保持稳定，中年体重上升主要来自脂肪增加，并非代谢衰退。饮酒应酬、三餐不规律、久坐少动、睡眠不足与长期压力，才是中年发福更直接的原因。",
+      "entities": [
+        "中年发福",
+        "基础代谢",
+        "总代谢",
+        "基础代谢率",
+        "体重指数",
+        "腰围",
+        "中心型肥胖",
+        "双标水法",
+        "杜克大学",
+        "Science",
+        "柳叶刀",
+        "皮质醇",
+        "久坐",
+        "睡眠不足",
+        "情绪性进食"
+      ],
+      "related": [
+        "weixin-XTrZy_8VCv__",
+        "weixin-dgu_yG55kSdp",
+        "weixin-f6JC40EOG_It"
       ]
     }
   ]
