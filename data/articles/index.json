@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:38:00+08:00",
+  "generatedAt": "2026-12-31T22:01:33+08:00",
   "articles": [
     {
       "id": "zaobao-10227415",
@@ -33,6 +33,38 @@
         "zaochenbao-1287112",
         "zaochenbao-0586743",
         "weixin-JWnovHuHvxkj"
+      ]
+    },
+    {
+      "id": "weixin-27kMWHLh9JzL",
+      "date": "2026-12-30",
+      "ts": "2026-12-30 15:03:09",
+      "source": "新京报",
+      "title": "谭秦东离世：让敢发声的人免于“谭秦东式”悲剧，才是最好的纪念",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/27kMWHLh9JzLhtLzA7AvMQ",
+      "cover": "assets/img/articles/weixin-27kMWHLh9JzL/02.jpeg",
+      "section": "society",
+      "sectionName": "社会",
+      "sub": "",
+      "tags": [
+        "监督"
+      ],
+      "excerpt": "谭秦东因质疑鸿茅药酒遭跨省抓捕八年后离世，文章回顾其遭遇与案件转折，认为其付出的代价推动了公众对刑事权力边界与监督权利的审视，主张刑法保持谦抑，防止民事纠纷刑事化，保障公众对产品的批评质疑，让敢于发声者免于寒蝉效应。",
+      "entities": [
+        "谭秦东",
+        "鸿茅药酒",
+        "跨省抓捕",
+        "刑法谦抑性",
+        "寒蝉效应",
+        "公众监督",
+        "言论自由",
+        "法治"
+      ],
+      "related": [
+        "404museum-3399",
+        "weixin-_IRYgSv0hRkm",
+        "zaochenbao-0586743"
       ]
     },
     {
@@ -4848,7 +4880,8 @@
         "404museum-3399",
         "cdt-734494",
         "qunzh-78851",
-        "12371-1479461468094562"
+        "12371-1479461468094562",
+        "weixin-27kMWHLh9JzL"
       ]
     },
     {
