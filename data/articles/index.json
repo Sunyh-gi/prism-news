@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-31T22:01:33+08:00",
+  "generatedAt": "2027-01-01T15:18:20+08:00",
   "articles": [
+    {
+      "id": "zaochenbao-0188110",
+      "date": "2027-01-01",
+      "ts": "2027-01-01 07:35",
+      "source": "联合早报",
+      "title": "韩咏红：广州医生谭秦东之死",
+      "author": "",
+      "url": "https://www.zaochenbao.com/news/china/202701/0188110.html",
+      "cover": "assets/img/articles/zaochenbao-0188110/01.jpg",
+      "section": "society",
+      "sectionName": "社会",
+      "sub": "",
+      "tags": [
+        "监督"
+      ],
+      "excerpt": "韩咏红评论谭秦东离世，回顾其因质疑鸿茅药酒遭跨省抓捕、被羁押97天及此后健康与生计受损的经历，并梳理相关官员与药企负责人后续境遇，指出无人因跨省抓捕受到法律或行政追责。评论认为凉城县动用公权力为企业维权，背后交织着贫困、资本与公权力异化，呼吁司法给予迟到的公正，防止类似悲剧重演。",
+      "entities": [
+        "谭秦东",
+        "鸿茅药酒",
+        "跨省抓捕",
+        "凉城县",
+        "公权力",
+        "司法公正",
+        "王文",
+        "尉代青"
+      ],
+      "related": [
+        "weixin-27kMWHLh9JzL",
+        "404museum-3399",
+        "zaochenbao-0586743"
+      ]
+    },
     {
       "id": "zaobao-10227415",
       "date": "2026-12-30",
@@ -64,7 +96,8 @@
       "related": [
         "404museum-3399",
         "weixin-_IRYgSv0hRkm",
-        "zaochenbao-0586743"
+        "zaochenbao-0586743",
+        "zaochenbao-0188110"
       ]
     },
     {
