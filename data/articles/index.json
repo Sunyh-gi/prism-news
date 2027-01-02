@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T16:48:37+08:00",
+  "generatedAt": "2027-01-02T18:30:13+08:00",
   "articles": [
     {
       "id": "zaobao-10236213",
@@ -634,6 +634,38 @@
         "weixin-uj4NYYz8X4OX",
         "ithome-1039113",
         "weixin-U7HDREb7AJaI"
+      ]
+    },
+    {
+      "id": "weixin-Suhmkzwzulje",
+      "date": "2026-12-18",
+      "ts": "2026-12-18 12:26:55",
+      "source": "网易数读",
+      "title": "中国最惨教师岗，没人愿意干了",
+      "author": "",
+      "url": "https://mp.weixin.qq.com/s/SuhmkzwzuljeM9V7l_MqrQ",
+      "cover": "assets/img/articles/weixin-Suhmkzwzulje/01.png",
+      "section": "society",
+      "sectionName": "社会",
+      "sub": "",
+      "tags": [
+        "教育"
+      ],
+      "excerpt": "调查显示超过半数中小学班主任不愿继续任职，班主任每周平均工作约68小时，明显高于普通教师。学生管理、家长诉求与学校考核层层压到班主任身上，多数人每月津贴不足500元，但任职经历又与职称晋升和收入直接挂钩，想退也难。",
+      "entities": [
+        "班主任",
+        "中小学教师",
+        "班主任津贴",
+        "职称评审",
+        "家校关系",
+        "教师减负",
+        "教育部",
+        "湖南省教育厅"
+      ],
+      "related": [
+        "weixin-bm4154OSanZ0",
+        "zaobao-9973626",
+        "caixin-weekly-202642-job"
       ]
     },
     {
