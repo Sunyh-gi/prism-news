@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2027-01-01T15:18:20+08:00",
+  "generatedAt": "2027-01-02T16:41:24+08:00",
   "articles": [
+    {
+      "id": "zaobao-10236213",
+      "date": "2027-01-02",
+      "ts": "2027-01-02 09:28:37",
+      "source": "联合早报",
+      "title": "中国去年百城新房价格微涨 二手房价下跌逾6%",
+      "author": "",
+      "url": "https://www.zaobao.com.sg/news/china/story20270102-10236213",
+      "cover": "assets/img/articles/zaobao-10236213/01.jpg",
+      "section": "industry",
+      "sectionName": "行业",
+      "sub": "地产",
+      "tags": [],
+      "excerpt": "中指研究院数据显示，2026年中国百城新建住宅均价累计上涨1.69%，二手住宅均价累计下跌6.12%，涨跌幅均较上年收窄。重点城市二手房交易保持韧性，20城二手住宅成交同比增长8.2%。机构预计2027年新房销售延续下降，二手房维持较高规模，上海深圳等核心城市房价有望率先企稳。",
+      "entities": [
+        "中指研究院",
+        "百城房价",
+        "新建住宅",
+        "二手住宅",
+        "北京",
+        "深圳",
+        "克而瑞",
+        "房地产市场"
+      ],
+      "related": [
+        "zaobao-10155679",
+        "weixin-y0xxWAD7mlpG",
+        "weixin-5QQAk2NXzhQg"
+      ]
+    },
     {
       "id": "zaochenbao-0188110",
       "date": "2027-01-01",
