@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T16:41:24+08:00",
+  "generatedAt": "2027-01-02T16:48:37+08:00",
   "articles": [
     {
       "id": "zaobao-10236213",
@@ -28,7 +28,8 @@
       "related": [
         "zaobao-10155679",
         "weixin-y0xxWAD7mlpG",
-        "weixin-5QQAk2NXzhQg"
+        "weixin-5QQAk2NXzhQg",
+        "zaokanbao-3180045"
       ]
     },
     {
@@ -4321,6 +4322,36 @@
         "weixin-ocGlMsNJy-lG",
         "zaobao-10047563",
         "caixin-weekly-202640-outdoor"
+      ]
+    },
+    {
+      "id": "zaokanbao-3180045",
+      "date": "2026-08-31",
+      "ts": "2026-08-31 23:40",
+      "source": "联合早报",
+      "title": "下午察：中国楼市改革谁喜谁忧？",
+      "author": "",
+      "url": "https://www.zaokanbao.com/news/china/202608/3180045.html",
+      "cover": "assets/img/articles/zaokanbao-3180045/01.jpg",
+      "section": "industry",
+      "sectionName": "行业",
+      "sub": "地产",
+      "tags": [],
+      "excerpt": "中国多部门8月28日出台楼市新政，从销售、信贷和资本三端推进改革，包括推行现房销售、提高预售门槛、升级预售资金监管、将个人房贷期限延长至40年。支持者认为有助修复购房信任，但市场担忧现房销售加大房企融资压力、加速中小房企出清，政策公布后房地产股明显下跌。",
+      "entities": [
+        "住建部",
+        "央行",
+        "现房销售",
+        "预售资金监管",
+        "个人住房贷款",
+        "秦朔朋友圈",
+        "赵秀池",
+        "房地产股"
+      ],
+      "related": [
+        "zaobao-10236213",
+        "zaobao-10155679",
+        "weixin-y0xxWAD7mlpG"
       ]
     },
     {
