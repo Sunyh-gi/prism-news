@@ -520,7 +520,7 @@
   function sourceCard() {
     var cur = state.source === 'all' ? '' : state.source;
     var chev = '<svg class="source-row__chev" viewBox="0 0 14 14" fill="none" aria-hidden="true">' +
-                 '<path d="M5.2 3.2 9 7l-3.8 3.8" stroke="currentColor" stroke-width="1.3" ' +
+                 '<path d="M3.2 5.2 7 9l3.8-3.8" stroke="currentColor" stroke-width="1.3" ' +
                        'stroke-linecap="round" stroke-linejoin="round"></path>' +
                '</svg>';
     return '<div class="source-card">' +

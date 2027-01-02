@@ -908,7 +908,7 @@ h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
 
 .source-row--pick.is-open .source-row__chev {
   color: var(--c-ink);
-  transform: rotate(90deg);
+  transform: rotate(180deg);
 }
 
 .source-row--pick.is-open.is-active { color: var(--c-accent); }
