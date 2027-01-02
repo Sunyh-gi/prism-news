@@ -21,16 +21,16 @@
   var INFLIGHT = {};             // id -> Promise，避免同一期重复请求
   var PREVIEW = ['headline', 'macro', 'stock', 'data'];
   var SOURCES = [];
-  /* 资讯来源按主体分五类（2027-01-02 用户定，方案 A）：选择框按这里的顺序纵向展示；
-     未登记的新来源自动落到「其他来源」，不会从选择框里消失。 */
+  /* 资讯来源按主体分五类（2027-01-02 用户定，方案 A）：侧栏选择列表按这里的顺序纵向展示；
+     未登记的新来源自动落到「其他来源」，不会从列表里消失。 */
   var SOURCE_GROUPS = [
-    { name: '官方与主流媒体', items: ['求是', '群众杂志', '山西日报', '新京报', '南方周末', '新黄河'] },
+    { name: '官方媒体', items: ['求是', '群众杂志', '山西日报', '新京报', '南方周末', '新黄河'] },
     { name: '市场化媒体', items: ['财新周刊', '财经杂志', '时代财经', '晚点LatePost', '城市进化论',
                                   'IT之家', '网易数读', '答案如下', '正面连接'] },
     { name: '境外媒体', items: ['联合早报', 'BBC News', '德国之声'] },
-    { name: '专业机构', items: ['慧博投研资讯', '中国金融四十人论坛', '汉坤律师事务所'] },
-    { name: '自媒体与个人', items: ['三折人生', '硅谷宇宙', '木禾黑猫', '晕眩 Schwindel', '财鲸局',
-                                    '美国史教学与研究', '费里尼码字了', '黑噪音', '好大的奕', '阜成门六号院'] }
+    { name: '机构媒体', items: ['慧博投研资讯', '中国金融四十人论坛', '汉坤律师事务所'] },
+    { name: '自媒体', items: ['三折人生', '硅谷宇宙', '木禾黑猫', '晕眩 Schwindel', '财鲸局',
+                              '美国史教学与研究', '费里尼码字了', '黑噪音', '好大的奕', '阜成门六号院'] }
   ];
   /* 顶部栏的独立筛选键（不是板块）：只筛晨报期次，不筛导入的新闻文章。
      板块键全部来自数据层的 boards，这里只额外管理这一个 —— 它必须排在「全部」之后、
@@ -64,7 +64,7 @@
     sub: '',               // 行业二级类；空 = 不分（只在 section==='industry' 时有意义）
     submenu: false,        // 「行业」二级菜单是否展开（纯 UI 态，不参与筛选）
     source: 'all',         // 机构来源筛选：'all' | 机构名
-    sourcePicker: false,   // 资讯来源选择框是否展开（纯 UI 态，不参与筛选）
+    sourcePicker: false,   // 侧栏来源列表是否展开（纯 UI 态，不参与筛选）
     q: '',
     expanded: {},          // '<reportId>:<sectionKey>' -> true
     limit: INITIAL_LIMIT   // 总览展示的期数
@@ -514,7 +514,8 @@
     return (r.source || '') === name;
   }
 
-  /* 侧栏只保留两项（2027-01-02 用户定）：全部来源 + 选择（打开分类选择框）。
+  /* 侧栏只保留两项（2027-01-02 用户定）：全部来源 + 选择。
+     点「选择」在侧栏卡片内原位展开分类列表（2027-01-02 用户定方案 A，不弹居中弹窗）；
      选了具体来源时，第二行右侧显示当前来源名，行本身切成选中态。 */
   function sourceCard() {
     var cur = state.source === 'all' ? '' : state.source;
@@ -528,13 +529,15 @@
                'data-source="all" aria-pressed="' + (state.source === 'all') + '">' +
                '<span class="source-row__name">全部来源</span>' +
              '</button>' +
-             '<button class="source-row source-row--pick' + (cur ? ' is-active' : '') + '" type="button" ' +
-               'data-source-open="1" aria-haspopup="dialog" aria-expanded="' + !!state.sourcePicker + '" ' +
-               'aria-controls="sourceModal">' +
+             '<button class="source-row source-row--pick' + (cur ? ' is-active' : '') +
+               (state.sourcePicker ? ' is-open' : '') + '" type="button" ' +
+               'data-source-open="1" aria-expanded="' + !!state.sourcePicker + '" ' +
+               'aria-controls="sourcePicker">' +
                '<span class="source-row__name">选择</span>' +
                (cur ? '<span class="source-row__value">' + esc(cur) + '</span>' : '') +
                chev +
              '</button>' +
+             sourceInline() +
            '</div>';
   }
 
@@ -556,9 +559,9 @@
     return out;
   }
 
-  /* 来源选择框：单列纵向列表，每个分类一张圆角卡片（2027-01-02 用户定方案 A）。
-     DOM 随总览页一次渲染好、默认隐藏；点「选择」只切 is-open，不重建整页列表。 */
-  function sourceModal() {
+  /* 侧栏内嵌来源列表：单列纵向列表，每个分类一张圆角卡片（2027-01-02 用户定方案 A）。
+     DOM 随总览页一次渲染好，点「选择」只切 is-open；未展开时隐藏，不锁定页面滚动。 */
+  function sourceInline() {
     var body = '';
     groupedSources().forEach(function (g) {
       body += '<section class="source-group">' +
@@ -574,37 +577,23 @@
       });
       body += '</div></section>';
     });
-    return '<div class="source-modal" id="sourceModal" data-source-backdrop="1" aria-hidden="true">' +
-             '<div class="source-modal__card" role="dialog" aria-modal="true" ' +
-               'aria-labelledby="sourceModalTitle">' +
-               '<div class="source-modal__head">' +
-                 '<div class="source-modal__title" id="sourceModalTitle">选择资讯来源</div>' +
-                 '<button class="source-modal__close" type="button" data-source-close="1" ' +
-                   'aria-label="关闭来源选择">&times;</button>' +
-               '</div>' +
-               '<div class="source-modal__body">' + body + '</div>' +
-               '<div class="source-modal__fade" aria-hidden="true"></div>' +
-             '</div>' +
-           '</div>';
+    return '<div class="source-inline' + (state.sourcePicker ? ' is-open' : '') + '" id="sourcePicker" ' +
+             'aria-hidden="' + !state.sourcePicker + '">' + body + '</div>';
   }
 
-  function setSourcePicker(open) {
+  function setSourcePicker(open, skipFocus) {
     var on = !!open;
     state.sourcePicker = on;
-    var modal = document.getElementById('sourceModal');
+    var panel = document.getElementById('sourcePicker');
     var trigger = app.querySelector('[data-source-open]');
-    if (modal) {
-      modal.classList.toggle('is-open', on);
-      modal.setAttribute('aria-hidden', String(!on));
+    if (panel) {
+      panel.classList.toggle('is-open', on);
+      panel.setAttribute('aria-hidden', String(!on));
     }
-    if (trigger) trigger.setAttribute('aria-expanded', String(on));
-    document.body.classList.toggle('source-picker-open', on);
-    if (on) {
-      var target = modal && (modal.querySelector('.source-opt.is-active') ||
-                             modal.querySelector('.source-modal__close'));
-      if (target) target.focus({ preventScroll: true });
-    } else if (trigger) {
-      trigger.focus({ preventScroll: true });
+    if (trigger) {
+      trigger.classList.toggle('is-open', on);
+      trigger.setAttribute('aria-expanded', String(on));
+      if (!on && !skipFocus) trigger.focus({ preventScroll: true });
     }
   }
 
@@ -1264,7 +1253,6 @@
     /* 「数据」是图表页，不参与晨报/文章混排（2026-11-22 新增） */
     if (state.section === 'charts') {
       state.sourcePicker = false;
-      document.body.classList.remove('source-picker-open');
       renderChartView();
       return;
     }
@@ -1500,15 +1488,7 @@
       '<div class="main">' +
         '<div class="feed" id="feed">' + feed + '</div>' +
         '<aside class="aside">' + sourceCard() + '</aside>' +
-      '</div>' + sourceModal();
-    document.body.classList.toggle('source-picker-open', !!state.sourcePicker);
-    if (state.sourcePicker) {
-      var sm = document.getElementById('sourceModal');
-      if (sm) {
-        sm.classList.add('is-open');
-        sm.setAttribute('aria-hidden', 'false');
-      }
-    }
+      '</div>';
   }
 
 
@@ -1907,9 +1887,8 @@
   function render() {
     var h = parseHash();
 
-    /* 换页或回退时先收起来源选择框，避免遮罩和 body 锁滚带到下一屏 */
+    /* 换页或回退时先收起侧栏内的来源选择列表 */
     state.sourcePicker = false;
-    document.body.classList.remove('source-picker-open');
 
     /* 外部链接导入的单篇，正文按需取 */
     if (h && h.kind === 'a') {
@@ -2138,11 +2117,18 @@
     if (chip) chip.focus();
   });
 
-  /* 来源选择框：Esc 收起并把焦点还给侧栏「选择」 */
+  /* 来源选择列表：Esc 收起并把焦点还给侧栏「选择」 */
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape' || !state.sourcePicker) return;
     e.preventDefault();
     setSourcePicker(false);
+  });
+
+  /* 点侧栏来源卡以外的地方收起（与页头菜单同口径，不抢走点击目标的焦点） */
+  document.addEventListener('click', function (e) {
+    if (!state.sourcePicker) return;
+    if (e.target.closest && e.target.closest('.source-card')) return;
+    setSourcePicker(false, true);
   });
 
   /* 菜单是 fixed：页面滚动时跟着 chip 走，chip 滚出视口就收起 */
@@ -2257,15 +2243,9 @@
   }
 
   app.addEventListener('click', function (e) {
-    /* 资讯来源选择框：打开、关闭与点遮罩收起 */
+    /* 资讯来源选择列表：点「选择」在侧栏原位展开 / 收起 */
     var sOpen = e.target.closest('[data-source-open]');
-    if (sOpen) { setSourcePicker(true); return; }
-    if (e.target.getAttribute && e.target.getAttribute('data-source-backdrop') === '1') {
-      setSourcePicker(false);
-      return;
-    }
-    var sClose = e.target.closest('[data-source-close]');
-    if (sClose) { setSourcePicker(false); return; }
+    if (sOpen) { setSourcePicker(!state.sourcePicker); return; }
 
     /* 图集左右切换（2026-11-12）。全部 slide 已渲染好，这里只改 data-i 与位移，
        不动 DOM 结构，来回切不会闪白。到头不循环：首/末张对应按钮置灰。 */
