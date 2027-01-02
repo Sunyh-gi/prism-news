@@ -7,7 +7,6 @@
   "url": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=tPqNsRmMtR",
   "section": "industry",
   "sectionName": "行业",
-  "sub": "算力",
   "excerpt": "DeepSeek 将限额从开发者扩到个人用户，长对话超 7 天不活跃即无法继续，单次输入约 4 万字。周调用量两个月增近三倍至 59.2 万亿 Token，算力不足使 KV 缓存成为紧缺资源。",
   "entities": [
     "DeepSeek",
@@ -16,12 +15,6 @@
     "KV缓存",
     "HBM",
     "API限流"
-  ],
-  "related": [
-    "hibor-20261025-token",
-    "hibor-20261022-mlcc",
-    "caixin-weekly-202642-techstock",
-    "weixin-TluXZXn52HmR"
   ],
   "blocks": [
     {
@@ -100,5 +93,13 @@
         }
       ]
     }
-  ]
+  ],
+  "related": [
+    "caixin-weekly-202640-aichat",
+    "caixin-weekly-202642-techstock",
+    "hibor-20261025-token",
+    "weixin-9C8C164RpRua",
+    "weixin-TluXZXn52HmR"
+  ],
+  "sub": "算力"
 }

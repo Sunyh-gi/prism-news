@@ -21,12 +21,6 @@
     "药明康德",
     "紫金矿业"
   ],
-  "related": [
-    "weixin-9C8C164RpRua",
-    "weixin-ZYSlC0oY0ViK",
-    "caixin-weekly-202640-insurance",
-    "caixin-weekly-202641-ma"
-  ],
   "blocks": [
     {
       "type": "p",
@@ -104,5 +98,12 @@
         }
       ]
     }
+  ],
+  "related": [
+    "caixin-weekly-202640-insurance",
+    "caixin-weekly-202640-banks",
+    "weixin-9C8C164RpRua",
+    "zaobao-10041971",
+    "weixin-_VmXqxiEBTZI"
   ]
 }

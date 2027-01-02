@@ -19,11 +19,6 @@
     "日银",
     "春斗"
   ],
-  "related": [
-    "hibor-20261122-nasdaq",
-    "caixin-weekly-202642-techstock",
-    "weixin-5QQAk2NXzhQg"
-  ],
   "blocks": [
     {
       "type": "p",
@@ -105,5 +100,10 @@
         }
       ]
     }
+  ],
+  "related": [
+    "weixin-5QQAk2NXzhQg",
+    "zaobao-9832072",
+    "zaobao-10047563"
   ]
 }

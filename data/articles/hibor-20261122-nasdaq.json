@@ -19,13 +19,6 @@
     "数据中心审批",
     "程序化交易"
   ],
-  "related": [
-    "hibor-20261101-intel",
-    "hibor-20261112-huang",
-    "caixin-weekly-202642-techstock",
-    "hibor-20261118-japangdp",
-    "hibor-20261127-dalio"
-  ],
   "blocks": [
     {
       "type": "p",
@@ -103,5 +96,12 @@
         }
       ]
     }
+  ],
+  "related": [
+    "hibor-20261101-intel",
+    "caixin-weekly-202642-techstock",
+    "zaobao-9876087",
+    "weixin-9C8C164RpRua",
+    "hibor-20261112-huang"
   ]
 }

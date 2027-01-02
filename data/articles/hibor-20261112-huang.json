@@ -20,12 +20,6 @@
     "创始人溢价",
     "AI资本开支"
   ],
-  "related": [
-    "hibor-20261122-nasdaq",
-    "hibor-20261101-intel",
-    "caixin-weekly-202642-aiipo",
-    "weixin-9C8C164RpRua"
-  ],
   "blocks": [
     {
       "type": "p",
@@ -107,5 +101,12 @@
         }
       ]
     }
+  ],
+  "related": [
+    "caixin-weekly-202642-techstock",
+    "zaobao-9876087",
+    "weixin-9C8C164RpRua",
+    "hibor-20261122-nasdaq",
+    "caixin-weekly-202642-aiipo"
   ]
 }

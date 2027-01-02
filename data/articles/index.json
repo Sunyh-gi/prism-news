@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T18:30:13+08:00",
+  "generatedAt": "2027-01-02T23:02:24+08:00",
   "articles": [
     {
       "id": "zaobao-10236213",
@@ -30,6 +30,37 @@
         "weixin-y0xxWAD7mlpG",
         "weixin-5QQAk2NXzhQg",
         "zaokanbao-3180045"
+      ]
+    },
+    {
+      "id": "hibor-20270102-phonewar",
+      "date": "2027-01-02",
+      "ts": "2027-01-02",
+      "source": "慧博投研资讯",
+      "title": "手机降价潮来了！",
+      "author": "",
+      "url": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=mQtOuMoPpR",
+      "cover": "",
+      "section": "industry",
+      "sectionName": "行业",
+      "sub": "消费",
+      "tags": [],
+      "excerpt": "全国统一手机购新补贴退出后，华为、OPPO、小米等抢先降价，但本轮降价发生在存储成本大涨的周期中，AI 算力需求推高 DRAM 与 NAND 价格。千元以下新机份额从 2023 年的 22% 降至 2.7%，国产安卓阵营在出货下滑与成本上涨之间承压，行业出清加速。",
+      "entities": [
+        "手机购新补贴",
+        "华为",
+        "OPPO",
+        "小米",
+        "DRAM",
+        "NAND",
+        "千元机",
+        "苹果"
+      ],
+      "related": [
+        "hibor-20261030-usedphone",
+        "hibor-20261124-iphoneduo",
+        "weixin-9C8C164RpRua",
+        "zaobao-9907729"
       ]
     },
     {
@@ -1979,9 +2010,9 @@
       "related": [
         "caixin-weekly-202642-techstock",
         "hibor-20261122-nasdaq",
-        "caixin-weekly-202641-france",
-        "caixin-weekly-202640-nobel",
-        "caixin-weekly-202642-aiipo"
+        "hibor-20261101-intel",
+        "weixin-RR8hKhfYT1uk",
+        "caixin-weekly-202640-nobel"
       ]
     },
     {
@@ -2009,10 +2040,10 @@
       ],
       "related": [
         "caixin-weekly-202640-lithium",
-        "caixin-weekly-202640-power",
         "caixin-weekly-202641-leap",
-        "zaobao-10096648",
-        "bbc-crwy48g1ng9no"
+        "zaobao-9936837",
+        "bbc-crwy48g1ng9no",
+        "caixin-weekly-202640-power"
       ]
     },
     {
@@ -2170,7 +2201,8 @@
       "related": [
         "hibor-20261030-usedphone",
         "dw-79917807",
-        "zaobao-9907729"
+        "zaobao-10047563",
+        "hibor-20270102-phonewar"
       ]
     },
     {
@@ -2230,7 +2262,8 @@
         "zaobao-10041971",
         "zaobao-10067085",
         "weixin-pKAuuzH3Eegu",
-        "zaobao-10036944"
+        "zaobao-10036944",
+        "hibor-20261029-fundq3"
       ]
     },
     {
@@ -2259,10 +2292,10 @@
       ],
       "related": [
         "hibor-20261101-intel",
-        "hibor-20261112-huang",
         "caixin-weekly-202642-techstock",
-        "hibor-20261118-japangdp",
-        "hibor-20261127-dalio"
+        "zaobao-9876087",
+        "weixin-9C8C164RpRua",
+        "hibor-20261112-huang"
       ]
     },
     {
@@ -2410,9 +2443,9 @@
         "春斗"
       ],
       "related": [
-        "hibor-20261122-nasdaq",
-        "caixin-weekly-202642-techstock",
-        "weixin-5QQAk2NXzhQg"
+        "weixin-5QQAk2NXzhQg",
+        "zaobao-9832072",
+        "zaobao-10047563"
       ]
     },
     {
@@ -2500,9 +2533,10 @@
         "API限流"
       ],
       "related": [
-        "hibor-20261025-token",
-        "hibor-20261022-mlcc",
+        "caixin-weekly-202640-aichat",
         "caixin-weekly-202642-techstock",
+        "hibor-20261025-token",
+        "weixin-9C8C164RpRua",
         "weixin-TluXZXn52HmR"
       ]
     },
@@ -2533,7 +2567,8 @@
         "hibor-20261029-fundq3",
         "zaobao-9907729",
         "hibor-20261112-huang",
-        "hibor-20261030-usedphone"
+        "hibor-20261030-usedphone",
+        "hibor-20261022-mlcc"
       ]
     },
     {
@@ -2622,10 +2657,11 @@
         "AI资本开支"
       ],
       "related": [
+        "caixin-weekly-202642-techstock",
+        "zaobao-9876087",
+        "weixin-9C8C164RpRua",
         "hibor-20261122-nasdaq",
-        "hibor-20261101-intel",
-        "caixin-weekly-202642-aiipo",
-        "weixin-9C8C164RpRua"
+        "caixin-weekly-202642-aiipo"
       ]
     },
     {
@@ -2997,7 +3033,8 @@
       "related": [
         "caixin-weekly-202642-techstock",
         "hibor-20261112-huang",
-        "hibor-20261127-dalio"
+        "hibor-20261127-dalio",
+        "hibor-20261025-token"
       ]
     },
     {
@@ -3156,10 +3193,11 @@
         "PC市场"
       ],
       "related": [
-        "hibor-20261122-nasdaq",
         "caixin-weekly-202642-techstock",
-        "hibor-20261112-huang",
-        "ithome-1035062"
+        "zaobao-9907729",
+        "zaobao-9876087",
+        "weixin-9C8C164RpRua",
+        "hibor-20261022-mlcc"
       ]
     },
     {
@@ -3245,9 +3283,10 @@
       ],
       "related": [
         "hibor-20261124-iphoneduo",
-        "zaobao-9907729",
-        "weixin-9C8C164RpRua",
-        "weixin-aDkidsx653Xs"
+        "dw-79917807",
+        "zaobao-10047563",
+        "hibor-20270102-phonewar",
+        "weixin-9C8C164RpRua"
       ]
     },
     {
@@ -3277,10 +3316,11 @@
         "紫金矿业"
       ],
       "related": [
-        "weixin-9C8C164RpRua",
-        "weixin-ZYSlC0oY0ViK",
         "caixin-weekly-202640-insurance",
-        "caixin-weekly-202641-ma"
+        "caixin-weekly-202640-banks",
+        "weixin-9C8C164RpRua",
+        "zaobao-10041971",
+        "weixin-_VmXqxiEBTZI"
       ]
     },
     {
@@ -3576,10 +3616,11 @@
         "MaaS"
       ],
       "related": [
+        "caixin-weekly-202640-aichat",
+        "caixin-weekly-202642-aiipo",
+        "weixin-9C8C164RpRua",
         "hibor-20261117-deepseek",
-        "dw-79917807",
-        "caixin-weekly-202642-techstock",
-        "weixin-TluXZXn52HmR"
+        "caixin-weekly-202642-techstock"
       ]
     },
     {
@@ -3729,7 +3770,9 @@
       "related": [
         "zaobao-9882147",
         "zaobao-9938645",
-        "zaobao-10036944"
+        "zaobao-10036944",
+        "hibor-20261101-intel",
+        "hibor-20261112-huang"
       ]
     },
     {
@@ -3756,9 +3799,11 @@
         "中商产业研究院"
       ],
       "related": [
-        "hibor-20261117-deepseek",
-        "ithome-1035062",
-        "zaobao-9907729"
+        "caixin-weekly-202642-techstock",
+        "zaobao-9907729",
+        "weixin-9C8C164RpRua",
+        "hibor-20261101-intel",
+        "ithome-1035062"
       ]
     },
     {
@@ -3849,7 +3894,9 @@
       "related": [
         "zaochenbao-2185927",
         "bbc-c893rg46x0ygo",
-        "caixin-weekly-202642-job"
+        "caixin-weekly-202642-job",
+        "hibor-20261025-token",
+        "hibor-20261117-deepseek"
       ]
     },
     {
@@ -3880,7 +3927,8 @@
         "weixin-nYJeK8o3eWr_",
         "zaobao-10080766",
         "caixin-weekly-202640-insurance",
-        "weixin-N39OXrZFlgqQ"
+        "weixin-N39OXrZFlgqQ",
+        "hibor-20261029-fundq3"
       ]
     },
     {

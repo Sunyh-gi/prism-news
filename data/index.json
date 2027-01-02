@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:12:44+08:00",
+  "generatedAt": "2027-01-02T23:00:13+08:00",
   "overviewSections": [
     "headline",
     "macro",
@@ -99,6 +99,32 @@
     "综合"
   ],
   "reports": [
+    {
+      "id": "hibor-2027-01-02",
+      "date": "2027-01-02",
+      "weekday": "星期六",
+      "title": "【慧博投资晨报】2027.01.02 星期六",
+      "source": "慧博投研资讯",
+      "sourceUrl": "https://push.hibor.com.cn/phonesend_new/index/ShareMsgShow.aspx?systype=iOS&ver=350&pn=mQtOuMoPpR",
+      "boardKeys": [
+        "society",
+        "headline",
+        "macro",
+        "stock",
+        "industry",
+        "global",
+        "data"
+      ],
+      "industrySubs": [
+        "电子",
+        "汽车",
+        "电力",
+        "消费",
+        "传媒",
+        "地产",
+        "综合"
+      ]
+    },
     {
       "id": "hibor-2026-11-27",
       "date": "2026-11-27",
